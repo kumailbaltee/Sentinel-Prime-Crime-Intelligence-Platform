@@ -1,0 +1,28 @@
+{
+    "// Sentinel Prime": "Editor defaults for this repository.",
+    "files.associations": {
+        "*.sql": "sql",
+        "*.jsx": "javascriptreact",
+        "*.js": "javascript"
+    },
+    "files.eol": "\r\n",
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+    "editor.formatOnSave": false,
+    "editor.tabSize": 4,
+    "editor.wordWrap": "on",
+    "search.exclude": {
+        "**/node_modules": true,
+        "**/build": true,
+        "**/dist": true,
+        "**/coverage": true,
+        "**/tools": true,
+        "**/legacy": true
+    },
+    "files.exclude": {
+        "**/node_modules": true,
+        "**/build": true,
+        "**/tools/redis": true
+    },
+    "javascript.preferences.quoteStyle": "single"
+}

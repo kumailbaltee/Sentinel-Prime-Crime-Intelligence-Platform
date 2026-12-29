@@ -1,0 +1,13 @@
+flask
+flask-cors
+pandas
+numpy
+spacy
+nltk
+scikit-learn
+joblib
+networkx
+pyvis
+transformers
+torch
+jwt

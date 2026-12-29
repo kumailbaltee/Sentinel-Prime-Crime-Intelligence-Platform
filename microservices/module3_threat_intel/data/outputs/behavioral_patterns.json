@@ -1,0 +1,200 @@
+{
+    "top_cities": {
+        "Islamabad": 73,
+        "Faisalabad": 72,
+        "Peshawar": 62,
+        "Karachi": 58,
+        "Lahore": 48,
+        "Rawalpindi": 42,
+        "Multan": 40,
+        "Quetta": 32,
+        "Hyderabad": 13,
+        "Karachi Zone 4": 4
+    },
+    "active_organizations": {
+        "Hyderabad": 53,
+        "Quetta": 50,
+        "Complaint": 43,
+        "Underground Network": 42,
+        "Black Market Ring": 42,
+        "Customs": 35,
+        "Arms Dealer Network": 34,
+        "Karachi": 33,
+        "Al-Badar Network": 33,
+        "Shop": 32
+    },
+    "recurring_threat_patterns": [
+        {
+            "entity": "Sialkot",
+            "type": "Person",
+            "frequency": 22,
+            "threat_level": "High/Critical",
+            "associated_cities": [
+                "Sialkot"
+            ]
+        },
+        {
+            "entity": "Faisal Nawaz",
+            "type": "Person",
+            "frequency": 17,
+            "threat_level": "High/Critical",
+            "associated_cities": [
+                "Karachi",
+                "Faisalabad",
+                "Peshawar",
+                "Quetta",
+                "Multan",
+                "Islamabad",
+                "Lahore",
+                "Rawalpindi",
+                "Hyderabad"
+            ]
+        },
+        {
+            "entity": "Kamran Sheikh",
+            "type": "Person",
+            "frequency": 15,
+            "threat_level": "High/Critical",
+            "associated_cities": [
+                "Rawalpindi",
+                "Hyderabad",
+                "Multan",
+                "Faisalabad",
+                "Peshawar",
+                "Lahore",
+                "Quetta",
+                "Sialkot",
+                "Karachi",
+                "Islamabad"
+            ]
+        },
+        {
+            "entity": "Trafficking Ring Alpha",
+            "type": "Person",
+            "frequency": 14,
+            "threat_level": "High/Critical",
+            "associated_cities": [
+                "Rawalpindi",
+                "Faisalabad",
+                "Hyderabad",
+                "Multan",
+                "Lahore",
+                "Peshawar",
+                "Islamabad",
+                "Quetta",
+                "Karachi",
+                "Sialkot"
+            ]
+        },
+        {
+            "entity": "Imran Butt",
+            "type": "Person",
+            "frequency": 12,
+            "threat_level": "High/Critical",
+            "associated_cities": [
+                "Faisalabad",
+                "Hyderabad",
+                "Lahore",
+                "Islamabad",
+                "Quetta",
+                "Rawalpindi",
+                "Sialkot",
+                "Multan",
+                "Karachi",
+                "Peshawar"
+            ]
+        },
+        {
+            "entity": "National security committee",
+            "type": "Organization",
+            "frequency": 19,
+            "threat_level": "High/Critical",
+            "associated_cities": [
+                "Hyderabad",
+                "Sialkot",
+                "Peshawar",
+                "Rawalpindi",
+                "Lahore",
+                "Multan",
+                "Quetta",
+                "Karachi"
+            ]
+        },
+        {
+            "entity": "Navy",
+            "type": "Organization",
+            "frequency": 18,
+            "threat_level": "High/Critical",
+            "associated_cities": [
+                "Lahore",
+                "Quetta",
+                "Multan",
+                "Islamabad",
+                "Faisalabad",
+                "Peshawar",
+                "Rawalpindi",
+                "Hyderabad",
+                "Karachi",
+                "Sialkot"
+            ]
+        },
+        {
+            "entity": "Quetta",
+            "type": "Organization",
+            "frequency": 16,
+            "threat_level": "High/Critical",
+            "associated_cities": [
+                "Quetta"
+            ]
+        },
+        {
+            "entity": "Army EOD",
+            "type": "Organization",
+            "frequency": 15,
+            "threat_level": "High/Critical",
+            "associated_cities": [
+                "Karachi",
+                "Rawalpindi",
+                "Quetta",
+                "Peshawar",
+                "Hyderabad",
+                "Islamabad",
+                "Lahore"
+            ]
+        },
+        {
+            "entity": "Black Market Ring",
+            "type": "Organization",
+            "frequency": 15,
+            "threat_level": "High/Critical",
+            "associated_cities": [
+                "Quetta",
+                "Rawalpindi",
+                "Peshawar",
+                "Karachi",
+                "Sialkot",
+                "Faisalabad",
+                "Islamabad",
+                "Lahore",
+                "Hyderabad",
+                "Multan"
+            ]
+        }
+    ],
+    "time_distribution": {
+        "September": 77,
+        "June": 76,
+        "August": 74,
+        "May": 74,
+        "November": 70,
+        "July": 69,
+        "December": 65,
+        "March": 64,
+        "October": 64,
+        "April": 60,
+        "January": 57,
+        "February": 50
+    },
+    "total_reports_analyzed": 800,
+    "high_threat_count": 241
+}

@@ -1,0 +1,32 @@
+{
+  "name": "sentinel-prime-server",
+  "version": "2.0.0",
+  "description": "Sentinel Prime Crime Intelligence Platform — API server (Modules 1-8)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "check": "node --check index.js",
+    "create:admin": "node create-admin.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "google-auth-library": "^10.9.0",
+    "ioredis": "^5.11.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.4.0",
+    "nodemailer": "^8.0.10",
+    "pdfkit": "^0.21.0",
+    "pg": "^8.11.0",
+    "redis": "^4.6.10",
+    "socket.io": "^4.7.2",
+    "uuid": "^14.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

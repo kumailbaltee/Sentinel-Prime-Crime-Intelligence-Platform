@@ -1,0 +1,627 @@
+source,target,type,threat,count
+Ahmed Khan,Northern Alliance Group,PERSON_ORG,Medium,2
+Sialkot,Northern Alliance Group,PERSON_ORG,Medium,1
+Adnan Qureshi,National Bank,PERSON_ORG,Medium,2
+Militant Cell 7,Hyderabad,PERSON_ORG,Low,2
+Kamran Sheikh,Hyderabad,PERSON_ORG,Low,1
+Shadow Cartel,Shop,PERSON_ORG,Low,4
+Graffiti,CCTV,PERSON_ORG,Low,24
+Sialkot,CCTV,PERSON_ORG,Low,4
+Usman Raza,Navy,PERSON_ORG,High,2
+Usman Raza,Lahore,PERSON_ORG,High,1
+Shadow Cartel,Karachi,PERSON_ORG,Low,2
+Shahid Malik,Complaint,PERSON_ORG,Low,4
+Usman Raza,Peshawar,PERSON_ORG,Medium,1
+Zubair Hassan,Army,PERSON_ORG,Critical,1
+Zubair Hassan,Hyderabad,PERSON_ORG,Critical,1
+Shadow Cartel,Complaint,PERSON_ORG,Low,4
+Sialkot,Northern Alliance Group,PERSON_ORG,High,1
+Usman Raza,Underground Network,PERSON_ORG,Critical,1
+Multan,National Bank,PERSON_ORG,Medium,2
+Multan,Northern Alliance Group,PERSON_ORG,Medium,1
+Adnan Qureshi,Northern Alliance Group,PERSON_ORG,Medium,3
+Tariq Mehmood,Complaint,PERSON_ORG,Low,4
+Tariq Mehmood,Black Market Ring,PERSON_ORG,Low,2
+Muhammad Ali,CCTV,PERSON_ORG,Low,1
+Shahid Malik,Army EOD,PERSON_ORG,Critical,2
+Shahid Malik,Arms Dealer Network,PERSON_ORG,Critical,1
+Rawalpindi,Interpol,PERSON_ORG,High,2
+Rawalpindi,Black Market Ring,PERSON_ORG,High,1
+Faisal Nawaz,Army EOD,PERSON_ORG,Critical,3
+Shahid Malik,Hyderabad,PERSON_ORG,High,2
+Trafficking Ring Alpha,Hyderabad,PERSON_ORG,High,2
+Muhammad Ali,Northern Alliance Group,PERSON_ORG,Medium,1
+Gang,Northern Alliance Group,PERSON_ORG,Medium,3
+Sialkot,Al-Badar Network,PERSON_ORG,Low,4
+Faisal Nawaz,National Bank,PERSON_ORG,Medium,2
+Bilal Akhtar,Army EOD,PERSON_ORG,Critical,1
+Rizwan Ahmed,Lahore,PERSON_ORG,High,2
+Ahmed Khan,Complaint,PERSON_ORG,Low,2
+Graffiti,Black Market Ring,PERSON_ORG,Low,1
+Shahid Malik,Black Market Ring,PERSON_ORG,Low,1
+Shahid Malik,CCTV,PERSON_ORG,Low,1
+Adnan Qureshi,Complaint,PERSON_ORG,Low,3
+Adnan Qureshi,Al-Badar Network,PERSON_ORG,Low,2
+Sialkot,Complaint,PERSON_ORG,Low,5
+Imran Butt,NSC,PERSON_ORG,Critical,3
+Imran Butt,Hyderabad,PERSON_ORG,Critical,2
+Kamran Sheikh,Interpol,PERSON_ORG,High,3
+Kamran Sheikh,Quetta,PERSON_ORG,Medium,1
+Sialkot,Al-Badar Network,PERSON_ORG,Critical,1
+Sialkot,National security committee,PERSON_ORG,Critical,5
+Faisal Nawaz,Quetta,PERSON_ORG,Medium,1
+Faisal Nawaz,Customs,PERSON_ORG,Medium,2
+Trafficking Ring Alpha,Hyderabad,PERSON_ORG,Medium,1
+Adnan Qureshi,Hyderabad,PERSON_ORG,Medium,2
+Kamran Sheikh,National Bank,PERSON_ORG,Medium,1
+Sialkot,Shop,PERSON_ORG,Low,4
+Zubair Hassan,Shop,PERSON_ORG,Low,1
+Tariq Mehmood,Shop,PERSON_ORG,Low,5
+Trafficking Ring Alpha,Shop,PERSON_ORG,Low,1
+Bilal Akhtar,Complaint,PERSON_ORG,Low,3
+Bilal Akhtar,Black Market Ring,PERSON_ORG,Low,2
+Graffiti,Northern Alliance Group,PERSON_ORG,Low,1
+Rizwan Ahmed,Northern Alliance Group,PERSON_ORG,Low,1
+Rizwan Ahmed,CCTV,PERSON_ORG,Low,2
+Sialkot,Northern Alliance Group,PERSON_ORG,Low,2
+Bilal Akhtar,Underground Network,PERSON_ORG,Critical,1
+Bilal Akhtar,National security committee,PERSON_ORG,Critical,1
+Rawalpindi,Arms Dealer Network,PERSON_ORG,Critical,1
+Rawalpindi,National security committee,PERSON_ORG,Critical,1
+Kamran Sheikh,Arms Dealer Network,PERSON_ORG,Critical,1
+Kamran Sheikh,National security committee,PERSON_ORG,Critical,4
+Rizwan Ahmed,National security committee,PERSON_ORG,Critical,1
+Rizwan Ahmed,Hyderabad,PERSON_ORG,Medium,3
+Sialkot,Black Market Ring,PERSON_ORG,Low,1
+Sialkot,National Bank,PERSON_ORG,Medium,1
+Kamran Sheikh,Navy,PERSON_ORG,High,1
+Shahid Malik,Arms Dealer Network,PERSON_ORG,Medium,2
+Gang,Arms Dealer Network,PERSON_ORG,Medium,1
+Usman Raza,National security committee,PERSON_ORG,Critical,1
+Muhammad Ali,Arms Dealer Network,PERSON_ORG,Low,1
+Rizwan Ahmed,Quetta,PERSON_ORG,Medium,2
+Rizwan Ahmed,Northern Alliance Group,PERSON_ORG,Medium,1
+Rizwan Ahmed,Shop,PERSON_ORG,Low,1
+Rizwan Ahmed,Quetta,PERSON_ORG,Low,1
+Rizwan Ahmed,Arms Dealer Network,PERSON_ORG,Low,2
+Kamran Sheikh,Customs,PERSON_ORG,Medium,3
+Faisal Nawaz,Northern Alliance Group,PERSON_ORG,High,1
+Usman Raza,Shop,PERSON_ORG,Low,1
+Usman Raza,Quetta,PERSON_ORG,Low,1
+Usman Raza,Underground Network,PERSON_ORG,Low,1
+Faisalabad,Interpol,PERSON_ORG,High,2
+Usman Raza,Complaint,PERSON_ORG,Low,2
+Ahmed Khan,National security committee,PERSON_ORG,Critical,2
+Imran Butt,Army,PERSON_ORG,Critical,2
+Faisal Nawaz,Complaint,PERSON_ORG,Low,1
+Rizwan Ahmed,Underground Network,PERSON_ORG,Low,1
+Ahmed Khan,CCTV,PERSON_ORG,Low,2
+Imran Butt,Northern Alliance Group,PERSON_ORG,Medium,1
+Zubair Hassan,Customs,PERSON_ORG,Medium,4
+Zubair Hassan,Hyderabad,PERSON_ORG,Medium,3
+Usman Raza,Quetta,PERSON_ORG,Medium,2
+Usman Raza,Northern Alliance Group,PERSON_ORG,Medium,1
+Faisal Nawaz,Navy,PERSON_ORG,High,2
+Tariq Mehmood,Hyderabad,PERSON_ORG,Low,1
+Muhammad Ali,Complaint,PERSON_ORG,Low,1
+Bilal Akhtar,Shop,PERSON_ORG,Low,1
+Bilal Akhtar,Hyderabad,PERSON_ORG,Low,3
+Tariq Mehmood,Hyderabad,PERSON_ORG,Medium,1
+Militant Cell 7,Hyderabad,PERSON_ORG,Medium,2
+Militant Cell 7,Quetta,PERSON_ORG,Low,1
+Tariq Mehmood,National Bank,PERSON_ORG,Medium,1
+Shadow Cartel,National Bank,PERSON_ORG,Medium,1
+Muhammad Ali,Quetta,PERSON_ORG,Medium,1
+Muhammad Ali,Black Market Ring,PERSON_ORG,Medium,2
+Militant Cell 7,National security committee,PERSON_ORG,Critical,3
+Trafficking Ring Alpha,Army EOD,PERSON_ORG,Critical,1
+Zubair Hassan,Army EOD,PERSON_ORG,Critical,1
+Faisal Nawaz,Shop,PERSON_ORG,Low,2
+Faisal Nawaz,Lahore,PERSON_ORG,Low,2
+Trafficking Ring Alpha,Quetta,PERSON_ORG,Medium,1
+Graffiti,Al-Badar Network,PERSON_ORG,Low,2
+Kamran Sheikh,Al-Badar Network,PERSON_ORG,Low,1
+Kamran Sheikh,CCTV,PERSON_ORG,Low,1
+Rizwan Ahmed,Complaint,PERSON_ORG,Low,2
+Rizwan Ahmed,Black Market Ring,PERSON_ORG,Low,3
+Shahid Malik,Northern Alliance Group,PERSON_ORG,Low,1
+Imran Butt,Hyderabad,PERSON_ORG,High,1
+Tariq Mehmood,Arms Dealer Network,PERSON_ORG,Low,2
+Sialkot,Arms Dealer Network,PERSON_ORG,Low,2
+Sialkot,Arms Dealer Network,PERSON_ORG,Critical,1
+Shahid Malik,Peshawar,PERSON_ORG,High,1
+Shadow Cartel,Peshawar,PERSON_ORG,High,1
+Sialkot,Underground Network,PERSON_ORG,Low,3
+Muhammad Ali,Al-Badar Network,PERSON_ORG,Critical,1
+Muhammad Ali,National security committee,PERSON_ORG,Critical,1
+Usman Raza,Customs,PERSON_ORG,Medium,1
+Faisal Nawaz,NSC,PERSON_ORG,Critical,2
+Kamran Sheikh,NSC,PERSON_ORG,Critical,1
+Muhammad Ali,Hyderabad,PERSON_ORG,Low,2
+Faisal Nawaz,Peshawar,PERSON_ORG,High,1
+Adnan Qureshi,Shop,PERSON_ORG,Low,3
+Adnan Qureshi,Quetta,PERSON_ORG,Low,1
+Muhammad Ali,Hyderabad,PERSON_ORG,Medium,1
+Adnan Qureshi,Underground Network,PERSON_ORG,Low,1
+Ahmed Khan,Karachi,PERSON_ORG,Low,1
+Shadow Cartel,Quetta,PERSON_ORG,Medium,2
+Adnan Qureshi,Quetta,PERSON_ORG,Medium,1
+Kamran Sheikh,Complaint,PERSON_ORG,Low,2
+Zubair Hassan,Hyderabad,PERSON_ORG,Low,1
+Tariq Mehmood,Black Market Ring,PERSON_ORG,Medium,1
+Shahid Malik,Underground Network,PERSON_ORG,Low,1
+Shahid Malik,Quetta,PERSON_ORG,Low,1
+Ahmed Khan,Underground Network,PERSON_ORG,Low,2
+Faisal Nawaz,Quetta,PERSON_ORG,High,2
+Muhammad Ali,Peshawar,PERSON_ORG,Medium,1
+Adnan Qureshi,Karachi,PERSON_ORG,Low,1
+Zubair Hassan,Complaint,PERSON_ORG,Low,1
+Rawalpindi,Underground Network,PERSON_ORG,High,1
+Imran Butt,Karachi,PERSON_ORG,Low,1
+Rawalpindi,Army,PERSON_ORG,Critical,1
+Shahid Malik,Army,PERSON_ORG,Critical,1
+Shahid Malik,Quetta,PERSON_ORG,Critical,1
+Trafficking Ring Alpha,Army,PERSON_ORG,Critical,3
+Trafficking Ring Alpha,Quetta,PERSON_ORG,Critical,1
+Shahid Malik,Hyderabad,PERSON_ORG,Medium,1
+Shahid Malik,Black Market Ring,PERSON_ORG,Medium,2
+Shahid Malik,Karachi,PERSON_ORG,Medium,3
+Shahid Malik,Customs,PERSON_ORG,Medium,1
+Militant Cell 7,NSC,PERSON_ORG,Critical,2
+Zubair Hassan,NSC,PERSON_ORG,Critical,1
+Graffiti,Arms Dealer Network,PERSON_ORG,Low,1
+Faisal Nawaz,Karachi,PERSON_ORG,Low,1
+Ahmed Khan,Arms Dealer Network,PERSON_ORG,Medium,2
+Ahmed Khan,Hyderabad,PERSON_ORG,Medium,2
+Shahid Malik,Al-Badar Network,PERSON_ORG,High,1
+Ahmed Khan,Customs,PERSON_ORG,Medium,4
+Sialkot,Customs,PERSON_ORG,Medium,2
+Muhammad Ali,Black Market Ring,PERSON_ORG,Low,1
+Tariq Mehmood,Karachi,PERSON_ORG,Low,1
+Adnan Qureshi,Hyderabad,PERSON_ORG,Low,1
+Militant Cell 7,Peshawar,PERSON_ORG,High,1
+Militant Cell 7,Interpol,PERSON_ORG,High,1
+Shadow Cartel,Quetta,PERSON_ORG,Low,1
+Shahid Malik,National Bank,PERSON_ORG,Medium,2
+Kamran Sheikh,Peshawar,PERSON_ORG,High,1
+Adnan Qureshi,Navy,PERSON_ORG,High,1
+Adnan Qureshi,Quetta,PERSON_ORG,High,1
+Trafficking Ring Alpha,Quetta,PERSON_ORG,High,1
+Imran Butt,Customs,PERSON_ORG,Medium,3
+Trafficking Ring Alpha,Interpol,PERSON_ORG,High,1
+Zubair Hassan,Interpol,PERSON_ORG,High,1
+Bilal Akhtar,National Bank,PERSON_ORG,Medium,3
+Adnan Qureshi,Al-Badar Network,PERSON_ORG,High,1
+Sialkot,Al-Badar Network,PERSON_ORG,High,1
+Gang,Black Market Ring,PERSON_ORG,Medium,1
+Rizwan Ahmed,Hyderabad,PERSON_ORG,Low,1
+Muhammad Ali,Interpol,PERSON_ORG,High,1
+Shahid Malik,Quetta,PERSON_ORG,Medium,2
+Ahmed Khan,Northern Alliance Group,PERSON_ORG,High,1
+Sialkot,Underground Network,PERSON_ORG,Critical,1
+Sialkot,NSC,PERSON_ORG,Critical,1
+Imran Butt,Black Market Ring,PERSON_ORG,Low,2
+Tariq Mehmood,Customs,PERSON_ORG,Medium,1
+Faisalabad,Al-Badar Network,PERSON_ORG,High,2
+Muhammad Ali,Karachi,PERSON_ORG,Low,1
+Muhammad Ali,Shop,PERSON_ORG,Low,1
+Tariq Mehmood,Underground Network,PERSON_ORG,Low,1
+Tariq Mehmood,Quetta,PERSON_ORG,Low,2
+Tariq Mehmood,Lahore,PERSON_ORG,Low,1
+Ahmed Khan,National Bank,PERSON_ORG,Medium,1
+Ahmed Khan,Quetta,PERSON_ORG,Medium,1
+Adnan Qureshi,Arms Dealer Network,PERSON_ORG,High,1
+Adnan Qureshi,Hyderabad,PERSON_ORG,High,1
+Rizwan Ahmed,Black Market Ring,PERSON_ORG,Critical,1
+Trafficking Ring Alpha,Karachi,PERSON_ORG,Critical,1
+Imran Butt,Peshawar,PERSON_ORG,Medium,1
+Kamran Sheikh,Karachi,PERSON_ORG,Critical,1
+Shadow Cartel,Army EOD,PERSON_ORG,Critical,1
+Imran Butt,Complaint,PERSON_ORG,Low,1
+Tariq Mehmood,CCTV,PERSON_ORG,Low,1
+Graffiti,Underground Network,PERSON_ORG,Low,2
+Zubair Hassan,Underground Network,PERSON_ORG,Low,1
+Zubair Hassan,CCTV,PERSON_ORG,Low,1
+Muhammad Ali,Navy,PERSON_ORG,High,1
+Muhammad Ali,Peshawar,PERSON_ORG,High,1
+Muhammad Ali,Al-Badar Network,PERSON_ORG,High,1
+Sialkot,Underground Network,PERSON_ORG,High,1
+Zubair Hassan,Underground Network,PERSON_ORG,High,1
+Sialkot,Al-Badar Network,PERSON_ORG,Medium,1
+Tariq Mehmood,Karachi,PERSON_ORG,Medium,1
+Trafficking Ring Alpha,Karachi,PERSON_ORG,Medium,1
+Imran Butt,Arms Dealer Network,PERSON_ORG,Medium,1
+Rizwan Ahmed,Quetta,PERSON_ORG,High,1
+Rizwan Ahmed,Black Market Ring,PERSON_ORG,High,2
+Shadow Cartel,CCTV,PERSON_ORG,Low,1
+Kamran Sheikh,Northern Alliance Group,PERSON_ORG,High,1
+Kamran Sheikh,Hyderabad,PERSON_ORG,High,1
+Muhammad Ali,Customs,PERSON_ORG,Medium,1
+Zubair Hassan,Navy,PERSON_ORG,High,1
+Faisal Nawaz,Hyderabad,PERSON_ORG,Medium,1
+Faisal Nawaz,Quetta,PERSON_ORG,Low,1
+Trafficking Ring Alpha,Quetta,PERSON_ORG,Low,1
+Usman Raza,Arms Dealer Network,PERSON_ORG,High,1
+Ahmed Khan,Quetta,PERSON_ORG,Low,1
+Faisalabad,Black Market Ring,PERSON_ORG,High,1
+Imran Butt,Army EOD,PERSON_ORG,Critical,1
+Kamran Sheikh,Underground Network,PERSON_ORG,Medium,1
+Imran Butt,Underground Network,PERSON_ORG,Medium,1
+Rawalpindi,Customs,PERSON_ORG,Medium,3
+Militant Cell 7,Customs,PERSON_ORG,Medium,1
+Shadow Cartel,National security committee,PERSON_ORG,Critical,1
+Adnan Qureshi,Karachi,PERSON_ORG,Medium,1
+Usman Raza,Karachi,PERSON_ORG,Medium,1
+Usman Raza,Black Market Ring,PERSON_ORG,Medium,1
+Imran Butt,National Bank,PERSON_ORG,Medium,1
+Militant Cell 7,National Bank,PERSON_ORG,Medium,1
+Trafficking Ring Alpha,Customs,PERSON_ORG,Medium,1
+Militant Cell 7,CCTV,PERSON_ORG,Low,1
+Gang,Al-Badar Network,PERSON_ORG,Medium,1
+Muhammad Ali,NSC,PERSON_ORG,Critical,1
+Rizwan Ahmed,Arms Dealer Network,PERSON_ORG,High,1
+Ahmed Khan,Peshawar,PERSON_ORG,Medium,1
+Sialkot,Underground Network,PERSON_ORG,Medium,1
+Zubair Hassan,Underground Network,PERSON_ORG,Medium,1
+Kamran Sheikh,Quetta,PERSON_ORG,High,1
+Shadow Cartel,Hyderabad,PERSON_ORG,Low,1
+Usman Raza,Hyderabad,PERSON_ORG,High,1
+Gang,Underground Network,PERSON_ORG,Medium,1
+Muhammad Ali,Arms Dealer Network,PERSON_ORG,High,1
+Bilal Akhtar,Hyderabad,PERSON_ORG,Medium,1
+Sialkot,Arms Dealer Network,PERSON_ORG,High,1
+Sialkot,Interpol,PERSON_ORG,High,1
+Shahid Malik,Arms Dealer Network,PERSON_ORG,Low,1
+Ahmed Khan,Quetta,PERSON_ORG,High,1
+Shadow Cartel,Customs,PERSON_ORG,Medium,1
+Shahid Malik,NSC,PERSON_ORG,Critical,1
+Kamran Sheikh,Underground Network,PERSON_ORG,Low,1
+Bilal Akhtar,Al-Badar Network,PERSON_ORG,Medium,1
+Adnan Qureshi,Underground Network,PERSON_ORG,Critical,1
+Sialkot,Black Market Ring,PERSON_ORG,High,1
+Faisal Nawaz,Al-Badar Network,PERSON_ORG,Low,1
+Zubair Hassan,Karachi,PERSON_ORG,Medium,1
+Sialkot,Army,PERSON_ORG,Critical,1
+Trafficking Ring Alpha,CCTV,PERSON_ORG,Low,1
+Bilal Akhtar,Navy,PERSON_ORG,High,1
+Sialkot,Navy,PERSON_ORG,High,1
+Shahid Malik,Shop,PERSON_ORG,Low,1
+Shahid Malik,Al-Badar Network,PERSON_ORG,Low,1
+Rizwan Ahmed,National Bank,PERSON_ORG,Medium,1
+Rizwan Ahmed,Black Market Ring,PERSON_ORG,Medium,1
+Zubair Hassan,Karachi,PERSON_ORG,Low,1
+Zubair Hassan,Al-Badar Network,PERSON_ORG,Low,1
+Adnan Qureshi,Customs,PERSON_ORG,Medium,1
+Sialkot,Black Market Ring,PERSON_ORG,Medium,1
+Trafficking Ring Alpha,Lahore,PERSON_ORG,Critical,1
+Imran Butt,Underground Network,PERSON_ORG,Critical,1
+Militant Cell 7,Army EOD,PERSON_ORG,Critical,1
+Shadow Cartel,Karachi,PERSON_LOC,Low,1
+Adnan Qureshi,Karachi,PERSON_LOC,Low,3
+Shadow Cartel,Islamabad,PERSON_LOC,Low,4
+Tariq Mehmood,Peshawar,PERSON_LOC,Medium,1
+Trafficking Ring Alpha,Faisalabad,PERSON_LOC,Medium,4
+Rizwan Ahmed,Faisalabad,PERSON_LOC,Medium,2
+Muhammad Ali,Karachi,PERSON_LOC,Medium,2
+Gang,Islamabad Zone,PERSON_LOC,Medium,3
+Tariq Mehmood,Karachi,PERSON_LOC,Low,1
+Shahid Malik,Rawalpindi,PERSON_LOC,Low,1
+Muhammad Ali,Faisalabad,PERSON_LOC,Medium,1
+Shadow Cartel,Rawalpindi,PERSON_LOC,Low,1
+Shahid Malik,Hyderabad,PERSON_LOC,Low,1
+Shadow Cartel,Multan,PERSON_LOC,Low,1
+Rizwan Ahmed,Multan,PERSON_LOC,Low,1
+Graffiti,Multan,PERSON_LOC,Low,2
+Usman Raza,Karachi,PERSON_LOC,Critical,1
+Imran Butt,Faisalabad,PERSON_LOC,Medium,4
+Tariq Mehmood,Quetta,PERSON_LOC,Low,1
+Graffiti,Faisalabad,PERSON_LOC,Low,4
+Muhammad Ali,Faisalabad,PERSON_LOC,Low,3
+Shahid Malik,Quetta,PERSON_LOC,Critical,2
+Faisal Nawaz,Karachi,PERSON_LOC,Critical,2
+Trafficking Ring Alpha,Multan,PERSON_LOC,Medium,1
+Kamran Sheikh,Multan,PERSON_LOC,Medium,1
+Shadow Cartel,Faisalabad,PERSON_LOC,Medium,3
+Bilal Akhtar,Quetta,PERSON_LOC,Critical,1
+Zubair Hassan,Peshawar,PERSON_LOC,Low,1
+Shahid Malik,Faisalabad,PERSON_LOC,Low,1
+Bilal Akhtar,Islamabad,PERSON_LOC,Medium,2
+Ahmed Khan,Multan,PERSON_LOC,Low,1
+Graffiti,Peshawar,PERSON_LOC,Low,1
+Shahid Malik,Peshawar,PERSON_LOC,Low,1
+Kamran Sheikh,Faisalabad,PERSON_LOC,Medium,2
+Trafficking Ring Alpha,Peshawar,PERSON_LOC,Medium,2
+Kamran Sheikh,Peshawar,PERSON_LOC,Medium,2
+Kamran Sheikh,Lahore,PERSON_LOC,High,2
+Adnan Qureshi,Peshawar,PERSON_LOC,High,1
+Trafficking Ring Alpha,Multan,PERSON_LOC,High,1
+Adnan Qureshi,Multan,PERSON_LOC,High,1
+Bilal Akhtar,Karachi,PERSON_LOC,Medium,1
+Zubair Hassan,Faisalabad,PERSON_LOC,Low,2
+Bilal Akhtar,Karachi,PERSON_LOC,Low,1
+Ahmed Khan,Karachi,PERSON_LOC,Critical,1
+Bilal Akhtar,Peshawar,PERSON_LOC,Critical,1
+Rizwan Ahmed,Lahore,PERSON_LOC,Critical,2
+Tariq Mehmood,Peshawar,PERSON_LOC,High,1
+Faisal Nawaz,Multan,PERSON_LOC,Low,1
+Trafficking Ring Alpha,Multan,PERSON_LOC,Low,1
+Kamran Sheikh,Hyderabad,PERSON_LOC,Medium,1
+Shadow Cartel,Peshawar,PERSON_LOC,Critical,3
+Imran Butt,Lahore,PERSON_LOC,Low,1
+Faisal Nawaz,Islamabad,PERSON_LOC,High,4
+Trafficking Ring Alpha,Islamabad,PERSON_LOC,High,3
+Muhammad Ali,Peshawar,PERSON_LOC,Low,1
+Tariq Mehmood,Faisalabad,PERSON_LOC,Medium,1
+Usman Raza,Faisalabad,PERSON_LOC,Low,1
+Gang,Peshawar Zone 4,PERSON_LOC,Medium,2
+Adnan Qureshi,Peshawar Zone 4,PERSON_LOC,Medium,1
+Trafficking Ring Alpha,Rawalpindi,PERSON_LOC,Low,1
+Usman Raza,Peshawar,PERSON_LOC,High,2
+Gang,Lahore Zone 4,PERSON_LOC,Medium,3
+Faisal Nawaz,Karachi,PERSON_LOC,High,1
+Adnan Qureshi,Faisalabad,PERSON_LOC,Medium,1
+Usman Raza,Multan,PERSON_LOC,Low,1
+Kamran Sheikh,Karachi,PERSON_LOC,Critical,1
+Imran Butt,Islamabad,PERSON_LOC,Critical,2
+Faisal Nawaz,Peshawar,PERSON_LOC,Low,2
+Usman Raza,Lahore,PERSON_LOC,Medium,2
+Rizwan Ahmed,Islamabad,PERSON_LOC,Low,2
+Graffiti,Islamabad,PERSON_LOC,Low,2
+Ahmed Khan,Islamabad,PERSON_LOC,Low,2
+Muhammad Ali,Islamabad,PERSON_LOC,Medium,2
+Imran Butt,Quetta,PERSON_LOC,Medium,2
+Faisal Nawaz,Peshawar,PERSON_LOC,Medium,2
+Shadow Cartel,Quetta,PERSON_LOC,Low,2
+Bilal Akhtar,Hyderabad,PERSON_LOC,Medium,1
+Usman Raza,Islamabad,PERSON_LOC,Medium,2
+Shadow Cartel,Quetta,PERSON_LOC,Medium,1
+Zubair Hassan,Multan,PERSON_LOC,Medium,1
+Zubair Hassan,Karachi,PERSON_LOC,Low,4
+Ahmed Khan,Multan,PERSON_LOC,Critical,1
+Militant Cell 7,Multan,PERSON_LOC,Critical,2
+Trafficking Ring Alpha,Hyderabad,PERSON_LOC,Critical,1
+Zubair Hassan,Hyderabad,PERSON_LOC,Critical,1
+Faisal Nawaz,Rawalpindi,PERSON_LOC,Low,1
+Faisal Nawaz,Faisalabad,PERSON_LOC,Medium,1
+Militant Cell 7,Islamabad,PERSON_LOC,Low,2
+Graffiti,Lahore,PERSON_LOC,Low,4
+Kamran Sheikh,Lahore,PERSON_LOC,Low,2
+Rizwan Ahmed,Karachi,PERSON_LOC,Low,2
+Ahmed Khan,Rawalpindi,PERSON_LOC,Medium,1
+Tariq Mehmood,Islamabad,PERSON_LOC,Low,2
+Muhammad Ali,Lahore,PERSON_LOC,Low,3
+Ahmed Khan,Peshawar,PERSON_LOC,Low,2
+Tariq Mehmood,Lahore,PERSON_LOC,High,1
+Muhammad Ali,Peshawar,PERSON_LOC,Critical,1
+Imran Butt,Lahore,PERSON_LOC,Medium,1
+Rizwan Ahmed,Karachi,PERSON_LOC,Critical,1
+Faisal Nawaz,Quetta,PERSON_LOC,Critical,1
+Kamran Sheikh,Islamabad,PERSON_LOC,Critical,1
+Trafficking Ring Alpha,Karachi,PERSON_LOC,Low,1
+Tariq Mehmood,Faisalabad,PERSON_LOC,High,1
+Imran Butt,Rawalpindi,PERSON_LOC,Low,1
+Rizwan Ahmed,Faisalabad Zone 4,PERSON_LOC,Medium,1
+Gang,Faisalabad Zone 4,PERSON_LOC,Medium,1
+Graffiti,Hyderabad,PERSON_LOC,Low,2
+Usman Raza,Faisalabad,PERSON_LOC,Medium,2
+Faisal Nawaz,Multan,PERSON_LOC,Medium,2
+Trafficking Ring Alpha,Faisalabad,PERSON_LOC,Low,2
+Kamran Sheikh,Quetta,PERSON_LOC,Low,1
+Bilal Akhtar,Peshawar,PERSON_LOC,Low,2
+Faisal Nawaz,Lahore,PERSON_LOC,Low,1
+Shahid Malik,Lahore,PERSON_LOC,Medium,1
+Trafficking Ring Alpha,Lahore,PERSON_LOC,Medium,1
+Tariq Mehmood,Multan,PERSON_LOC,Medium,1
+Kamran Sheikh,Rawalpindi,PERSON_LOC,Low,2
+Imran Butt,Multan,PERSON_LOC,High,1
+Shadow Cartel,Multan,PERSON_LOC,High,1
+Shadow Cartel,Lahore,PERSON_LOC,High,1
+Usman Raza,Lahore,PERSON_LOC,High,1
+Rizwan Ahmed,Hyderabad,PERSON_LOC,Low,1
+Militant Cell 7,Peshawar,PERSON_LOC,High,1
+Usman Raza,Islamabad,PERSON_LOC,High,1
+Militant Cell 7,Karachi,PERSON_LOC,Low,2
+Kamran Sheikh,Karachi,PERSON_LOC,Low,1
+Usman Raza,Karachi,PERSON_LOC,Medium,2
+Zubair Hassan,Peshawar,PERSON_LOC,High,1
+Militant Cell 7,Karachi,PERSON_LOC,Critical,1
+Zubair Hassan,Karachi,PERSON_LOC,Critical,1
+Graffiti,Rawalpindi,PERSON_LOC,Low,4
+Rizwan Ahmed,Rawalpindi,PERSON_LOC,Low,1
+Faisal Nawaz,Lahore,PERSON_LOC,Critical,2
+Faisal Nawaz,Islamabad,PERSON_LOC,Medium,1
+Muhammad Ali,Quetta,PERSON_LOC,High,2
+Shahid Malik,Peshawar,PERSON_LOC,High,1
+Shadow Cartel,Peshawar,PERSON_LOC,Low,1
+Trafficking Ring Alpha,Rawalpindi,PERSON_LOC,Medium,1
+Gang,Karachi Zone 4,PERSON_LOC,Medium,4
+Zubair Hassan,Islamabad,PERSON_LOC,High,3
+Faisal Nawaz,Islamabad Zone,PERSON_LOC,Medium,1
+Ahmed Khan,Quetta,PERSON_LOC,Medium,1
+Muhammad Ali,Islamabad,PERSON_LOC,High,1
+Ahmed Khan,Lahore,PERSON_LOC,High,1
+Imran Butt,Karachi,PERSON_LOC,Low,2
+Rizwan Ahmed,Islamabad,PERSON_LOC,Medium,1
+Imran Butt,Quetta,PERSON_LOC,Low,1
+Rizwan Ahmed,Peshawar,PERSON_LOC,Critical,1
+Rizwan Ahmed,Lahore,PERSON_LOC,Medium,1
+Faisal Nawaz,Karachi,PERSON_LOC,Medium,1
+Muhammad Ali,Rawalpindi,PERSON_LOC,Medium,1
+Ahmed Khan,Lahore Zone 4,PERSON_LOC,Medium,1
+Ahmed Khan,Lahore,PERSON_LOC,Low,1
+Imran Butt,Rawalpindi,PERSON_LOC,Medium,1
+Shadow Cartel,Islamabad,PERSON_LOC,Critical,1
+Tariq Mehmood,Lahore,PERSON_LOC,Low,1
+Zubair Hassan,Multan,PERSON_LOC,Low,1
+Adnan Qureshi,Multan,PERSON_LOC,Medium,1
+Ahmed Khan,Multan,PERSON_LOC,Medium,1
+Rizwan Ahmed,Rawalpindi,PERSON_LOC,Medium,1
+Ahmed Khan,Islamabad,PERSON_LOC,Medium,2
+Militant Cell 7,Multan,PERSON_LOC,Low,1
+Kamran Sheikh,Peshawar,PERSON_LOC,Low,1
+Imran Butt,Rawalpindi,PERSON_LOC,Critical,1
+Militant Cell 7,Peshawar,PERSON_LOC,Medium,1
+Imran Butt,Rawalpindi,PERSON_LOC,High,1
+Zubair Hassan,Quetta,PERSON_LOC,Low,1
+Shahid Malik,Peshawar,PERSON_LOC,Critical,1
+Imran Butt,Peshawar,PERSON_LOC,Medium,2
+Shadow Cartel,Faisalabad,PERSON_LOC,Low,1
+Militant Cell 7,Quetta,PERSON_LOC,Medium,1
+Tariq Mehmood,Peshawar,PERSON_LOC,Low,1
+Adnan Qureshi,Islamabad,PERSON_LOC,Low,1
+Bilal Akhtar,Peshawar,PERSON_LOC,High,1
+Faisal Nawaz,Hyderabad,PERSON_LOC,Medium,1
+Shahid Malik,Faisalabad,PERSON_LOC,Medium,1
+Imran Butt,Lahore,PERSON_LOC,Critical,1
+Kamran Sheikh,Islamabad,PERSON_LOC,Medium,1
+Imran Butt,Lahore,PERSON_LOC,High,1
+Militant Cell 7,Rawalpindi,PERSON_LOC,Low,1
+Faisal Nawaz,Quetta,PERSON_LOC,High,1
+Trafficking Ring Alpha,Quetta,PERSON_LOC,High,1
+Muhammad Ali,Islamabad,PERSON_LOC,Low,2
+Bilal Akhtar,Multan,PERSON_LOC,High,1
+Shahid Malik,Multan,PERSON_LOC,Medium,1
+Imran Butt,Islamabad,PERSON_LOC,Medium,1
+Militant Cell 7,Islamabad,PERSON_LOC,Medium,2
+Shahid Malik,Karachi,PERSON_LOC,Low,1
+Zubair Hassan,Faisalabad,PERSON_LOC,Medium,1
+Graffiti,Karachi,PERSON_LOC,Low,1
+Ahmed Khan,Karachi,PERSON_LOC,Low,1
+Muhammad Ali,Faisalabad,PERSON_LOC,Critical,1
+Kamran Sheikh,Islamabad,PERSON_LOC,Low,1
+Kamran Sheikh,Rawalpindi,PERSON_LOC,Medium,1
+Usman Raza,Quetta,PERSON_LOC,Low,1
+Imran Butt,Faisalabad,PERSON_LOC,Low,1
+Bilal Akhtar,Quetta,PERSON_LOC,Medium,1
+Shahid Malik,Multan,PERSON_LOC,Low,1
+Militant Cell 7,Quetta,PERSON_LOC,Critical,1
+Usman Raza,Karachi,PERSON_LOC,Low,1
+Militant Cell 7,Lahore,PERSON_LOC,Critical,2
+Kamran Sheikh,Lahore,PERSON_LOC,Critical,1
+Bilal Akhtar,Peshawar,PERSON_LOC,Medium,1
+Zubair Hassan,Karachi,PERSON_LOC,Medium,1
+Rizwan Ahmed,Multan,PERSON_LOC,High,1
+Adnan Qureshi,Quetta,PERSON_LOC,Critical,1
+Adnan Qureshi,Islamabad,PERSON_LOC,High,2
+Militant Cell 7,Lahore,PERSON_LOC,Low,1
+Adnan Qureshi,Multan,PERSON_LOC,Low,1
+Shahid Malik,Islamabad,PERSON_LOC,Medium,1
+Trafficking Ring Alpha,Lahore,PERSON_LOC,Low,1
+Imran Butt,Karachi,PERSON_LOC,Medium,1
+Tariq Mehmood,Lahore,PERSON_LOC,Medium,1
+Arms Dealer Network,Peshawar,ORG_LOC,Medium,2
+Arms Dealer Network,Lahore,ORG_LOC,Medium,2
+National Bank,Islamabad,ORG_LOC,Medium,3
+Arms Dealer Network,Islamabad,ORG_LOC,Medium,2
+Shop,Islamabad,ORG_LOC,Low,3
+Army EOD,Karachi,ORG_LOC,Critical,4
+Army EOD,Rawalpindi,ORG_LOC,Critical,2
+Underground Network,Rawalpindi,ORG_LOC,Critical,1
+Complaint,Rawalpindi,ORG_LOC,Low,4
+Arms Dealer Network,Islamabad,ORG_LOC,High,1
+Underground Network,Faisalabad,ORG_LOC,Medium,2
+CCTV,Multan,ORG_LOC,Low,2
+Underground Network,Karachi,ORG_LOC,Critical,2
+Army,Multan,ORG_LOC,Critical,1
+Underground Network,Rawalpindi,ORG_LOC,Medium,2
+Complaint,Quetta,ORG_LOC,Low,5
+Black Market Ring,Quetta,ORG_LOC,Low,2
+CCTV,Faisalabad,ORG_LOC,Low,4
+Shop,Faisalabad,ORG_LOC,Low,1
+Al-Badar Network,Faisalabad,ORG_LOC,Low,1
+Army EOD,Quetta,ORG_LOC,Critical,3
+Arms Dealer Network,Quetta,ORG_LOC,Critical,1
+Al-Badar Network,Peshawar,ORG_LOC,High,2
+Complaint,Peshawar,ORG_LOC,Low,6
+Complaint,Multan,ORG_LOC,Low,4
+Customs,Faisalabad,ORG_LOC,Medium,6
+Black Market Ring,Peshawar,ORG_LOC,Low,1
+CCTV,Peshawar,ORG_LOC,Low,1
+Underground Network,Islamabad,ORG_LOC,High,1
+Complaint,Karachi,ORG_LOC,Low,8
+Black Market Ring,Karachi,ORG_LOC,Low,4
+Underground Network,Multan,ORG_LOC,Critical,1
+Underground Network,Peshawar,ORG_LOC,Critical,1
+National security committee,Peshawar,ORG_LOC,Critical,4
+National security committee,Lahore,ORG_LOC,Critical,2
+Al-Badar Network,Lahore,ORG_LOC,Critical,1
+NSC,Lahore,ORG_LOC,Critical,2
+Army EOD,Peshawar,ORG_LOC,Critical,2
+Al-Badar Network,Peshawar,ORG_LOC,Critical,2
+Arms Dealer Network,Lahore,ORG_LOC,Low,1
+Northern Alliance Group,Karachi,ORG_LOC,Low,2
+Arms Dealer Network,Peshawar,ORG_LOC,Low,2
+Northern Alliance Group,Peshawar Zone 4,ORG_LOC,Medium,1
+Arms Dealer Network,Islamabad,ORG_LOC,Low,1
+Black Market Ring,Faisalabad,ORG_LOC,High,1
+Northern Alliance Group,Karachi,ORG_LOC,High,1
+Underground Network,Multan,ORG_LOC,High,1
+Army,Islamabad,ORG_LOC,Critical,3
+Underground Network,Islamabad,ORG_LOC,Low,1
+CCTV,Islamabad,ORG_LOC,Low,2
+Northern Alliance Group,Quetta,ORG_LOC,Medium,1
+Navy,Islamabad,ORG_LOC,High,3
+Complaint,Faisalabad,ORG_LOC,Low,3
+Black Market Ring,Peshawar,ORG_LOC,Critical,2
+National security committee,Multan,ORG_LOC,Critical,2
+Army EOD,Hyderabad,ORG_LOC,Critical,1
+Underground Network,Faisalabad,ORG_LOC,Low,2
+Al-Badar Network,Multan,ORG_LOC,Low,2
+Al-Badar Network,Lahore,ORG_LOC,Low,1
+CCTV,Lahore,ORG_LOC,Low,4
+Northern Alliance Group,Faisalabad,ORG_LOC,Critical,1
+Al-Badar Network,Karachi,ORG_LOC,Medium,2
+NSC,Quetta,ORG_LOC,Critical,3
+NSC,Islamabad,ORG_LOC,Critical,1
+Customs,Islamabad,ORG_LOC,Medium,6
+Black Market Ring,Islamabad,ORG_LOC,Medium,4
+Underground Network,Karachi,ORG_LOC,Low,1
+Northern Alliance Group,Multan,ORG_LOC,Medium,1
+CCTV,Hyderabad,ORG_LOC,Low,2
+Navy,Faisalabad,ORG_LOC,High,1
+Complaint,Lahore,ORG_LOC,Low,2
+Black Market Ring,Hyderabad,ORG_LOC,Low,1
+Underground Network,Rawalpindi,ORG_LOC,Low,2
+Northern Alliance Group,Karachi,ORG_LOC,Medium,1
+NSC,Karachi,ORG_LOC,Critical,2
+Arms Dealer Network,Rawalpindi,ORG_LOC,Low,1
+CCTV,Rawalpindi,ORG_LOC,Low,4
+Black Market Ring,Karachi,ORG_LOC,High,2
+Interpol,Islamabad,ORG_LOC,High,3
+Black Market Ring,Karachi,ORG_LOC,Critical,1
+Black Market Ring,Lahore Zone 4,ORG_LOC,Medium,1
+Al-Badar Network,Peshawar,ORG_LOC,Medium,2
+Northern Alliance Group,Lahore,ORG_LOC,High,1
+Al-Badar Network,Faisalabad,ORG_LOC,Medium,1
+Underground Network,Hyderabad,ORG_LOC,Medium,1
+Army EOD,Islamabad,ORG_LOC,Critical,1
+Underground Network,Multan,ORG_LOC,Low,1
+Northern Alliance Group,Faisalabad,ORG_LOC,High,1
+NSC,Rawalpindi,ORG_LOC,Critical,1
+Northern Alliance Group,Peshawar,ORG_LOC,Medium,1
+Northern Alliance Group,Islamabad,ORG_LOC,Medium,1
+Underground Network,Multan,ORG_LOC,Medium,1
+Arms Dealer Network,Peshawar,ORG_LOC,High,1
+Underground Network,Faisalabad,ORG_LOC,High,1
+Arms Dealer Network,Faisalabad,ORG_LOC,Medium,1
+Army EOD,Lahore,ORG_LOC,Critical,2
+Underground Network,Islamabad,ORG_LOC,Medium,1
+Black Market Ring,Multan,ORG_LOC,Medium,1
+CCTV,Karachi,ORG_LOC,Low,1
+Al-Badar Network,Karachi Zone 4,ORG_LOC,Medium,1
+NSC,Faisalabad,ORG_LOC,Critical,1
+Al-Badar Network,Islamabad,ORG_LOC,Medium,1
+Underground Network,Quetta,ORG_LOC,Low,1
+Underground Network,Karachi Zone 4,ORG_LOC,Medium,1
+Arms Dealer Network,Quetta,ORG_LOC,High,1
+Arms Dealer Network,Multan,ORG_LOC,Low,2
+Complaint,Islamabad,ORG_LOC,Low,2
+Black Market Ring,Multan,ORG_LOC,High,1
+Underground Network,Quetta,ORG_LOC,Critical,1
+Northern Alliance Group,Lahore,ORG_LOC,Medium,1
+Black Market Ring,Islamabad,ORG_LOC,Critical,1
+Al-Badar Network,Peshawar,ORG_LOC,Low,1
+Army,Faisalabad,ORG_LOC,Critical,1
+Black Market Ring,Peshawar,ORG_LOC,Medium,1
+Northern Alliance Group,Islamabad,ORG_LOC,Critical,1
+Underground Network,Islamabad,ORG_LOC,Critical,1

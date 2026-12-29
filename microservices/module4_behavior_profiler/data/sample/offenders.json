@@ -1,0 +1,702 @@
+[
+    {
+        "offender_id": "OFF-1001",
+        "name": "Ahmed Khan",
+        "age": 60,
+        "gender": "Male",
+        "city": "Lahore",
+        "primary_crime": "Fraud",
+        "prior_convictions": 4,
+        "last_offense_date": "2025-09-08",
+        "risk_score_historical": 0.31,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1002",
+        "name": "Ahmed Khan",
+        "age": 53,
+        "gender": "Male",
+        "city": "Rawalpindi",
+        "primary_crime": "Burglary",
+        "prior_convictions": 9,
+        "last_offense_date": "2023-10-28",
+        "risk_score_historical": 0.72,
+        "associations": [
+            "OFF-1009",
+            "OFF-1025"
+        ]
+    },
+    {
+        "offender_id": "OFF-1003",
+        "name": "Ahmed Khan",
+        "age": 43,
+        "gender": "Male",
+        "city": "Islamabad",
+        "primary_crime": "Drug Possession",
+        "prior_convictions": 4,
+        "last_offense_date": "2023-10-09",
+        "risk_score_historical": 0.27,
+        "associations": [
+            "OFF-1028",
+            "OFF-1001"
+        ]
+    },
+    {
+        "offender_id": "OFF-1004",
+        "name": "Sara Gul",
+        "age": 21,
+        "gender": "Male",
+        "city": "Karachi",
+        "primary_crime": "Burglary",
+        "prior_convictions": 8,
+        "last_offense_date": "2024-02-24",
+        "risk_score_historical": 0.84,
+        "associations": [
+            "OFF-1008"
+        ]
+    },
+    {
+        "offender_id": "OFF-1005",
+        "name": "Ahmed Khan",
+        "age": 41,
+        "gender": "Female",
+        "city": "Islamabad",
+        "primary_crime": "Burglary",
+        "prior_convictions": 6,
+        "last_offense_date": "2024-06-16",
+        "risk_score_historical": 0.47,
+        "associations": [
+            "OFF-1017",
+            "OFF-1018"
+        ]
+    },
+    {
+        "offender_id": "OFF-1006",
+        "name": "Zainab Bibi",
+        "age": 52,
+        "gender": "Female",
+        "city": "Lahore",
+        "primary_crime": "Fraud",
+        "prior_convictions": 10,
+        "last_offense_date": "2026-03-18",
+        "risk_score_historical": 0.87,
+        "associations": [
+            "OFF-1030",
+            "OFF-1028"
+        ]
+    },
+    {
+        "offender_id": "OFF-1007",
+        "name": "Sana Malik",
+        "age": 43,
+        "gender": "Male",
+        "city": "Islamabad",
+        "primary_crime": "Cyber Crime",
+        "prior_convictions": 10,
+        "last_offense_date": "2024-05-04",
+        "risk_score_historical": 0.81,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1008",
+        "name": "Ali Raza",
+        "age": 49,
+        "gender": "Male",
+        "city": "Lahore",
+        "primary_crime": "Fraud",
+        "prior_convictions": 9,
+        "last_offense_date": "2025-02-19",
+        "risk_score_historical": 0.77,
+        "associations": [
+            "OFF-1048",
+            "OFF-1023",
+            "OFF-1042"
+        ]
+    },
+    {
+        "offender_id": "OFF-1009",
+        "name": "Ahmed Khan",
+        "age": 26,
+        "gender": "Male",
+        "city": "Faisalabad",
+        "primary_crime": "Cyber Crime",
+        "prior_convictions": 10,
+        "last_offense_date": "2025-03-14",
+        "risk_score_historical": 0.85,
+        "associations": [
+            "OFF-1004",
+            "OFF-1008"
+        ]
+    },
+    {
+        "offender_id": "OFF-1010",
+        "name": "Ahmed Khan",
+        "age": 48,
+        "gender": "Male",
+        "city": "Rawalpindi",
+        "primary_crime": "Drug Possession",
+        "prior_convictions": 8,
+        "last_offense_date": "2026-01-31",
+        "risk_score_historical": 0.71,
+        "associations": [
+            "OFF-1016",
+            "OFF-1017",
+            "OFF-1022"
+        ]
+    },
+    {
+        "offender_id": "OFF-1011",
+        "name": "Omar Farooq",
+        "age": 30,
+        "gender": "Male",
+        "city": "Islamabad",
+        "primary_crime": "Theft",
+        "prior_convictions": 3,
+        "last_offense_date": "2023-12-26",
+        "risk_score_historical": 0.32,
+        "associations": [
+            "OFF-1030",
+            "OFF-1017"
+        ]
+    },
+    {
+        "offender_id": "OFF-1012",
+        "name": "Omar Farooq",
+        "age": 25,
+        "gender": "Female",
+        "city": "Islamabad",
+        "primary_crime": "Assault",
+        "prior_convictions": 0,
+        "last_offense_date": "2025-06-15",
+        "risk_score_historical": 0.23,
+        "associations": [
+            "OFF-1017",
+            "OFF-1023"
+        ]
+    },
+    {
+        "offender_id": "OFF-1013",
+        "name": "Bilal Ahmed",
+        "age": 51,
+        "gender": "Male",
+        "city": "Islamabad",
+        "primary_crime": "Theft",
+        "prior_convictions": 2,
+        "last_offense_date": "2025-04-22",
+        "risk_score_historical": 0.19,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1014",
+        "name": "Hamza Sheikh",
+        "age": 60,
+        "gender": "Female",
+        "city": "Karachi",
+        "primary_crime": "Burglary",
+        "prior_convictions": 2,
+        "last_offense_date": "2024-02-13",
+        "risk_score_historical": 0.1,
+        "associations": [
+            "OFF-1041",
+            "OFF-1003",
+            "OFF-1028"
+        ]
+    },
+    {
+        "offender_id": "OFF-1015",
+        "name": "Ali Raza",
+        "age": 53,
+        "gender": "Male",
+        "city": "Lahore",
+        "primary_crime": "Drug Possession",
+        "prior_convictions": 0,
+        "last_offense_date": "2025-01-25",
+        "risk_score_historical": 0.05,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1016",
+        "name": "Bilal Ahmed",
+        "age": 41,
+        "gender": "Female",
+        "city": "Islamabad",
+        "primary_crime": "Drug Possession",
+        "prior_convictions": 1,
+        "last_offense_date": "2024-12-05",
+        "risk_score_historical": 0.09,
+        "associations": [
+            "OFF-1042"
+        ]
+    },
+    {
+        "offender_id": "OFF-1017",
+        "name": "Bilal Ahmed",
+        "age": 57,
+        "gender": "Male",
+        "city": "Faisalabad",
+        "primary_crime": "Drug Possession",
+        "prior_convictions": 2,
+        "last_offense_date": "2024-02-03",
+        "risk_score_historical": 0.09,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1018",
+        "name": "Omar Farooq",
+        "age": 26,
+        "gender": "Female",
+        "city": "Lahore",
+        "primary_crime": "Theft",
+        "prior_convictions": 10,
+        "last_offense_date": "2024-03-09",
+        "risk_score_historical": 0.85,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1019",
+        "name": "Zainab Bibi",
+        "age": 50,
+        "gender": "Male",
+        "city": "Lahore",
+        "primary_crime": "Assault",
+        "prior_convictions": 4,
+        "last_offense_date": "2025-10-29",
+        "risk_score_historical": 0.34,
+        "associations": [
+            "OFF-1017",
+            "OFF-1033"
+        ]
+    },
+    {
+        "offender_id": "OFF-1020",
+        "name": "Omar Farooq",
+        "age": 20,
+        "gender": "Male",
+        "city": "Faisalabad",
+        "primary_crime": "Fraud",
+        "prior_convictions": 0,
+        "last_offense_date": "2023-11-12",
+        "risk_score_historical": 0.15,
+        "associations": [
+            "OFF-1005"
+        ]
+    },
+    {
+        "offender_id": "OFF-1021",
+        "name": "Sana Malik",
+        "age": 57,
+        "gender": "Male",
+        "city": "Islamabad",
+        "primary_crime": "Burglary",
+        "prior_convictions": 0,
+        "last_offense_date": "2025-07-18",
+        "risk_score_historical": 0.05,
+        "associations": [
+            "OFF-1048",
+            "OFF-1025",
+            "OFF-1009"
+        ]
+    },
+    {
+        "offender_id": "OFF-1022",
+        "name": "Hamza Sheikh",
+        "age": 34,
+        "gender": "Male",
+        "city": "Karachi",
+        "primary_crime": "Assault",
+        "prior_convictions": 3,
+        "last_offense_date": "2023-08-30",
+        "risk_score_historical": 0.36,
+        "associations": [
+            "OFF-1043",
+            "OFF-1003"
+        ]
+    },
+    {
+        "offender_id": "OFF-1023",
+        "name": "Sara Gul",
+        "age": 36,
+        "gender": "Male",
+        "city": "Faisalabad",
+        "primary_crime": "Theft",
+        "prior_convictions": 4,
+        "last_offense_date": "2024-12-29",
+        "risk_score_historical": 0.36,
+        "associations": [
+            "OFF-1048"
+        ]
+    },
+    {
+        "offender_id": "OFF-1024",
+        "name": "Bilal Ahmed",
+        "age": 26,
+        "gender": "Male",
+        "city": "Faisalabad",
+        "primary_crime": "Assault",
+        "prior_convictions": 5,
+        "last_offense_date": "2024-07-22",
+        "risk_score_historical": 0.48,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1025",
+        "name": "Hamza Sheikh",
+        "age": 48,
+        "gender": "Male",
+        "city": "Islamabad",
+        "primary_crime": "Fraud",
+        "prior_convictions": 1,
+        "last_offense_date": "2025-01-14",
+        "risk_score_historical": 0.16,
+        "associations": [
+            "OFF-1007",
+            "OFF-1035",
+            "OFF-1032"
+        ]
+    },
+    {
+        "offender_id": "OFF-1026",
+        "name": "Sana Malik",
+        "age": 26,
+        "gender": "Male",
+        "city": "Rawalpindi",
+        "primary_crime": "Theft",
+        "prior_convictions": 4,
+        "last_offense_date": "2025-12-29",
+        "risk_score_historical": 0.53,
+        "associations": [
+            "OFF-1003"
+        ]
+    },
+    {
+        "offender_id": "OFF-1027",
+        "name": "Ali Raza",
+        "age": 43,
+        "gender": "Female",
+        "city": "Rawalpindi",
+        "primary_crime": "Cyber Crime",
+        "prior_convictions": 7,
+        "last_offense_date": "2023-10-27",
+        "risk_score_historical": 0.58,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1028",
+        "name": "Omar Farooq",
+        "age": 44,
+        "gender": "Male",
+        "city": "Karachi",
+        "primary_crime": "Drug Possession",
+        "prior_convictions": 1,
+        "last_offense_date": "2024-08-11",
+        "risk_score_historical": 0.05,
+        "associations": [
+            "OFF-1008"
+        ]
+    },
+    {
+        "offender_id": "OFF-1029",
+        "name": "Bilal Ahmed",
+        "age": 39,
+        "gender": "Female",
+        "city": "Karachi",
+        "primary_crime": "Assault",
+        "prior_convictions": 10,
+        "last_offense_date": "2025-04-01",
+        "risk_score_historical": 0.76,
+        "associations": [
+            "OFF-1007",
+            "OFF-1046"
+        ]
+    },
+    {
+        "offender_id": "OFF-1030",
+        "name": "Ali Raza",
+        "age": 32,
+        "gender": "Male",
+        "city": "Islamabad",
+        "primary_crime": "Theft",
+        "prior_convictions": 3,
+        "last_offense_date": "2025-04-01",
+        "risk_score_historical": 0.27,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1031",
+        "name": "Ali Raza",
+        "age": 56,
+        "gender": "Female",
+        "city": "Islamabad",
+        "primary_crime": "Assault",
+        "prior_convictions": 8,
+        "last_offense_date": "2025-11-22",
+        "risk_score_historical": 0.68,
+        "associations": [
+            "OFF-1029"
+        ]
+    },
+    {
+        "offender_id": "OFF-1032",
+        "name": "Bilal Ahmed",
+        "age": 56,
+        "gender": "Female",
+        "city": "Islamabad",
+        "primary_crime": "Burglary",
+        "prior_convictions": 10,
+        "last_offense_date": "2025-09-25",
+        "risk_score_historical": 0.84,
+        "associations": [
+            "OFF-1023",
+            "OFF-1005"
+        ]
+    },
+    {
+        "offender_id": "OFF-1033",
+        "name": "Hamza Sheikh",
+        "age": 53,
+        "gender": "Male",
+        "city": "Faisalabad",
+        "primary_crime": "Cyber Crime",
+        "prior_convictions": 6,
+        "last_offense_date": "2025-09-22",
+        "risk_score_historical": 0.54,
+        "associations": [
+            "OFF-1023",
+            "OFF-1007"
+        ]
+    },
+    {
+        "offender_id": "OFF-1034",
+        "name": "Sara Gul",
+        "age": 34,
+        "gender": "Male",
+        "city": "Karachi",
+        "primary_crime": "Fraud",
+        "prior_convictions": 2,
+        "last_offense_date": "2024-06-04",
+        "risk_score_historical": 0.24,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1035",
+        "name": "Bilal Ahmed",
+        "age": 28,
+        "gender": "Male",
+        "city": "Lahore",
+        "primary_crime": "Burglary",
+        "prior_convictions": 10,
+        "last_offense_date": "2026-02-20",
+        "risk_score_historical": 0.95,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1036",
+        "name": "Hamza Sheikh",
+        "age": 22,
+        "gender": "Male",
+        "city": "Islamabad",
+        "primary_crime": "Assault",
+        "prior_convictions": 8,
+        "last_offense_date": "2024-09-19",
+        "risk_score_historical": 0.78,
+        "associations": [
+            "OFF-1045"
+        ]
+    },
+    {
+        "offender_id": "OFF-1037",
+        "name": "Ahmed Khan",
+        "age": 46,
+        "gender": "Male",
+        "city": "Faisalabad",
+        "primary_crime": "Fraud",
+        "prior_convictions": 4,
+        "last_offense_date": "2023-09-16",
+        "risk_score_historical": 0.34,
+        "associations": [
+            "OFF-1021",
+            "OFF-1041",
+            "OFF-1040"
+        ]
+    },
+    {
+        "offender_id": "OFF-1038",
+        "name": "Sana Malik",
+        "age": 56,
+        "gender": "Male",
+        "city": "Islamabad",
+        "primary_crime": "Fraud",
+        "prior_convictions": 2,
+        "last_offense_date": "2025-10-04",
+        "risk_score_historical": 0.1,
+        "associations": [
+            "OFF-1040"
+        ]
+    },
+    {
+        "offender_id": "OFF-1039",
+        "name": "Bilal Ahmed",
+        "age": 29,
+        "gender": "Male",
+        "city": "Lahore",
+        "primary_crime": "Burglary",
+        "prior_convictions": 6,
+        "last_offense_date": "2024-05-27",
+        "risk_score_historical": 0.62,
+        "associations": [
+            "OFF-1007",
+            "OFF-1017",
+            "OFF-1046"
+        ]
+    },
+    {
+        "offender_id": "OFF-1040",
+        "name": "Hamza Sheikh",
+        "age": 35,
+        "gender": "Female",
+        "city": "Karachi",
+        "primary_crime": "Drug Possession",
+        "prior_convictions": 5,
+        "last_offense_date": "2024-05-22",
+        "risk_score_historical": 0.48,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1041",
+        "name": "Hamza Sheikh",
+        "age": 36,
+        "gender": "Male",
+        "city": "Islamabad",
+        "primary_crime": "Theft",
+        "prior_convictions": 2,
+        "last_offense_date": "2025-09-04",
+        "risk_score_historical": 0.29,
+        "associations": [
+            "OFF-1011",
+            "OFF-1008",
+            "OFF-1050"
+        ]
+    },
+    {
+        "offender_id": "OFF-1042",
+        "name": "Sana Malik",
+        "age": 35,
+        "gender": "Male",
+        "city": "Karachi",
+        "primary_crime": "Fraud",
+        "prior_convictions": 7,
+        "last_offense_date": "2025-02-06",
+        "risk_score_historical": 0.69,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1043",
+        "name": "Omar Farooq",
+        "age": 55,
+        "gender": "Female",
+        "city": "Faisalabad",
+        "primary_crime": "Fraud",
+        "prior_convictions": 3,
+        "last_offense_date": "2025-05-17",
+        "risk_score_historical": 0.18,
+        "associations": [
+            "OFF-1032"
+        ]
+    },
+    {
+        "offender_id": "OFF-1044",
+        "name": "Hamza Sheikh",
+        "age": 60,
+        "gender": "Male",
+        "city": "Faisalabad",
+        "primary_crime": "Fraud",
+        "prior_convictions": 3,
+        "last_offense_date": "2024-11-11",
+        "risk_score_historical": 0.33,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1045",
+        "name": "Omar Farooq",
+        "age": 27,
+        "gender": "Male",
+        "city": "Islamabad",
+        "primary_crime": "Assault",
+        "prior_convictions": 5,
+        "last_offense_date": "2025-12-03",
+        "risk_score_historical": 0.6,
+        "associations": [
+            "OFF-1036",
+            "OFF-1030"
+        ]
+    },
+    {
+        "offender_id": "OFF-1046",
+        "name": "Zainab Bibi",
+        "age": 28,
+        "gender": "Female",
+        "city": "Islamabad",
+        "primary_crime": "Drug Possession",
+        "prior_convictions": 3,
+        "last_offense_date": "2025-01-17",
+        "risk_score_historical": 0.43,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1047",
+        "name": "Bilal Ahmed",
+        "age": 33,
+        "gender": "Female",
+        "city": "Islamabad",
+        "primary_crime": "Fraud",
+        "prior_convictions": 3,
+        "last_offense_date": "2024-10-24",
+        "risk_score_historical": 0.23,
+        "associations": [
+            "OFF-1010",
+            "OFF-1043",
+            "OFF-1025"
+        ]
+    },
+    {
+        "offender_id": "OFF-1048",
+        "name": "Sara Gul",
+        "age": 46,
+        "gender": "Male",
+        "city": "Lahore",
+        "primary_crime": "Burglary",
+        "prior_convictions": 4,
+        "last_offense_date": "2025-07-02",
+        "risk_score_historical": 0.41,
+        "associations": []
+    },
+    {
+        "offender_id": "OFF-1049",
+        "name": "Bilal Ahmed",
+        "age": 54,
+        "gender": "Male",
+        "city": "Rawalpindi",
+        "primary_crime": "Assault",
+        "prior_convictions": 2,
+        "last_offense_date": "2024-09-26",
+        "risk_score_historical": 0.15,
+        "associations": [
+            "OFF-1017",
+            "OFF-1026"
+        ]
+    },
+    {
+        "offender_id": "OFF-1050",
+        "name": "Zainab Bibi",
+        "age": 49,
+        "gender": "Female",
+        "city": "Karachi",
+        "primary_crime": "Drug Possession",
+        "prior_convictions": 9,
+        "last_offense_date": "2024-05-26",
+        "risk_score_historical": 0.76,
+        "associations": [
+            "OFF-1034"
+        ]
+    }
+]

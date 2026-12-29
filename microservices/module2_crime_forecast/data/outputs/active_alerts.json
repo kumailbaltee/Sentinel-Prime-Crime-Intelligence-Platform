@@ -1,0 +1,38 @@
+[
+    {
+        "id": "20240427103000",
+        "timestamp": "2026-04-27 05:41:54",
+        "level": "Critical",
+        "confidence": 94.5,
+        "message": "AUTOMATED ALERT: Critical risk detected in Gulberg area!",
+        "details": {
+            "city": "Lahore",
+            "severity_input": 9,
+            "hour": 22
+        }
+    },
+    {
+        "id": "20240427111500",
+        "timestamp": "2026-04-27 05:11:54",
+        "level": "High",
+        "confidence": 88.2,
+        "message": "AUTOMATED ALERT: High risk of vehicle theft near Blue Area.",
+        "details": {
+            "city": "Islamabad",
+            "severity_input": 7,
+            "hour": 23
+        }
+    },
+    {
+        "id": "20240427120500",
+        "timestamp": "2026-04-27 03:56:54",
+        "level": "High",
+        "confidence": 82.1,
+        "message": "AUTOMATED ALERT: High suspicious activity reported in Saddar.",
+        "details": {
+            "city": "Rawalpindi",
+            "severity_input": 8,
+            "hour": 1
+        }
+    }
+]

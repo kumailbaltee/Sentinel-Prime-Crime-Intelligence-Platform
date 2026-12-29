@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sentinel Prime - Entity Relationship Network</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a0a0a;
+            color: #fff;
+            font-family: Arial, sans-serif;
+        }
+
+        #header {
+            background: #111;
+            padding: 20px 30px;
+            border-bottom: 1px solid #222;
+        }
+
+        #header h1 {
+            color: #e74c3c;
+            font-size: 22px;
+            letter-spacing: 3px;
+        }
+
+        #header p {
+            color: #888;
+            font-size: 12px;
+            margin-top: 5px;
+        }
+
+        #legend {
+            position: absolute;
+            top: 100px;
+            right: 20px;
+            background: #111;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #222;
+            z-index: 100;
+        }
+
+        #legend h3 {
+            color: #fff;
+            font-size: 12px;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 6px 0;
+            font-size: 11px;
+            color: #ccc;
+        }
+
+        .legend-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        #network {
+            width: 100%;
+            height: calc(100vh - 80px);
+        }
+
+        #stats {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background: #111;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #222;
+        }
+
+        #stats p {
+            font-size: 12px;
+            color: #888;
+            margin: 3px 0;
+        }
+
+        #stats span {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="header">
+        <h1>🛡️ SENTINEL PRIME — ENTITY RELATIONSHIP NETWORK</h1>
+        <p>Module 3: Threat Intelligence Analyzer — Entity Mapping</p>
+    </div>
+
+    <div id="legend">
+        <h3>NODE TYPES</h3>
+        <div class="legend-item">
+            <div class="legend-dot" style="background:#e74c3c"></div> Person
+        </div>
+        <div class="legend-item">
+            <div class="legend-dot" style="background:#3498db"></div> Organization
+        </div>
+        <div class="legend-item">
+            <div class="legend-dot" style="background:#2ecc71"></div> Location
+        </div>
+        <h3 style="margin-top:12px">THREAT LEVEL</h3>
+        <div class="legend-item">
+            <div class="legend-dot" style="background:#e74c3c"></div> Critical
+        </div>
+        <div class="legend-item">
+            <div class="legend-dot" style="background:#e67e22"></div> High
+        </div>
+        <div class="legend-item">
+            <div class="legend-dot" style="background:#f39c12"></div> Medium
+        </div>
+        <div class="legend-item">
+            <div class="legend-dot" style="background:#2ecc71"></div> Low
+        </div>
+    </div>
+
+    <div id="stats">
+        <p>Total Nodes: <span>48</span></p>
+        <p>Total Edges: <span>100</span></p>
+        <p>Relationships: <span>626</span></p>
+    </div>
+
+    <div id="network"></div>
+
+    <script>
+        var nodes = new vis.DataSet([{ "id": 0, "label": "Ahmed Khan", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 1, "label": "Northern Alliance Group", "color": "#3498db", "type": "org", "size": 15 }, { "id": 2, "label": "Sialkot", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 3, "label": "Adnan Qureshi", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 4, "label": "National Bank", "color": "#3498db", "type": "org", "size": 15 }, { "id": 5, "label": "Militant Cell 7", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 6, "label": "Hyderabad", "color": "#3498db", "type": "org", "size": 15 }, { "id": 7, "label": "Kamran Sheikh", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 8, "label": "Shadow Cartel", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 9, "label": "Shop", "color": "#3498db", "type": "org", "size": 15 }, { "id": 10, "label": "Graffiti", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 11, "label": "CCTV", "color": "#3498db", "type": "org", "size": 15 }, { "id": 12, "label": "Usman Raza", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 13, "label": "Navy", "color": "#3498db", "type": "org", "size": 15 }, { "id": 14, "label": "Lahore", "color": "#3498db", "type": "org", "size": 15 }, { "id": 15, "label": "Karachi", "color": "#3498db", "type": "org", "size": 15 }, { "id": 16, "label": "Shahid Malik", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 17, "label": "Complaint", "color": "#3498db", "type": "org", "size": 15 }, { "id": 18, "label": "Peshawar", "color": "#3498db", "type": "org", "size": 15 }, { "id": 19, "label": "Zubair Hassan", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 20, "label": "Army", "color": "#3498db", "type": "org", "size": 15 }, { "id": 21, "label": "Underground Network", "color": "#3498db", "type": "org", "size": 15 }, { "id": 22, "label": "Multan", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 23, "label": "Tariq Mehmood", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 24, "label": "Black Market Ring", "color": "#3498db", "type": "org", "size": 15 }, { "id": 25, "label": "Muhammad Ali", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 26, "label": "Army EOD", "color": "#3498db", "type": "org", "size": 15 }, { "id": 27, "label": "Arms Dealer Network", "color": "#3498db", "type": "org", "size": 15 }, { "id": 28, "label": "Rawalpindi", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 29, "label": "Interpol", "color": "#3498db", "type": "org", "size": 15 }, { "id": 30, "label": "Faisal Nawaz", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 31, "label": "Trafficking Ring Alpha", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 32, "label": "Gang", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 33, "label": "Al-Badar Network", "color": "#3498db", "type": "org", "size": 15 }, { "id": 34, "label": "Bilal Akhtar", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 35, "label": "Rizwan Ahmed", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 36, "label": "Imran Butt", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 37, "label": "NSC", "color": "#3498db", "type": "org", "size": 15 }, { "id": 38, "label": "Quetta", "color": "#3498db", "type": "org", "size": 15 }, { "id": 39, "label": "National security committee", "color": "#3498db", "type": "org", "size": 15 }, { "id": 40, "label": "Customs", "color": "#3498db", "type": "org", "size": 15 }, { "id": 41, "label": "Faisalabad", "color": "#e74c3c", "type": "person", "size": 20 }, { "id": 42, "label": "Islamabad", "color": "#2ecc71", "type": "location", "size": 15 }, { "id": 43, "label": "Islamabad Zone", "color": "#2ecc71", "type": "location", "size": 15 }, { "id": 44, "label": "Peshawar Zone 4", "color": "#2ecc71", "type": "location", "size": 15 }, { "id": 45, "label": "Lahore Zone 4", "color": "#2ecc71", "type": "location", "size": 15 }, { "id": 46, "label": "Faisalabad Zone 4", "color": "#2ecc71", "type": "location", "size": 15 }, { "id": 47, "label": "Karachi Zone 4", "color": "#2ecc71", "type": "location", "size": 15 }]);
+        var edges = new vis.DataSet([{ "id": 0, "from": 0, "to": 1, "color": "#f39c12", "width": 3, "title": "Threat: Medium | Count: 2" }, { "id": 1, "from": 2, "to": 1, "color": "#f39c12", "width": 2, "title": "Threat: Medium | Count: 1" }, { "id": 2, "from": 3, "to": 4, "color": "#f39c12", "width": 3, "title": "Threat: Medium | Count: 2" }, { "id": 3, "from": 5, "to": 6, "color": "#2ecc71", "width": 3, "title": "Threat: Low | Count: 2" }, { "id": 4, "from": 7, "to": 6, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 5, "from": 8, "to": 9, "color": "#2ecc71", "width": 5, "title": "Threat: Low | Count: 4" }, { "id": 6, "from": 10, "to": 11, "color": "#2ecc71", "width": 25, "title": "Threat: Low | Count: 24" }, { "id": 7, "from": 2, "to": 11, "color": "#2ecc71", "width": 5, "title": "Threat: Low | Count: 4" }, { "id": 8, "from": 12, "to": 13, "color": "#e67e22", "width": 3, "title": "Threat: High | Count: 2" }, { "id": 9, "from": 12, "to": 14, "color": "#e67e22", "width": 2, "title": "Threat: High | Count: 1" }, { "id": 10, "from": 8, "to": 15, "color": "#2ecc71", "width": 3, "title": "Threat: Low | Count: 2" }, { "id": 11, "from": 16, "to": 17, "color": "#2ecc71", "width": 5, "title": "Threat: Low | Count: 4" }, { "id": 12, "from": 12, "to": 18, "color": "#f39c12", "width": 2, "title": "Threat: Medium | Count: 1" }, { "id": 13, "from": 19, "to": 20, "color": "#e74c3c", "width": 2, "title": "Threat: Critical | Count: 1" }, { "id": 14, "from": 19, "to": 6, "color": "#e74c3c", "width": 2, "title": "Threat: Critical | Count: 1" }, { "id": 15, "from": 8, "to": 17, "color": "#2ecc71", "width": 5, "title": "Threat: Low | Count: 4" }, { "id": 16, "from": 2, "to": 1, "color": "#e67e22", "width": 2, "title": "Threat: High | Count: 1" }, { "id": 17, "from": 12, "to": 21, "color": "#e74c3c", "width": 2, "title": "Threat: Critical | Count: 1" }, { "id": 18, "from": 22, "to": 4, "color": "#f39c12", "width": 3, "title": "Threat: Medium | Count: 2" }, { "id": 19, "from": 22, "to": 1, "color": "#f39c12", "width": 2, "title": "Threat: Medium | Count: 1" }, { "id": 20, "from": 3, "to": 1, "color": "#f39c12", "width": 4, "title": "Threat: Medium | Count: 3" }, { "id": 21, "from": 23, "to": 17, "color": "#2ecc71", "width": 5, "title": "Threat: Low | Count: 4" }, { "id": 22, "from": 23, "to": 24, "color": "#2ecc71", "width": 3, "title": "Threat: Low | Count: 2" }, { "id": 23, "from": 25, "to": 11, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 24, "from": 16, "to": 26, "color": "#e74c3c", "width": 3, "title": "Threat: Critical | Count: 2" }, { "id": 25, "from": 16, "to": 27, "color": "#e74c3c", "width": 2, "title": "Threat: Critical | Count: 1" }, { "id": 26, "from": 28, "to": 29, "color": "#e67e22", "width": 3, "title": "Threat: High | Count: 2" }, { "id": 27, "from": 28, "to": 24, "color": "#e67e22", "width": 2, "title": "Threat: High | Count: 1" }, { "id": 28, "from": 30, "to": 26, "color": "#e74c3c", "width": 4, "title": "Threat: Critical | Count: 3" }, { "id": 29, "from": 16, "to": 6, "color": "#e67e22", "width": 3, "title": "Threat: High | Count: 2" }, { "id": 30, "from": 31, "to": 6, "color": "#e67e22", "width": 3, "title": "Threat: High | Count: 2" }, { "id": 31, "from": 25, "to": 1, "color": "#f39c12", "width": 2, "title": "Threat: Medium | Count: 1" }, { "id": 32, "from": 32, "to": 1, "color": "#f39c12", "width": 4, "title": "Threat: Medium | Count: 3" }, { "id": 33, "from": 2, "to": 33, "color": "#2ecc71", "width": 5, "title": "Threat: Low | Count: 4" }, { "id": 34, "from": 30, "to": 4, "color": "#f39c12", "width": 3, "title": "Threat: Medium | Count: 2" }, { "id": 35, "from": 34, "to": 26, "color": "#e74c3c", "width": 2, "title": "Threat: Critical | Count: 1" }, { "id": 36, "from": 35, "to": 14, "color": "#e67e22", "width": 3, "title": "Threat: High | Count: 2" }, { "id": 37, "from": 0, "to": 17, "color": "#2ecc71", "width": 3, "title": "Threat: Low | Count: 2" }, { "id": 38, "from": 10, "to": 24, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 39, "from": 16, "to": 24, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 40, "from": 16, "to": 11, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 41, "from": 3, "to": 17, "color": "#2ecc71", "width": 4, "title": "Threat: Low | Count: 3" }, { "id": 42, "from": 3, "to": 33, "color": "#2ecc71", "width": 3, "title": "Threat: Low | Count: 2" }, { "id": 43, "from": 2, "to": 17, "color": "#2ecc71", "width": 6, "title": "Threat: Low | Count: 5" }, { "id": 44, "from": 36, "to": 37, "color": "#e74c3c", "width": 4, "title": "Threat: Critical | Count: 3" }, { "id": 45, "from": 36, "to": 6, "color": "#e74c3c", "width": 3, "title": "Threat: Critical | Count: 2" }, { "id": 46, "from": 7, "to": 29, "color": "#e67e22", "width": 4, "title": "Threat: High | Count: 3" }, { "id": 47, "from": 7, "to": 38, "color": "#f39c12", "width": 2, "title": "Threat: Medium | Count: 1" }, { "id": 48, "from": 2, "to": 33, "color": "#e74c3c", "width": 2, "title": "Threat: Critical | Count: 1" }, { "id": 49, "from": 2, "to": 39, "color": "#e74c3c", "width": 6, "title": "Threat: Critical | Count: 5" }, { "id": 50, "from": 30, "to": 38, "color": "#f39c12", "width": 2, "title": "Threat: Medium | Count: 1" }, { "id": 51, "from": 30, "to": 40, "color": "#f39c12", "width": 3, "title": "Threat: Medium | Count: 2" }, { "id": 52, "from": 31, "to": 6, "color": "#f39c12", "width": 2, "title": "Threat: Medium | Count: 1" }, { "id": 53, "from": 3, "to": 6, "color": "#f39c12", "width": 3, "title": "Threat: Medium | Count: 2" }, { "id": 54, "from": 7, "to": 4, "color": "#f39c12", "width": 2, "title": "Threat: Medium | Count: 1" }, { "id": 55, "from": 2, "to": 9, "color": "#2ecc71", "width": 5, "title": "Threat: Low | Count: 4" }, { "id": 56, "from": 19, "to": 9, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 57, "from": 23, "to": 9, "color": "#2ecc71", "width": 6, "title": "Threat: Low | Count: 5" }, { "id": 58, "from": 31, "to": 9, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 59, "from": 34, "to": 17, "color": "#2ecc71", "width": 4, "title": "Threat: Low | Count: 3" }, { "id": 60, "from": 34, "to": 24, "color": "#2ecc71", "width": 3, "title": "Threat: Low | Count: 2" }, { "id": 61, "from": 10, "to": 1, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 62, "from": 35, "to": 1, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 63, "from": 35, "to": 11, "color": "#2ecc71", "width": 3, "title": "Threat: Low | Count: 2" }, { "id": 64, "from": 2, "to": 1, "color": "#2ecc71", "width": 3, "title": "Threat: Low | Count: 2" }, { "id": 65, "from": 34, "to": 21, "color": "#e74c3c", "width": 2, "title": "Threat: Critical | Count: 1" }, { "id": 66, "from": 34, "to": 39, "color": "#e74c3c", "width": 2, "title": "Threat: Critical | Count: 1" }, { "id": 67, "from": 28, "to": 27, "color": "#e74c3c", "width": 2, "title": "Threat: Critical | Count: 1" }, { "id": 68, "from": 28, "to": 39, "color": "#e74c3c", "width": 2, "title": "Threat: Critical | Count: 1" }, { "id": 69, "from": 7, "to": 27, "color": "#e74c3c", "width": 2, "title": "Threat: Critical | Count: 1" }, { "id": 70, "from": 7, "to": 39, "color": "#e74c3c", "width": 5, "title": "Threat: Critical | Count: 4" }, { "id": 71, "from": 35, "to": 39, "color": "#e74c3c", "width": 2, "title": "Threat: Critical | Count: 1" }, { "id": 72, "from": 35, "to": 6, "color": "#f39c12", "width": 4, "title": "Threat: Medium | Count: 3" }, { "id": 73, "from": 2, "to": 24, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 74, "from": 2, "to": 4, "color": "#f39c12", "width": 2, "title": "Threat: Medium | Count: 1" }, { "id": 75, "from": 7, "to": 13, "color": "#e67e22", "width": 2, "title": "Threat: High | Count: 1" }, { "id": 76, "from": 16, "to": 27, "color": "#f39c12", "width": 3, "title": "Threat: Medium | Count: 2" }, { "id": 77, "from": 32, "to": 27, "color": "#f39c12", "width": 2, "title": "Threat: Medium | Count: 1" }, { "id": 78, "from": 12, "to": 39, "color": "#e74c3c", "width": 2, "title": "Threat: Critical | Count: 1" }, { "id": 79, "from": 25, "to": 27, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 80, "from": 35, "to": 38, "color": "#f39c12", "width": 3, "title": "Threat: Medium | Count: 2" }, { "id": 81, "from": 35, "to": 1, "color": "#f39c12", "width": 2, "title": "Threat: Medium | Count: 1" }, { "id": 82, "from": 35, "to": 9, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 83, "from": 35, "to": 38, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 84, "from": 35, "to": 27, "color": "#2ecc71", "width": 3, "title": "Threat: Low | Count: 2" }, { "id": 85, "from": 7, "to": 40, "color": "#f39c12", "width": 4, "title": "Threat: Medium | Count: 3" }, { "id": 86, "from": 30, "to": 1, "color": "#e67e22", "width": 2, "title": "Threat: High | Count: 1" }, { "id": 87, "from": 12, "to": 9, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 88, "from": 12, "to": 38, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 89, "from": 12, "to": 21, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 90, "from": 41, "to": 29, "color": "#e67e22", "width": 3, "title": "Threat: High | Count: 2" }, { "id": 91, "from": 12, "to": 17, "color": "#2ecc71", "width": 3, "title": "Threat: Low | Count: 2" }, { "id": 92, "from": 0, "to": 39, "color": "#e74c3c", "width": 3, "title": "Threat: Critical | Count: 2" }, { "id": 93, "from": 36, "to": 20, "color": "#e74c3c", "width": 3, "title": "Threat: Critical | Count: 2" }, { "id": 94, "from": 30, "to": 17, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 95, "from": 35, "to": 21, "color": "#2ecc71", "width": 2, "title": "Threat: Low | Count: 1" }, { "id": 96, "from": 0, "to": 11, "color": "#2ecc71", "width": 3, "title": "Threat: Low | Count: 2" }, { "id": 97, "from": 36, "to": 1, "color": "#f39c12", "width": 2, "title": "Threat: Medium | Count: 1" }, { "id": 98, "from": 19, "to": 40, "color": "#f39c12", "width": 5, "title": "Threat: Medium | Count: 4" }, { "id": 99, "from": 19, "to": 6, "color": "#f39c12", "width": 4, "title": "Threat: Medium | Count: 3" }]);
+
+        var container = document.getElementById('network');
+        var data = { nodes: nodes, edges: edges };
+        var options = {
+            nodes: {
+                shape: 'dot',
+                font: { color: '#ffffff', size: 12 },
+                borderWidth: 2
+            },
+            edges: {
+                smooth: { type: 'continuous' },
+                arrows: { to: { enabled: true, scaleFactor: 0.5 } }
+            },
+            physics: {
+                stabilization: true,
+                barnesHut: {
+                    gravitationalConstant: -3000,
+                    springLength: 150
+                }
+            },
+            interaction: {
+                hover: true,
+                tooltipDelay: 100
+            }
+        };
+
+        var network = new vis.Network(container, data, options);
+    </script>
+</body>
+
+</html>

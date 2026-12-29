@@ -1,0 +1,49 @@
+{
+    "// Sentinel Prime": "F5 picks the configuration in the list. 'Debug the platform' starts the API with the debugger attached and opens Chrome on the client.",
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug the platform (API + client)",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/apps/server/index.js",
+            "cwd": "${workspaceFolder}/apps/server",
+            "envFile": "${workspaceFolder}/apps/server/.env",
+            "console": "integratedTerminal",
+            "skipFiles": ["<node_internals>/**"],
+            "outFiles": ["${workspaceFolder}/apps/server/**/*.js"]
+        },
+        {
+            "name": "API server only",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/apps/server/index.js",
+            "cwd": "${workspaceFolder}/apps/server",
+            "envFile": "${workspaceFolder}/apps/server/.env",
+            "console": "integratedTerminal",
+            "skipFiles": ["<node_internals>/**"]
+        },
+        {
+            "name": "Client only (Chrome)",
+            "type": "chrome",
+            "request": "launch",
+            "url": "http://localhost:3000",
+            "webRoot": "${workspaceFolder}/apps/client/src"
+        },
+        {
+            "name": "ML service (Python)",
+            "type": "debugpy",
+            "request": "launch",
+            "name": "Sentinel Prime ML service",
+            "program": "${workspaceFolder}/apps/ml-service/app.py",
+            "cwd": "${workspaceFolder}/apps/ml-service",
+            "console": "integratedTerminal"
+        }
+    ],
+    "compounds": [
+        {
+            "name": "API + client",
+            "configurations": ["Debug the platform (API + client)", "Client only (Chrome)"]
+        }
+    ]
+}

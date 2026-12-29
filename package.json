@@ -1,0 +1,33 @@
+{
+  "name": "sentinel-prime-crime-intelligence-platform",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Integrated crime intelligence and investigation management platform (SZABIST FYP 2026)",
+  "license": "UNLICENSED",
+  "scripts": {
+    "setup": "scripts\\setup.bat",
+    "start": "scripts\\run.bat",
+    "stop": "scripts\\stop.bat",
+    "env:init": "node scripts/init-env.js",
+    "db:schema": "psql -U postgres -d sentinel_prime -f database/schema.sql",
+    "db:seed": "psql -U postgres -d sentinel_prime -f database/seed.sql",
+    "db:migrate": "node scripts/migrate-db.js",
+    "create:admin": "node apps/server/create-admin.js",
+    "reset:users": "node apps/server/reset-installation.js",
+    "dev:all": "node scripts/dev.js",
+    "dev:server": "npm --prefix apps/server run dev",
+    "dev:client": "npm --prefix apps/client start",
+    "dev:ml": "python apps/ml-service/app.py",
+    "build": "npm --prefix apps/client run build",
+    "serve": "npm --prefix apps/server start",
+    "docker:up": "docker compose up -d --build",
+    "docker:down": "docker compose down",
+    "docker:logs": "docker compose logs -f",
+    "test": "node tests/e2e/client-contract.feature.test.js && node tests/e2e/modules-1-8.feature.test.js && node tests/e2e/module8-enhancements.feature.test.js && node tests/e2e/module9-personnel-resources.feature.test.js && node tests/e2e/fir-validation.feature.test.js && node tests/e2e/auth-otp.feature.test.js && node tests/e2e/evidence-vault.feature.test.js && node tests/e2e/role-workspaces.feature.test.js && node tests/e2e/rbac.feature.test.js && node tests/e2e/session.feature.test.js && node tests/e2e/access-requests.feature.test.js",
+    "test:e2e": "node tests/e2e/client-contract.feature.test.js && node tests/e2e/modules-1-8.feature.test.js && node tests/e2e/module8-enhancements.feature.test.js && node tests/e2e/module9-personnel-resources.feature.test.js && node tests/e2e/fir-validation.feature.test.js && node tests/e2e/auth-otp.feature.test.js && node tests/e2e/evidence-vault.feature.test.js && node tests/e2e/role-workspaces.feature.test.js && node tests/e2e/rbac.feature.test.js && node tests/e2e/session.feature.test.js && node tests/e2e/access-requests.feature.test.js",
+    "check": "node --check apps/server/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

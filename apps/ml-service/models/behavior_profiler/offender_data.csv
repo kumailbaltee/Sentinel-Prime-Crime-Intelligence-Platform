@@ -1,0 +1,1501 @@
+offender_id,age,gender,prior_offenses,crime_types,time_between_offenses_days,sentence_served_months,has_gang_affiliation,drug_related,violence_history,reoffended
+1,61,Male,5,"Murder,Kidnapping,Assault,Robbery,Cybercrime",337,83,0,0,1,0
+2,50,Male,5,"Vehicle Theft,Kidnapping,Cybercrime,Theft,Fraud",1485,109,0,0,1,0
+3,35,Female,5,"Kidnapping,Assault,Fraud,Vehicle Theft,Theft",604,47,0,0,1,1
+4,63,Female,4,"Kidnapping,Murder,Assault,Theft",784,42,0,0,1,0
+5,29,Male,2,"Vehicle Theft,Fraud",391,75,0,0,0,0
+6,39,Male,2,"Vehicle Theft,Assault",1297,101,0,0,1,0
+7,24,Female,0,Vehicle Theft,0,81,1,1,0,1
+8,48,Male,4,"Fraud,Theft,Assault,Kidnapping",1641,41,0,1,1,1
+9,21,Male,1,Kidnapping,268,66,0,1,0,0
+10,20,Male,2,"Robbery,Cybercrime",595,51,0,0,0,0
+11,60,Female,4,"Robbery,Vehicle Theft,Assault,Theft",822,40,0,0,1,0
+12,51,Male,2,"Kidnapping,Assault",1560,58,1,0,1,0
+13,55,Male,2,"Cybercrime,Murder",1185,36,1,0,1,0
+14,62,Male,2,"Vehicle Theft,Fraud",900,68,0,1,0,0
+15,46,Male,1,Theft,1108,95,0,0,1,0
+16,25,Male,2,"Murder,Cybercrime",1671,77,0,0,1,0
+17,25,Male,1,Murder,1316,99,0,0,1,0
+18,21,Male,3,"Cybercrime,Vehicle Theft,Fraud",280,67,0,0,0,0
+19,22,Male,1,Theft,591,112,0,0,1,0
+20,19,Male,1,Kidnapping,701,79,0,0,1,0
+21,40,Male,4,"Murder,Kidnapping,Vehicle Theft,Assault",524,18,0,1,1,1
+22,45,Male,0,Theft,0,55,0,0,0,0
+23,58,Male,2,"Cybercrime,Kidnapping",1323,100,0,1,0,0
+24,52,Male,0,Assault,0,16,0,0,1,1
+25,64,Male,2,"Murder,Robbery",1720,6,0,0,1,0
+26,53,Male,2,"Kidnapping,Assault",1193,107,0,0,1,0
+27,19,Male,2,"Robbery,Cybercrime",406,16,1,0,0,1
+28,19,Male,1,Fraud,253,39,0,1,1,0
+29,42,Male,1,Vehicle Theft,1014,13,1,1,0,0
+30,34,Male,1,Theft,474,8,0,0,0,0
+31,60,Female,2,"Fraud,Vehicle Theft",1703,54,1,1,0,0
+32,21,Male,1,Cybercrime,328,55,1,0,1,1
+33,25,Female,3,"Cybercrime,Assault,Fraud",993,10,1,0,1,0
+34,19,Male,2,"Cybercrime,Vehicle Theft",1147,112,0,0,0,0
+35,60,Female,0,Kidnapping,0,112,0,0,1,0
+36,46,Female,1,Theft,224,118,0,0,0,0
+37,22,Male,1,Kidnapping,899,112,0,0,1,0
+38,26,Male,1,Murder,1505,109,0,1,1,0
+39,62,Male,2,"Robbery,Theft",1563,8,0,0,0,0
+40,41,Male,3,"Vehicle Theft,Cybercrime,Theft",234,38,1,1,0,0
+41,41,Male,1,Vehicle Theft,1675,110,1,0,0,0
+42,45,Female,2,"Theft,Murder",1353,71,0,0,1,0
+43,49,Male,0,Cybercrime,0,18,0,0,1,0
+44,19,Male,0,Robbery,0,118,0,1,0,0
+45,55,Female,1,Assault,617,26,0,1,1,1
+46,54,Male,1,Cybercrime,814,55,0,1,0,0
+47,31,Male,2,"Kidnapping,Cybercrime",1705,110,0,0,0,0
+48,43,Female,1,Cybercrime,1477,82,1,0,0,0
+49,46,Female,1,Fraud,1607,58,0,0,0,0
+50,30,Female,2,"Cybercrime,Kidnapping",1228,69,0,0,0,0
+51,39,Male,1,Vehicle Theft,575,75,0,1,0,0
+52,42,Male,4,"Theft,Assault,Robbery,Vehicle Theft",174,63,0,1,1,1
+53,55,Male,3,"Fraud,Robbery,Vehicle Theft",1061,118,1,0,0,0
+54,42,Male,0,Assault,0,37,0,1,1,1
+55,34,Male,1,Vehicle Theft,1186,80,0,1,0,0
+56,24,Female,3,"Murder,Cybercrime,Kidnapping",1038,120,0,1,1,1
+57,59,Female,4,"Theft,Fraud,Cybercrime,Vehicle Theft",898,118,0,0,0,0
+58,23,Female,1,Fraud,802,111,0,0,1,1
+59,30,Male,5,"Fraud,Murder,Kidnapping,Assault,Robbery",1443,10,0,0,1,1
+60,39,Male,3,"Vehicle Theft,Theft,Murder",1760,64,0,0,1,0
+61,37,Male,1,Theft,1594,22,0,0,0,0
+62,53,Male,0,Cybercrime,0,5,0,1,0,0
+63,52,Male,2,"Murder,Kidnapping",593,82,0,0,1,0
+64,18,Male,1,Theft,111,28,1,0,0,0
+65,42,Male,3,"Vehicle Theft,Murder,Theft",115,5,0,1,1,1
+66,32,Female,2,"Assault,Cybercrime",1047,27,0,1,1,0
+67,36,Male,4,"Cybercrime,Theft,Vehicle Theft,Robbery",1429,42,0,0,0,0
+68,61,Male,2,"Murder,Cybercrime",1774,3,0,0,1,0
+69,24,Male,1,Assault,529,84,0,0,1,0
+70,54,Female,2,"Vehicle Theft,Robbery",1185,18,0,1,0,0
+71,23,Male,0,Fraud,0,94,0,0,0,0
+72,34,Male,1,Kidnapping,1787,54,1,1,0,0
+73,57,Male,1,Assault,66,40,0,0,1,0
+74,21,Male,1,Theft,1261,9,0,1,0,0
+75,30,Male,1,Theft,505,44,0,0,1,0
+76,60,Male,1,Vehicle Theft,1516,95,0,1,0,0
+77,58,Female,3,"Cybercrime,Kidnapping,Murder",1537,56,0,1,1,1
+78,36,Male,1,Cybercrime,114,81,0,0,1,0
+79,45,Male,2,"Cybercrime,Assault",1727,65,0,1,1,0
+80,53,Male,1,Cybercrime,446,17,0,0,0,0
+81,46,Male,0,Fraud,0,78,1,0,0,0
+82,61,Female,3,"Vehicle Theft,Cybercrime,Robbery",1198,44,1,0,0,0
+83,28,Male,2,"Assault,Theft",94,20,1,0,1,0
+84,26,Female,2,"Murder,Assault",843,4,0,0,1,0
+85,43,Female,3,"Kidnapping,Vehicle Theft,Assault",1304,102,0,0,1,0
+86,35,Male,2,"Assault,Murder",357,97,0,0,1,0
+87,46,Female,1,Vehicle Theft,74,62,1,0,0,0
+88,33,Male,3,"Fraud,Theft,Kidnapping",1725,67,0,0,0,0
+89,32,Female,2,"Vehicle Theft,Fraud",1650,52,0,0,0,0
+90,57,Male,0,Murder,0,57,0,0,1,0
+91,33,Male,4,"Cybercrime,Vehicle Theft,Murder,Robbery",298,12,0,0,1,1
+92,53,Female,2,"Robbery,Fraud",731,99,1,0,1,0
+93,20,Female,5,"Murder,Cybercrime,Assault,Robbery,Vehicle Theft",1543,47,0,0,1,1
+94,51,Male,3,"Murder,Theft,Cybercrime",504,87,1,0,1,1
+95,60,Male,5,"Assault,Robbery,Theft,Vehicle Theft,Kidnapping",71,3,0,0,1,0
+96,24,Female,1,Robbery,1204,71,0,0,0,0
+97,29,Male,3,"Assault,Theft,Robbery",596,18,0,0,1,0
+98,40,Female,1,Cybercrime,1051,115,0,0,1,1
+99,37,Male,2,"Murder,Fraud",511,2,0,1,1,1
+100,40,Male,1,Murder,671,49,1,0,1,0
+101,51,Male,2,"Kidnapping,Robbery",42,86,0,1,1,1
+102,25,Female,2,"Cybercrime,Fraud",502,67,0,1,0,0
+103,34,Female,1,Kidnapping,1028,62,1,0,1,0
+104,51,Male,3,"Assault,Theft,Kidnapping",1166,95,0,1,1,1
+105,30,Male,2,"Robbery,Assault",1229,54,0,1,1,1
+106,55,Male,3,"Kidnapping,Assault,Fraud",801,108,0,0,1,0
+107,38,Male,4,"Cybercrime,Fraud,Theft,Vehicle Theft",1190,99,1,0,0,0
+108,21,Male,0,Murder,0,29,0,0,1,0
+109,55,Male,1,Assault,574,51,0,0,1,0
+110,43,Male,0,Assault,0,77,1,1,1,0
+111,51,Male,2,"Vehicle Theft,Theft",1722,1,1,0,0,0
+112,18,Female,2,"Vehicle Theft,Robbery",1068,17,0,0,0,0
+113,30,Male,2,"Theft,Kidnapping",1726,98,1,1,0,0
+114,65,Female,4,"Assault,Theft,Fraud,Robbery",1289,16,0,0,1,0
+115,25,Male,1,Vehicle Theft,611,46,0,0,0,0
+116,40,Female,4,"Vehicle Theft,Robbery,Theft,Kidnapping",526,115,1,1,1,1
+117,41,Female,3,"Fraud,Cybercrime,Theft",41,101,0,1,0,0
+118,49,Male,2,"Robbery,Vehicle Theft",76,40,0,0,1,0
+119,30,Female,0,Assault,0,103,1,1,1,0
+120,27,Male,4,"Murder,Fraud,Kidnapping,Vehicle Theft",1114,84,0,0,1,0
+121,19,Male,3,"Vehicle Theft,Fraud,Murder",1788,62,0,0,1,0
+122,37,Male,1,Vehicle Theft,1100,4,0,0,1,0
+123,57,Male,3,"Robbery,Fraud,Kidnapping",670,78,0,0,0,0
+124,31,Male,2,"Fraud,Vehicle Theft",1375,27,0,0,0,0
+125,39,Male,4,"Robbery,Theft,Murder,Kidnapping",1584,106,0,0,1,1
+126,56,Male,2,"Vehicle Theft,Robbery",861,98,0,0,0,0
+127,55,Male,1,Kidnapping,1262,73,1,1,0,0
+128,27,Female,4,"Kidnapping,Fraud,Assault,Robbery",1566,56,0,0,1,0
+129,32,Female,0,Robbery,0,35,0,0,0,0
+130,45,Male,0,Robbery,0,63,0,1,0,0
+131,26,Male,1,Cybercrime,1538,32,0,0,0,0
+132,46,Male,4,"Assault,Theft,Kidnapping,Murder",237,62,0,0,1,0
+133,36,Male,4,"Kidnapping,Murder,Robbery,Vehicle Theft",1207,103,0,1,1,1
+134,36,Female,2,"Robbery,Kidnapping",1550,38,1,1,1,0
+135,45,Male,4,"Fraud,Vehicle Theft,Kidnapping,Assault",992,83,0,0,1,0
+136,50,Male,4,"Kidnapping,Cybercrime,Murder,Assault",1580,104,0,0,1,0
+137,20,Male,2,"Vehicle Theft,Fraud",452,119,0,1,0,0
+138,52,Male,3,"Robbery,Cybercrime,Theft",880,42,0,1,0,0
+139,41,Female,0,Vehicle Theft,0,27,0,0,0,0
+140,39,Male,1,Robbery,1076,61,0,0,0,0
+141,43,Female,0,Kidnapping,0,12,1,0,0,0
+142,26,Male,0,Murder,0,58,0,0,1,0
+143,36,Male,2,"Assault,Kidnapping",937,61,0,1,1,1
+144,24,Male,5,"Theft,Vehicle Theft,Assault,Kidnapping,Cybercrime",1074,66,1,0,1,1
+145,48,Male,0,Cybercrime,0,98,0,1,0,0
+146,21,Female,2,"Assault,Vehicle Theft",1566,46,0,1,1,0
+147,47,Male,2,"Assault,Murder",699,2,0,0,1,1
+148,27,Male,1,Theft,552,49,0,0,0,0
+149,21,Male,2,"Murder,Vehicle Theft",1453,59,0,0,1,0
+150,25,Male,3,"Kidnapping,Fraud,Murder",1341,71,0,0,1,0
+151,47,Male,2,"Murder,Fraud",133,30,1,0,1,0
+152,26,Male,5,"Kidnapping,Robbery,Assault,Vehicle Theft,Fraud",778,86,0,1,1,1
+153,21,Male,2,"Kidnapping,Assault",173,79,0,0,1,0
+154,37,Male,4,"Fraud,Robbery,Vehicle Theft,Theft",1328,27,0,0,0,0
+155,28,Male,1,Vehicle Theft,992,15,1,1,1,1
+156,55,Male,0,Vehicle Theft,0,39,0,0,0,0
+157,44,Male,1,Fraud,460,81,0,0,1,0
+158,58,Male,0,Kidnapping,0,35,0,0,0,0
+159,26,Female,0,Kidnapping,0,64,1,0,0,0
+160,61,Male,0,Assault,0,84,0,0,1,0
+161,19,Male,2,"Cybercrime,Vehicle Theft",764,27,0,0,1,0
+162,31,Male,2,"Theft,Assault",675,75,0,0,1,0
+163,36,Male,1,Vehicle Theft,395,8,0,0,0,0
+164,20,Male,0,Vehicle Theft,0,68,0,1,0,0
+165,63,Male,2,"Vehicle Theft,Robbery",1117,40,0,0,0,0
+166,62,Male,0,Murder,0,55,0,0,1,0
+167,31,Male,1,Kidnapping,1006,93,0,0,0,0
+168,54,Female,4,"Kidnapping,Vehicle Theft,Assault,Theft",1404,83,0,1,1,0
+169,19,Male,4,"Assault,Fraud,Robbery,Theft",554,113,0,0,1,1
+170,49,Female,0,Vehicle Theft,0,53,0,0,0,0
+171,49,Female,3,"Fraud,Robbery,Kidnapping",144,120,0,0,0,0
+172,65,Male,4,"Murder,Assault,Cybercrime,Robbery",482,86,0,0,1,1
+173,53,Male,0,Cybercrime,0,81,0,0,0,0
+174,37,Male,0,Cybercrime,0,112,0,1,1,1
+175,33,Male,3,"Assault,Theft,Kidnapping",1544,27,0,0,1,1
+176,58,Female,1,Kidnapping,1495,50,0,1,1,1
+177,61,Female,3,"Assault,Kidnapping,Theft",1058,86,0,0,1,0
+178,50,Male,2,"Murder,Cybercrime",630,8,0,1,1,0
+179,23,Male,1,Robbery,1800,38,0,0,0,0
+180,46,Female,2,"Fraud,Kidnapping",1302,80,0,0,0,0
+181,38,Male,1,Murder,1655,82,0,0,1,0
+182,30,Male,4,"Fraud,Vehicle Theft,Robbery,Cybercrime",376,57,0,0,0,0
+183,40,Male,0,Theft,0,27,0,0,0,0
+184,61,Male,5,"Murder,Vehicle Theft,Kidnapping,Theft,Assault",1503,83,0,1,1,1
+185,48,Male,1,Vehicle Theft,1130,82,0,1,0,0
+186,26,Male,2,"Kidnapping,Murder",1585,64,0,0,1,0
+187,43,Male,2,"Assault,Murder",1254,69,0,1,1,0
+188,61,Female,4,"Kidnapping,Vehicle Theft,Fraud,Theft",1258,114,1,0,0,0
+189,63,Male,1,Theft,743,37,0,0,0,0
+190,51,Male,0,Cybercrime,0,93,0,1,0,0
+191,60,Male,2,"Theft,Murder",980,91,0,1,1,0
+192,23,Female,0,Robbery,0,63,1,1,1,1
+193,54,Male,0,Vehicle Theft,0,106,0,0,1,0
+194,54,Male,2,"Assault,Vehicle Theft",374,0,0,0,1,0
+195,49,Male,3,"Murder,Cybercrime,Theft",752,69,0,1,1,1
+196,62,Male,3,"Robbery,Assault,Vehicle Theft",1690,17,0,0,1,0
+197,44,Male,4,"Murder,Cybercrime,Kidnapping,Assault",1688,85,0,1,1,0
+198,30,Male,4,"Assault,Fraud,Vehicle Theft,Theft",771,0,1,0,1,1
+199,46,Female,4,"Kidnapping,Robbery,Fraud,Assault",1674,36,0,0,1,1
+200,56,Male,5,"Robbery,Fraud,Assault,Kidnapping,Theft",529,100,1,0,1,0
+201,49,Male,1,Theft,117,58,0,0,0,0
+202,21,Male,2,"Kidnapping,Murder",1074,104,1,1,1,1
+203,64,Male,3,"Theft,Fraud,Murder",1519,53,1,1,1,1
+204,21,Female,3,"Robbery,Theft,Murder",357,51,0,0,1,1
+205,41,Male,0,Murder,0,99,0,0,1,0
+206,44,Male,0,Fraud,0,82,0,0,1,0
+207,47,Male,1,Assault,1345,87,0,0,1,0
+208,55,Male,0,Cybercrime,0,7,1,0,0,0
+209,29,Female,3,"Kidnapping,Cybercrime,Fraud",501,66,0,0,0,0
+210,63,Male,0,Kidnapping,0,64,0,1,0,0
+211,48,Male,2,"Vehicle Theft,Murder",1118,12,0,0,1,0
+212,31,Male,2,"Fraud,Assault",1752,74,0,0,1,0
+213,36,Male,3,"Kidnapping,Murder,Assault",1490,83,0,1,1,0
+214,48,Male,5,"Vehicle Theft,Murder,Fraud,Robbery,Cybercrime",1007,18,0,1,1,1
+215,23,Male,1,Assault,621,12,0,0,1,0
+216,24,Male,1,Vehicle Theft,1164,49,0,0,0,0
+217,44,Female,1,Fraud,344,74,0,0,0,0
+218,65,Female,0,Fraud,0,119,0,1,0,0
+219,46,Male,4,"Cybercrime,Robbery,Fraud,Vehicle Theft",1668,11,0,1,1,1
+220,62,Male,1,Fraud,546,91,0,1,1,0
+221,34,Male,2,"Kidnapping,Murder",611,113,0,1,1,0
+222,23,Male,1,Kidnapping,258,99,1,0,0,0
+223,24,Male,2,"Fraud,Murder",470,44,0,0,1,0
+224,42,Female,0,Vehicle Theft,0,94,1,1,1,0
+225,22,Male,1,Robbery,872,113,0,0,1,0
+226,41,Male,3,"Fraud,Vehicle Theft,Robbery",1558,57,0,0,0,0
+227,35,Male,1,Assault,506,68,1,1,1,0
+228,54,Male,3,"Fraud,Assault,Theft",1327,5,0,1,1,1
+229,44,Male,4,"Theft,Fraud,Robbery,Assault",403,106,0,0,1,0
+230,47,Male,3,"Murder,Cybercrime,Vehicle Theft",964,85,1,0,1,1
+231,38,Female,1,Robbery,1731,9,1,1,0,0
+232,28,Male,1,Kidnapping,730,49,0,0,0,0
+233,24,Female,5,"Fraud,Vehicle Theft,Murder,Robbery,Cybercrime",389,54,0,0,1,1
+234,28,Female,3,"Robbery,Cybercrime,Murder",1043,0,0,0,1,1
+235,48,Female,2,"Cybercrime,Fraud",889,82,0,0,0,0
+236,22,Male,2,"Fraud,Robbery",320,69,0,1,0,0
+237,23,Male,4,"Theft,Murder,Robbery,Kidnapping",52,20,0,0,1,1
+238,41,Male,2,"Robbery,Assault",1282,91,0,0,1,0
+239,52,Male,0,Fraud,0,99,0,1,1,1
+240,27,Male,0,Theft,0,44,0,1,0,0
+241,45,Male,2,"Fraud,Assault",258,96,0,0,1,0
+242,38,Male,5,"Robbery,Kidnapping,Vehicle Theft,Assault,Cybercrime",656,102,0,0,1,0
+243,51,Male,0,Assault,0,70,0,1,1,0
+244,37,Male,2,"Kidnapping,Cybercrime",1455,61,0,0,0,0
+245,51,Male,2,"Assault,Robbery",1502,101,0,0,1,0
+246,33,Male,1,Vehicle Theft,320,76,0,1,0,0
+247,60,Female,0,Assault,0,109,0,0,1,0
+248,55,Male,1,Murder,420,102,0,0,1,0
+249,44,Male,2,"Kidnapping,Assault",248,77,0,1,1,0
+250,45,Male,3,"Cybercrime,Murder,Kidnapping",1438,120,0,0,1,1
+251,38,Male,4,"Murder,Assault,Robbery,Vehicle Theft",88,96,1,0,1,0
+252,23,Male,6,"Kidnapping,Fraud,Robbery,Theft,Cybercrime,Murder",136,7,0,0,1,1
+253,23,Male,0,Vehicle Theft,0,114,0,0,0,0
+254,57,Female,3,"Vehicle Theft,Murder,Fraud",1078,73,0,0,1,0
+255,19,Male,4,"Assault,Murder,Kidnapping,Fraud",245,8,0,0,1,1
+256,40,Male,3,"Theft,Cybercrime,Vehicle Theft",1229,8,0,0,0,0
+257,35,Female,5,"Cybercrime,Murder,Assault,Vehicle Theft,Robbery",292,12,1,1,1,1
+258,33,Male,1,Fraud,667,46,0,1,0,0
+259,36,Male,2,"Theft,Murder",1797,83,1,0,1,0
+260,62,Male,1,Robbery,1640,95,0,0,0,0
+261,40,Male,3,"Assault,Robbery,Fraud",329,14,0,0,1,1
+262,39,Male,4,"Murder,Vehicle Theft,Assault,Theft",579,111,0,0,1,1
+263,56,Female,2,"Kidnapping,Cybercrime",457,6,0,0,0,0
+264,43,Male,2,"Cybercrime,Vehicle Theft",941,22,0,0,1,0
+265,36,Male,5,"Fraud,Vehicle Theft,Theft,Robbery,Murder",938,50,1,0,1,0
+266,50,Male,1,Robbery,1662,71,0,0,0,0
+267,26,Female,3,"Robbery,Vehicle Theft,Fraud",1555,46,0,0,0,0
+268,40,Male,4,"Fraud,Cybercrime,Murder,Kidnapping",315,101,0,0,1,1
+269,47,Male,1,Fraud,125,76,1,0,0,0
+270,29,Male,1,Murder,1133,19,1,0,1,0
+271,61,Male,1,Robbery,836,111,0,0,1,0
+272,62,Female,1,Theft,1505,120,0,0,0,0
+273,50,Male,0,Robbery,0,93,0,0,0,0
+274,51,Male,1,Kidnapping,991,48,0,1,0,0
+275,61,Male,0,Robbery,0,119,0,0,0,0
+276,61,Male,1,Assault,615,95,1,0,1,0
+277,37,Male,4,"Assault,Cybercrime,Robbery,Kidnapping",1480,103,0,0,1,0
+278,19,Male,3,"Assault,Vehicle Theft,Theft",501,35,0,0,1,0
+279,46,Male,5,"Murder,Cybercrime,Robbery,Fraud,Vehicle Theft",384,62,0,0,1,1
+280,30,Male,2,"Kidnapping,Theft",1581,51,0,0,0,0
+281,28,Female,1,Robbery,733,67,1,0,1,0
+282,57,Female,4,"Vehicle Theft,Robbery,Fraud,Cybercrime",217,28,1,0,0,0
+283,56,Male,4,"Kidnapping,Cybercrime,Assault,Robbery",506,60,0,1,1,1
+284,61,Male,1,Cybercrime,1757,4,0,0,0,0
+285,25,Male,1,Cybercrime,457,106,0,0,0,0
+286,53,Male,1,Theft,1610,119,0,0,0,0
+287,34,Male,0,Cybercrime,0,29,0,0,0,0
+288,54,Male,2,"Robbery,Assault",1727,116,1,0,1,0
+289,18,Female,4,"Murder,Kidnapping,Fraud,Assault",224,13,0,0,1,1
+290,60,Female,0,Cybercrime,0,44,0,0,0,0
+291,47,Male,1,Robbery,951,8,0,0,0,0
+292,59,Male,4,"Murder,Kidnapping,Assault,Vehicle Theft",326,58,1,1,1,1
+293,55,Male,1,Assault,1152,105,0,1,1,0
+294,54,Female,3,"Robbery,Cybercrime,Fraud",1540,9,0,0,0,0
+295,62,Male,5,"Theft,Fraud,Cybercrime,Kidnapping,Murder",1098,84,0,0,1,0
+296,57,Male,2,"Robbery,Theft",882,104,1,0,1,0
+297,18,Male,2,"Assault,Vehicle Theft",424,108,0,0,1,0
+298,36,Female,0,Murder,0,83,0,0,1,0
+299,21,Male,1,Theft,1460,56,0,0,1,0
+300,63,Male,0,Vehicle Theft,0,3,1,0,0,0
+301,65,Male,0,Vehicle Theft,0,106,0,0,0,0
+302,64,Male,4,"Fraud,Kidnapping,Cybercrime,Assault",716,22,0,0,1,0
+303,42,Female,2,"Robbery,Kidnapping",1188,102,1,0,0,0
+304,28,Male,4,"Kidnapping,Assault,Murder,Robbery",406,47,0,0,1,0
+305,41,Female,1,Fraud,1782,9,0,1,1,0
+306,50,Male,6,"Robbery,Murder,Fraud,Kidnapping,Vehicle Theft,Theft",447,46,1,0,1,1
+307,23,Male,2,"Murder,Vehicle Theft",784,55,0,1,1,1
+308,43,Female,1,Kidnapping,752,117,0,1,1,1
+309,40,Male,4,"Robbery,Vehicle Theft,Assault,Theft",639,82,0,1,1,1
+310,46,Male,2,"Theft,Kidnapping",1637,119,1,0,1,0
+311,64,Male,2,"Cybercrime,Assault",1209,77,0,0,1,0
+312,19,Male,1,Cybercrime,1394,112,1,0,1,1
+313,30,Female,1,Assault,72,80,0,0,1,0
+314,47,Female,2,"Kidnapping,Vehicle Theft",869,1,0,0,0,0
+315,29,Female,1,Robbery,801,4,1,1,1,0
+316,39,Male,1,Cybercrime,881,118,0,0,0,0
+317,28,Male,1,Fraud,97,78,0,0,1,0
+318,28,Male,3,"Kidnapping,Fraud,Robbery",1538,81,0,0,0,0
+319,33,Female,2,"Theft,Fraud",120,45,0,0,1,0
+320,46,Male,3,"Assault,Vehicle Theft,Robbery",838,107,1,0,1,0
+321,26,Male,3,"Kidnapping,Assault,Fraud",323,103,1,0,1,0
+322,60,Male,5,"Assault,Cybercrime,Theft,Kidnapping,Vehicle Theft",918,98,0,1,1,1
+323,36,Male,0,Murder,0,107,1,0,1,0
+324,64,Male,2,"Robbery,Cybercrime",217,64,0,0,0,0
+325,38,Female,2,"Vehicle Theft,Cybercrime",418,44,1,0,0,0
+326,29,Male,1,Murder,835,47,1,1,1,0
+327,23,Male,1,Vehicle Theft,794,34,0,1,0,0
+328,28,Male,3,"Fraud,Cybercrime,Kidnapping",1055,80,0,1,0,0
+329,51,Male,1,Cybercrime,908,36,0,0,0,0
+330,61,Male,3,"Fraud,Theft,Robbery",752,30,0,0,0,0
+331,31,Male,0,Kidnapping,0,97,0,0,1,0
+332,62,Female,1,Murder,651,83,1,1,1,1
+333,44,Male,1,Kidnapping,77,56,0,0,1,0
+334,55,Male,2,"Robbery,Cybercrime",1146,4,0,1,0,0
+335,57,Female,4,"Cybercrime,Vehicle Theft,Murder,Robbery",1519,24,1,0,1,1
+336,21,Male,3,"Theft,Fraud,Vehicle Theft",1162,84,0,1,0,0
+337,40,Male,3,"Vehicle Theft,Fraud,Robbery",1243,78,1,1,0,1
+338,32,Male,2,"Fraud,Cybercrime",232,113,0,0,0,0
+339,37,Male,1,Vehicle Theft,155,74,0,1,0,0
+340,40,Female,2,"Kidnapping,Theft",608,46,0,0,0,0
+341,48,Male,1,Assault,624,65,0,1,1,0
+342,64,Male,4,"Kidnapping,Assault,Cybercrime,Vehicle Theft",243,5,0,0,1,0
+343,39,Male,0,Assault,0,104,0,0,1,0
+344,53,Male,3,"Cybercrime,Theft,Vehicle Theft",1078,60,0,1,0,0
+345,52,Male,1,Kidnapping,648,102,0,0,0,0
+346,57,Male,3,"Murder,Cybercrime,Assault",1037,97,0,0,1,0
+347,63,Male,2,"Robbery,Cybercrime",34,118,0,0,0,0
+348,32,Male,3,"Robbery,Assault,Fraud",948,116,1,0,1,0
+349,31,Male,5,"Fraud,Cybercrime,Kidnapping,Assault,Robbery",618,64,0,0,1,0
+350,63,Male,3,"Robbery,Fraud,Assault",367,54,0,1,1,0
+351,32,Male,2,"Vehicle Theft,Fraud",574,15,0,0,0,0
+352,41,Male,2,"Robbery,Vehicle Theft",918,4,0,0,0,0
+353,43,Male,7,"Cybercrime,Robbery,Assault,Theft,Murder,Kidnapping,Vehicle Theft",808,31,1,1,1,1
+354,32,Male,1,Theft,830,7,1,0,0,0
+355,27,Female,1,Theft,75,99,0,0,1,0
+356,57,Female,2,"Robbery,Cybercrime",191,30,0,0,0,0
+357,46,Male,2,"Robbery,Assault",1032,119,1,0,1,0
+358,62,Female,3,"Cybercrime,Robbery,Vehicle Theft",1422,28,1,1,0,1
+359,50,Male,4,"Theft,Murder,Robbery,Assault",1498,109,0,0,1,0
+360,51,Female,1,Murder,236,65,0,0,1,0
+361,64,Female,3,"Kidnapping,Fraud,Murder",664,109,0,0,1,0
+362,56,Female,5,"Kidnapping,Robbery,Assault,Vehicle Theft,Fraud",537,117,0,1,1,1
+363,63,Female,0,Assault,0,111,0,1,1,0
+364,56,Female,5,"Assault,Cybercrime,Theft,Murder,Vehicle Theft",855,78,0,1,1,1
+365,26,Male,2,"Theft,Fraud",1001,21,1,0,0,0
+366,45,Female,2,"Vehicle Theft,Cybercrime",644,92,0,0,1,0
+367,20,Female,3,"Kidnapping,Vehicle Theft,Assault",861,21,1,0,1,1
+368,35,Male,3,"Kidnapping,Cybercrime,Theft",1713,62,0,1,0,0
+369,29,Male,1,Kidnapping,680,90,1,1,0,0
+370,47,Male,4,"Vehicle Theft,Kidnapping,Assault,Theft",766,13,0,1,1,1
+371,33,Male,2,"Robbery,Vehicle Theft",934,64,0,1,0,0
+372,40,Male,2,"Robbery,Cybercrime",1605,50,0,1,0,0
+373,28,Male,1,Assault,1185,50,0,0,1,0
+374,18,Male,3,"Theft,Robbery,Cybercrime",1174,9,0,0,0,0
+375,19,Male,2,"Fraud,Robbery",372,13,1,1,1,1
+376,19,Male,1,Theft,628,56,0,0,0,0
+377,58,Male,6,"Fraud,Cybercrime,Kidnapping,Theft,Murder,Robbery",904,72,0,0,1,1
+378,58,Male,2,"Robbery,Fraud",1530,54,0,0,0,0
+379,44,Male,1,Murder,899,109,1,1,1,0
+380,63,Male,3,"Murder,Theft,Vehicle Theft",71,56,0,1,1,0
+381,65,Male,1,Fraud,292,80,0,1,1,0
+382,25,Male,3,"Fraud,Assault,Cybercrime",686,118,0,1,1,1
+383,57,Male,0,Kidnapping,0,92,0,0,0,0
+384,57,Male,1,Robbery,1782,27,0,1,0,0
+385,40,Male,2,"Theft,Murder",1415,104,0,0,1,0
+386,31,Male,2,"Cybercrime,Kidnapping",40,32,0,1,1,1
+387,24,Male,1,Murder,1134,38,1,0,1,1
+388,27,Male,0,Vehicle Theft,0,61,0,0,1,0
+389,65,Male,0,Cybercrime,0,116,1,1,0,0
+390,55,Male,1,Vehicle Theft,1782,106,0,1,0,0
+391,42,Male,2,"Kidnapping,Murder",446,53,0,0,1,0
+392,46,Male,1,Assault,211,116,0,0,1,0
+393,58,Female,0,Kidnapping,0,66,0,0,0,0
+394,37,Male,0,Assault,0,21,0,0,1,0
+395,53,Male,2,"Assault,Cybercrime",1660,2,0,1,1,1
+396,36,Male,2,"Robbery,Kidnapping",102,87,0,0,0,0
+397,30,Male,0,Assault,0,59,0,0,1,0
+398,32,Male,4,"Kidnapping,Vehicle Theft,Fraud,Cybercrime",1272,6,0,0,0,1
+399,43,Male,3,"Fraud,Vehicle Theft,Theft",76,118,0,0,0,0
+400,56,Male,2,"Fraud,Murder",1799,45,0,0,1,0
+401,65,Female,1,Theft,1081,68,0,0,0,0
+402,54,Male,1,Robbery,813,31,0,1,0,0
+403,46,Male,1,Murder,932,68,0,0,1,0
+404,59,Male,5,"Vehicle Theft,Kidnapping,Theft,Fraud,Robbery",344,16,0,0,1,1
+405,61,Female,2,"Theft,Assault",1066,96,0,0,1,0
+406,41,Male,1,Fraud,1671,65,0,0,0,0
+407,25,Male,0,Assault,0,41,0,0,1,0
+408,58,Male,2,"Kidnapping,Fraud",1345,88,0,0,0,0
+409,41,Male,2,"Cybercrime,Robbery",641,22,0,0,1,0
+410,20,Female,2,"Theft,Vehicle Theft",461,93,0,1,0,0
+411,25,Female,2,"Vehicle Theft,Theft",820,53,0,0,0,0
+412,54,Male,2,"Murder,Vehicle Theft",1674,44,0,0,1,0
+413,43,Male,3,"Vehicle Theft,Fraud,Kidnapping",142,30,1,0,1,0
+414,50,Male,1,Assault,91,94,0,0,1,0
+415,64,Male,2,"Vehicle Theft,Murder",1415,83,0,0,1,0
+416,57,Female,0,Murder,0,114,0,1,1,1
+417,27,Male,2,"Murder,Robbery",844,38,0,0,1,0
+418,22,Female,1,Cybercrime,1113,92,0,0,0,0
+419,58,Female,3,"Vehicle Theft,Kidnapping,Robbery",880,46,0,1,1,1
+420,24,Female,1,Fraud,627,25,0,1,0,0
+421,23,Male,6,"Assault,Murder,Fraud,Robbery,Kidnapping,Cybercrime",1685,114,1,0,1,1
+422,30,Male,4,"Vehicle Theft,Fraud,Robbery,Murder",480,56,0,1,1,1
+423,40,Male,1,Robbery,1502,65,0,0,0,0
+424,42,Male,4,"Murder,Vehicle Theft,Robbery,Assault",659,64,1,1,1,1
+425,62,Male,2,"Vehicle Theft,Cybercrime",1201,120,0,0,0,0
+426,52,Female,6,"Vehicle Theft,Kidnapping,Fraud,Cybercrime,Assault,Theft",1765,31,0,1,1,1
+427,51,Male,3,"Kidnapping,Cybercrime,Fraud",854,84,0,0,0,0
+428,60,Male,4,"Theft,Fraud,Vehicle Theft,Cybercrime",291,1,0,0,0,0
+429,59,Male,3,"Robbery,Murder,Vehicle Theft",225,87,0,0,1,1
+430,29,Male,2,"Robbery,Murder",1645,43,0,1,1,0
+431,49,Female,2,"Theft,Cybercrime",597,47,0,0,0,0
+432,44,Male,1,Murder,1663,117,0,0,1,1
+433,19,Female,1,Assault,956,50,0,1,1,1
+434,50,Male,0,Theft,0,3,0,0,0,0
+435,63,Male,1,Vehicle Theft,1483,94,0,0,1,0
+436,48,Female,1,Robbery,403,58,0,0,1,0
+437,56,Female,1,Fraud,836,116,0,0,0,0
+438,39,Male,2,"Theft,Fraud",46,87,0,0,0,0
+439,34,Male,1,Theft,1040,25,0,0,0,0
+440,47,Male,7,"Kidnapping,Robbery,Assault,Cybercrime,Fraud,Murder,Vehicle Theft",1624,111,0,1,1,1
+441,42,Male,4,"Fraud,Theft,Robbery,Murder",1196,89,0,0,1,0
+442,63,Male,4,"Kidnapping,Fraud,Assault,Robbery",1654,36,0,0,1,0
+443,62,Male,4,"Kidnapping,Cybercrime,Theft,Robbery",1160,73,0,1,0,0
+444,59,Male,1,Fraud,1185,116,0,0,0,0
+445,33,Male,1,Vehicle Theft,1769,34,0,0,0,0
+446,61,Female,5,"Murder,Assault,Fraud,Cybercrime,Vehicle Theft",139,71,0,0,1,0
+447,55,Male,1,Assault,1186,70,0,1,1,1
+448,64,Female,0,Cybercrime,0,40,0,0,0,0
+449,42,Male,4,"Vehicle Theft,Murder,Cybercrime,Assault",1149,116,0,0,1,0
+450,27,Male,4,"Murder,Theft,Cybercrime,Assault",164,12,0,1,1,1
+451,65,Male,4,"Murder,Vehicle Theft,Fraud,Theft",935,118,0,0,1,1
+452,24,Female,2,"Assault,Vehicle Theft",1663,42,0,1,1,1
+453,37,Male,4,"Assault,Kidnapping,Murder,Fraud",1523,56,0,1,1,1
+454,36,Male,3,"Cybercrime,Theft,Murder",1580,43,0,0,1,1
+455,53,Female,1,Assault,1548,61,0,0,1,0
+456,54,Male,1,Kidnapping,230,118,0,0,1,0
+457,42,Female,1,Theft,322,5,1,0,0,0
+458,27,Male,3,"Assault,Theft,Fraud",1302,9,0,0,1,1
+459,52,Female,3,"Kidnapping,Cybercrime,Robbery",689,77,1,0,0,0
+460,25,Female,0,Cybercrime,0,51,0,0,0,0
+461,35,Male,2,"Vehicle Theft,Murder",721,23,1,0,1,1
+462,48,Male,1,Murder,377,22,1,0,1,0
+463,53,Male,2,"Theft,Kidnapping",1228,20,1,1,0,0
+464,62,Female,2,"Cybercrime,Kidnapping",268,17,0,0,0,0
+465,35,Male,2,"Cybercrime,Robbery",621,15,0,0,1,0
+466,48,Male,3,"Theft,Vehicle Theft,Kidnapping",996,106,1,0,0,0
+467,53,Male,2,"Cybercrime,Kidnapping",712,50,0,1,1,1
+468,50,Male,1,Vehicle Theft,1636,45,1,0,0,0
+469,64,Male,1,Theft,1421,51,0,1,0,0
+470,41,Male,0,Theft,0,113,0,0,0,0
+471,44,Male,2,"Theft,Kidnapping",361,95,0,0,0,0
+472,43,Female,2,"Murder,Fraud",542,88,0,0,1,0
+473,37,Male,2,"Vehicle Theft,Cybercrime",155,67,0,0,0,0
+474,40,Male,2,"Robbery,Theft",1745,12,0,0,0,0
+475,63,Male,2,"Kidnapping,Vehicle Theft",931,12,0,1,0,0
+476,20,Male,3,"Vehicle Theft,Fraud,Murder",1548,4,0,1,1,1
+477,46,Male,3,"Fraud,Assault,Murder",758,118,0,0,1,0
+478,62,Male,2,"Kidnapping,Robbery",149,70,1,0,1,0
+479,60,Male,2,"Assault,Cybercrime",429,25,1,0,1,1
+480,37,Male,1,Vehicle Theft,722,53,0,0,0,0
+481,18,Male,0,Theft,0,107,0,0,0,0
+482,65,Male,2,"Fraud,Kidnapping",880,35,0,1,0,0
+483,28,Male,2,"Fraud,Cybercrime",1357,71,0,0,1,0
+484,59,Male,5,"Robbery,Kidnapping,Fraud,Vehicle Theft,Murder",655,53,0,0,1,0
+485,22,Male,1,Murder,1263,21,0,1,1,0
+486,48,Female,1,Murder,391,77,1,0,1,0
+487,27,Male,6,"Cybercrime,Theft,Fraud,Kidnapping,Murder,Robbery",104,41,0,0,1,1
+488,46,Male,2,"Robbery,Vehicle Theft",1633,77,1,0,1,0
+489,20,Male,2,"Kidnapping,Fraud",660,2,1,1,0,1
+490,29,Male,3,"Kidnapping,Assault,Theft",1598,97,0,0,1,0
+491,55,Male,2,"Cybercrime,Theft",1198,48,1,0,0,0
+492,27,Male,2,"Robbery,Fraud",1449,46,0,1,0,0
+493,37,Male,2,"Assault,Vehicle Theft",1724,13,1,0,1,0
+494,34,Male,2,"Robbery,Murder",347,76,0,0,1,0
+495,39,Female,5,"Theft,Kidnapping,Assault,Fraud,Vehicle Theft",1155,79,1,0,1,0
+496,37,Female,2,"Robbery,Vehicle Theft",432,89,1,1,0,0
+497,39,Male,3,"Robbery,Assault,Cybercrime",212,97,0,1,1,1
+498,37,Male,2,"Assault,Kidnapping",444,85,0,0,1,0
+499,26,Male,3,"Theft,Vehicle Theft,Robbery",1169,12,0,0,0,0
+500,21,Female,1,Robbery,1207,20,0,0,0,0
+501,34,Male,1,Cybercrime,172,44,0,1,0,0
+502,65,Male,2,"Cybercrime,Kidnapping",276,80,0,0,0,0
+503,59,Male,2,"Assault,Murder",503,90,0,0,1,0
+504,56,Male,1,Cybercrime,1471,3,0,0,0,0
+505,40,Male,2,"Assault,Vehicle Theft",1080,96,0,0,1,0
+506,45,Male,3,"Cybercrime,Assault,Kidnapping",830,45,0,0,1,1
+507,18,Male,3,"Robbery,Fraud,Theft",940,52,0,0,0,1
+508,20,Female,0,Assault,0,50,0,0,1,0
+509,50,Female,3,"Cybercrime,Kidnapping,Fraud",719,17,0,1,0,0
+510,27,Male,2,"Robbery,Vehicle Theft",248,14,0,1,0,0
+511,24,Male,2,"Cybercrime,Assault",402,32,1,0,1,1
+512,23,Male,4,"Fraud,Murder,Kidnapping,Assault",381,8,0,0,1,1
+513,49,Male,1,Fraud,654,91,1,0,1,0
+514,37,Male,0,Murder,0,67,0,1,1,0
+515,33,Male,1,Fraud,781,116,0,1,0,0
+516,25,Male,2,"Assault,Murder",1393,118,0,0,1,0
+517,40,Male,1,Vehicle Theft,522,95,0,0,1,0
+518,65,Male,3,"Robbery,Murder,Vehicle Theft",198,28,0,0,1,0
+519,44,Male,1,Murder,414,27,1,0,1,0
+520,21,Female,3,"Robbery,Cybercrime,Vehicle Theft",932,53,1,0,0,0
+521,56,Male,1,Fraud,145,115,1,1,0,0
+522,43,Female,3,"Robbery,Fraud,Kidnapping",1050,41,0,0,0,0
+523,31,Male,1,Vehicle Theft,147,63,0,0,1,0
+524,28,Male,1,Vehicle Theft,1442,104,1,0,1,0
+525,61,Female,4,"Murder,Assault,Cybercrime,Kidnapping",75,23,0,1,1,1
+526,45,Male,1,Assault,891,51,0,0,1,0
+527,48,Male,1,Assault,1749,115,0,1,1,0
+528,41,Male,2,"Fraud,Kidnapping",818,89,1,0,0,0
+529,55,Male,2,"Robbery,Fraud",146,79,0,1,1,1
+530,24,Male,2,"Cybercrime,Fraud",440,6,0,1,0,0
+531,64,Male,4,"Kidnapping,Assault,Vehicle Theft,Murder",1145,76,0,0,1,1
+532,54,Male,5,"Robbery,Theft,Vehicle Theft,Murder,Kidnapping",612,13,0,0,1,0
+533,62,Male,1,Murder,1203,33,0,1,1,0
+534,63,Female,1,Murder,1643,117,0,0,1,0
+535,20,Female,1,Assault,795,113,1,1,1,1
+536,20,Male,3,"Theft,Vehicle Theft,Fraud",1595,63,0,1,0,0
+537,20,Male,2,"Vehicle Theft,Cybercrime",180,57,0,0,0,0
+538,63,Male,1,Fraud,700,7,0,0,0,0
+539,64,Female,1,Assault,1389,18,0,0,1,0
+540,18,Male,1,Theft,164,95,1,1,0,1
+541,43,Male,4,"Fraud,Theft,Robbery,Vehicle Theft",1637,35,0,0,1,1
+542,40,Male,0,Murder,0,27,0,1,1,1
+543,35,Male,1,Kidnapping,1587,37,0,1,1,0
+544,41,Male,4,"Cybercrime,Fraud,Theft,Vehicle Theft",1526,25,0,0,1,0
+545,61,Female,2,"Theft,Vehicle Theft",879,41,0,0,0,0
+546,33,Female,1,Kidnapping,1393,95,0,0,0,0
+547,47,Male,0,Robbery,0,106,0,0,1,0
+548,29,Male,3,"Cybercrime,Kidnapping,Murder",394,48,0,0,1,1
+549,40,Female,1,Vehicle Theft,1307,79,0,1,0,0
+550,63,Male,4,"Kidnapping,Murder,Cybercrime,Fraud",127,24,1,1,1,1
+551,47,Male,3,"Murder,Theft,Assault",711,57,1,0,1,0
+552,38,Female,2,"Assault,Robbery",1121,1,1,1,1,0
+553,61,Male,2,"Kidnapping,Theft",1278,120,0,0,1,1
+554,47,Female,1,Kidnapping,1452,25,0,0,1,0
+555,34,Male,1,Robbery,1034,7,1,0,0,0
+556,18,Female,1,Murder,1666,22,0,0,1,0
+557,28,Female,1,Robbery,1359,20,1,0,0,0
+558,18,Female,4,"Theft,Assault,Robbery,Cybercrime",1146,64,1,0,1,1
+559,37,Male,4,"Kidnapping,Fraud,Vehicle Theft,Theft",1019,46,1,0,0,0
+560,32,Male,1,Vehicle Theft,1247,65,0,0,0,0
+561,49,Male,1,Kidnapping,1007,101,0,0,1,0
+562,21,Female,2,"Kidnapping,Assault",976,94,1,0,1,1
+563,56,Male,2,"Murder,Fraud",396,112,0,0,1,0
+564,39,Male,3,"Vehicle Theft,Murder,Fraud",504,33,0,1,1,1
+565,22,Male,1,Assault,1579,67,0,0,1,0
+566,63,Female,3,"Murder,Robbery,Assault",1740,82,0,0,1,1
+567,31,Female,3,"Cybercrime,Robbery,Assault",1258,71,0,0,1,1
+568,46,Male,3,"Robbery,Kidnapping,Assault",984,82,0,1,1,0
+569,32,Male,1,Kidnapping,1249,79,0,0,0,0
+570,25,Male,1,Theft,628,75,1,0,0,0
+571,61,Male,2,"Theft,Murder",1339,54,0,0,1,0
+572,54,Male,3,"Murder,Cybercrime,Fraud",631,96,0,1,1,0
+573,36,Female,3,"Assault,Murder,Fraud",775,37,0,1,1,1
+574,47,Male,2,"Kidnapping,Assault",1160,102,0,0,1,0
+575,29,Male,1,Theft,883,71,0,0,0,0
+576,42,Male,2,"Robbery,Theft",1357,39,1,0,0,0
+577,30,Male,3,"Robbery,Cybercrime,Fraud",42,92,0,1,0,0
+578,47,Male,0,Assault,0,48,0,0,1,0
+579,60,Male,1,Murder,1333,49,0,1,1,0
+580,31,Male,1,Vehicle Theft,1151,96,1,0,1,0
+581,50,Male,3,"Murder,Robbery,Vehicle Theft",317,117,0,0,1,0
+582,28,Male,2,"Murder,Theft",117,102,0,0,1,0
+583,24,Male,0,Theft,0,10,0,1,0,0
+584,46,Male,3,"Murder,Robbery,Kidnapping",101,45,0,1,1,1
+585,45,Male,1,Murder,1723,27,0,1,1,1
+586,40,Female,5,"Murder,Assault,Theft,Robbery,Cybercrime",787,17,0,0,1,0
+587,64,Male,1,Robbery,1774,79,0,0,0,0
+588,50,Male,2,"Theft,Robbery",524,33,0,1,0,0
+589,33,Male,4,"Theft,Kidnapping,Cybercrime,Robbery",1654,93,1,0,0,0
+590,27,Male,2,"Assault,Robbery",184,61,0,0,1,0
+591,22,Male,3,"Fraud,Cybercrime,Murder",887,39,0,0,1,0
+592,30,Male,2,"Cybercrime,Theft",1077,23,0,1,0,0
+593,45,Male,1,Kidnapping,533,97,0,0,1,0
+594,36,Male,1,Assault,1054,17,0,0,1,0
+595,62,Male,5,"Cybercrime,Vehicle Theft,Fraud,Theft,Assault",1451,84,0,0,1,0
+596,57,Male,3,"Fraud,Murder,Assault",612,4,1,1,1,1
+597,24,Male,4,"Assault,Theft,Vehicle Theft,Murder",1199,9,1,0,1,1
+598,37,Female,1,Cybercrime,39,9,0,0,0,0
+599,64,Male,2,"Cybercrime,Fraud",1124,107,0,0,0,0
+600,64,Male,3,"Cybercrime,Kidnapping,Robbery",1705,10,0,1,0,0
+601,45,Female,1,Murder,1758,23,0,0,1,0
+602,29,Male,1,Theft,1643,9,0,0,0,0
+603,58,Male,1,Kidnapping,1287,28,0,1,0,0
+604,37,Female,2,"Vehicle Theft,Robbery",671,0,0,0,0,0
+605,63,Male,4,"Fraud,Theft,Robbery,Assault",517,34,0,1,1,1
+606,38,Male,3,"Vehicle Theft,Kidnapping,Robbery",1246,60,1,0,0,0
+607,32,Male,1,Kidnapping,353,102,0,1,0,0
+608,44,Female,2,"Fraud,Assault",997,2,1,1,1,1
+609,21,Female,5,"Vehicle Theft,Kidnapping,Assault,Robbery,Theft",98,82,0,1,1,0
+610,31,Female,4,"Cybercrime,Murder,Vehicle Theft,Kidnapping",153,112,0,0,1,0
+611,30,Male,4,"Assault,Robbery,Vehicle Theft,Theft",367,4,0,0,1,0
+612,38,Male,3,"Vehicle Theft,Assault,Murder",1140,65,0,0,1,0
+613,18,Male,3,"Cybercrime,Fraud,Theft",652,102,0,0,0,0
+614,24,Male,1,Cybercrime,1059,3,1,1,0,1
+615,37,Male,3,"Cybercrime,Robbery,Theft",595,18,0,0,0,0
+616,21,Male,1,Assault,51,78,0,1,1,0
+617,65,Female,4,"Cybercrime,Theft,Fraud,Robbery",997,61,0,1,0,0
+618,51,Male,2,"Cybercrime,Vehicle Theft",234,85,0,0,1,0
+619,23,Male,1,Vehicle Theft,921,116,0,1,0,0
+620,38,Female,6,"Kidnapping,Murder,Vehicle Theft,Cybercrime,Fraud,Assault",588,13,1,1,1,1
+621,59,Male,2,"Vehicle Theft,Robbery",1617,70,0,0,0,0
+622,58,Female,3,"Kidnapping,Assault,Fraud",840,7,0,0,1,1
+623,18,Male,1,Theft,668,46,0,1,1,0
+624,36,Female,3,"Cybercrime,Theft,Robbery",1619,51,0,1,0,0
+625,53,Male,2,"Robbery,Murder",1644,120,1,1,1,0
+626,41,Male,0,Robbery,0,112,1,1,0,0
+627,38,Male,1,Fraud,529,9,1,0,0,0
+628,18,Male,1,Assault,1087,98,1,1,1,1
+629,41,Male,2,"Vehicle Theft,Assault",1013,64,0,0,1,0
+630,36,Male,1,Cybercrime,473,62,0,0,0,0
+631,29,Female,3,"Vehicle Theft,Assault,Theft",1721,106,0,0,1,0
+632,60,Female,2,"Assault,Kidnapping",283,27,0,1,1,1
+633,51,Male,3,"Fraud,Vehicle Theft,Cybercrime",1781,50,0,0,0,0
+634,28,Male,1,Theft,1754,49,0,1,0,0
+635,28,Female,1,Cybercrime,938,44,1,0,0,0
+636,35,Male,4,"Vehicle Theft,Kidnapping,Cybercrime,Robbery",1272,17,0,0,1,1
+637,35,Male,1,Robbery,574,74,0,0,0,0
+638,39,Female,1,Cybercrime,1483,23,0,0,0,0
+639,63,Male,0,Vehicle Theft,0,15,0,0,0,0
+640,26,Male,2,"Cybercrime,Theft",831,6,0,0,0,0
+641,54,Male,3,"Robbery,Assault,Murder",54,116,0,0,1,0
+642,27,Male,4,"Vehicle Theft,Fraud,Murder,Assault",1782,45,0,1,1,1
+643,25,Female,3,"Murder,Fraud,Theft",1027,53,0,0,1,0
+644,49,Male,4,"Murder,Assault,Vehicle Theft,Kidnapping",220,62,0,0,1,1
+645,18,Female,3,"Fraud,Cybercrime,Kidnapping",1309,93,0,0,0,0
+646,23,Male,2,"Theft,Vehicle Theft",80,105,0,0,1,0
+647,38,Female,0,Fraud,0,112,1,1,0,0
+648,41,Male,1,Robbery,1337,75,0,0,0,0
+649,32,Female,1,Theft,1456,18,1,1,0,0
+650,25,Male,2,"Theft,Fraud",112,44,0,0,0,0
+651,23,Female,2,"Murder,Vehicle Theft",1023,76,0,1,1,0
+652,52,Male,4,"Vehicle Theft,Theft,Cybercrime,Fraud",392,5,0,1,0,0
+653,41,Male,2,"Assault,Cybercrime",1153,53,0,1,1,1
+654,36,Female,2,"Theft,Fraud",452,59,1,1,0,0
+655,57,Female,0,Fraud,0,22,0,1,0,0
+656,18,Female,2,"Robbery,Murder",805,87,1,0,1,0
+657,47,Male,2,"Robbery,Theft",847,37,0,0,0,0
+658,21,Female,3,"Murder,Cybercrime,Vehicle Theft",1737,90,0,0,1,0
+659,23,Male,5,"Vehicle Theft,Murder,Fraud,Assault,Theft",907,26,1,0,1,1
+660,36,Male,2,"Theft,Murder",1051,87,0,1,1,0
+661,42,Male,2,"Vehicle Theft,Assault",521,21,0,0,1,0
+662,32,Female,3,"Cybercrime,Assault,Theft",1180,82,0,0,1,0
+663,54,Female,2,"Kidnapping,Theft",738,58,0,1,0,0
+664,62,Male,2,"Vehicle Theft,Fraud",417,40,0,1,0,0
+665,35,Female,4,"Theft,Vehicle Theft,Kidnapping,Cybercrime",708,67,0,0,0,0
+666,64,Male,1,Cybercrime,952,53,0,0,1,0
+667,52,Male,2,"Cybercrime,Fraud",1232,78,0,1,0,0
+668,63,Male,1,Fraud,408,57,0,0,1,0
+669,18,Male,2,"Robbery,Cybercrime",826,95,0,1,0,0
+670,23,Male,2,"Kidnapping,Murder",154,44,0,1,1,1
+671,42,Male,0,Kidnapping,0,5,0,0,0,0
+672,40,Male,3,"Theft,Fraud,Vehicle Theft",482,74,0,0,0,0
+673,43,Female,3,"Theft,Cybercrime,Assault",1527,47,0,0,1,1
+674,62,Male,4,"Vehicle Theft,Cybercrime,Kidnapping,Assault",348,93,1,0,1,0
+675,53,Female,2,"Cybercrime,Theft",1496,108,0,0,0,0
+676,46,Female,5,"Assault,Robbery,Theft,Kidnapping,Murder",512,11,0,0,1,1
+677,29,Male,2,"Murder,Robbery",180,5,0,0,1,0
+678,49,Male,2,"Kidnapping,Assault",529,45,0,1,1,1
+679,25,Male,2,"Murder,Robbery",1031,113,0,1,1,0
+680,18,Male,2,"Assault,Theft",1724,27,0,1,1,1
+681,19,Male,1,Robbery,1486,25,0,0,0,0
+682,38,Female,3,"Vehicle Theft,Fraud,Robbery",1176,14,0,0,0,0
+683,40,Male,0,Robbery,0,16,0,1,0,0
+684,41,Female,5,"Vehicle Theft,Murder,Cybercrime,Robbery,Kidnapping",1566,75,0,0,1,0
+685,60,Male,1,Vehicle Theft,1140,42,1,0,0,0
+686,19,Male,2,"Fraud,Murder",619,115,1,0,1,0
+687,47,Female,2,"Theft,Cybercrime",1286,22,0,1,0,0
+688,41,Male,1,Fraud,1003,33,0,1,0,0
+689,46,Male,2,"Kidnapping,Murder",1149,45,0,1,1,1
+690,58,Male,1,Vehicle Theft,641,73,0,0,0,0
+691,33,Female,2,"Assault,Robbery",1360,78,1,0,1,0
+692,60,Male,0,Assault,0,29,1,0,1,0
+693,49,Female,1,Robbery,1262,103,1,0,0,0
+694,64,Male,2,"Murder,Theft",1189,120,0,0,1,0
+695,63,Male,1,Murder,1733,26,0,1,1,0
+696,53,Male,2,"Robbery,Cybercrime",1074,99,1,1,0,0
+697,56,Male,2,"Robbery,Cybercrime",412,99,0,0,0,0
+698,20,Male,2,"Assault,Cybercrime",802,23,1,0,1,1
+699,43,Male,1,Fraud,915,21,0,0,0,0
+700,25,Male,2,"Murder,Robbery",568,26,0,0,1,0
+701,51,Male,2,"Kidnapping,Vehicle Theft",713,43,0,0,0,0
+702,42,Female,2,"Assault,Murder",1637,79,1,0,1,0
+703,31,Male,1,Cybercrime,1375,57,0,0,1,0
+704,50,Male,1,Fraud,641,14,0,1,0,0
+705,23,Male,3,"Theft,Murder,Robbery",587,116,0,1,1,1
+706,60,Male,1,Kidnapping,182,38,0,0,0,0
+707,39,Male,3,"Murder,Vehicle Theft,Fraud",1080,102,0,0,1,0
+708,63,Female,3,"Robbery,Vehicle Theft,Kidnapping",681,3,0,0,0,0
+709,25,Male,1,Murder,1496,10,0,1,1,1
+710,56,Female,1,Murder,133,82,1,0,1,0
+711,21,Male,3,"Cybercrime,Fraud,Murder",717,62,0,0,1,0
+712,58,Male,2,"Cybercrime,Kidnapping",726,34,0,0,0,0
+713,58,Male,3,"Murder,Robbery,Fraud",414,113,0,0,1,0
+714,60,Male,2,"Theft,Robbery",695,11,0,0,1,0
+715,32,Male,2,"Theft,Assault",1550,15,1,0,1,0
+716,24,Female,1,Assault,538,81,1,1,1,1
+717,27,Female,4,"Cybercrime,Kidnapping,Robbery,Murder",1242,117,0,0,1,0
+718,36,Male,1,Assault,184,53,0,1,1,1
+719,33,Male,1,Kidnapping,1663,32,1,0,0,0
+720,49,Male,4,"Fraud,Murder,Cybercrime,Kidnapping",42,74,0,0,1,1
+721,59,Female,2,"Fraud,Robbery",1547,50,0,0,0,0
+722,56,Female,4,"Cybercrime,Theft,Assault,Kidnapping",1277,115,0,1,1,1
+723,54,Female,4,"Vehicle Theft,Fraud,Cybercrime,Theft",632,1,0,1,1,1
+724,48,Female,2,"Vehicle Theft,Theft",710,108,0,0,1,0
+725,30,Female,4,"Theft,Vehicle Theft,Fraud,Kidnapping",565,60,0,0,0,0
+726,36,Male,1,Kidnapping,1633,23,0,0,1,0
+727,42,Female,3,"Vehicle Theft,Kidnapping,Robbery",343,88,0,0,0,0
+728,61,Male,0,Fraud,0,86,0,0,0,0
+729,53,Male,2,"Vehicle Theft,Theft",1767,31,0,0,0,0
+730,48,Male,1,Theft,1544,50,0,0,0,0
+731,48,Female,3,"Theft,Murder,Kidnapping",872,11,0,0,1,1
+732,26,Male,3,"Theft,Kidnapping,Fraud",1056,11,0,1,0,0
+733,21,Male,3,"Assault,Theft,Murder",179,47,0,0,1,1
+734,26,Female,1,Robbery,1587,3,0,1,0,0
+735,60,Male,2,"Vehicle Theft,Fraud",74,18,0,0,1,1
+736,28,Male,1,Theft,87,110,1,0,0,0
+737,21,Male,3,"Assault,Murder,Theft",278,18,0,0,1,1
+738,23,Male,3,"Cybercrime,Kidnapping,Robbery",867,22,0,0,0,0
+739,56,Female,2,"Theft,Murder",1283,1,0,0,1,0
+740,41,Male,3,"Murder,Theft,Robbery",946,97,0,0,1,0
+741,33,Male,1,Theft,405,31,0,0,0,0
+742,31,Male,1,Vehicle Theft,1709,118,0,1,0,0
+743,19,Male,2,"Assault,Vehicle Theft",821,26,0,1,1,1
+744,43,Female,1,Kidnapping,677,43,0,0,0,0
+745,58,Female,2,"Cybercrime,Assault",835,69,0,0,1,0
+746,37,Male,2,"Cybercrime,Assault",1315,38,0,0,1,0
+747,39,Male,2,"Fraud,Theft",1615,92,0,0,1,0
+748,24,Male,5,"Vehicle Theft,Theft,Assault,Murder,Fraud",401,0,1,0,1,1
+749,51,Male,2,"Robbery,Kidnapping",136,106,0,0,0,0
+750,26,Male,2,"Murder,Theft",852,14,1,0,1,0
+751,36,Female,1,Kidnapping,1132,116,0,0,0,0
+752,35,Male,3,"Murder,Robbery,Theft",1706,24,1,0,1,1
+753,22,Female,3,"Fraud,Murder,Kidnapping",896,76,0,0,1,0
+754,34,Male,3,"Vehicle Theft,Theft,Assault",1075,78,0,0,1,1
+755,24,Male,1,Vehicle Theft,1008,109,0,0,0,0
+756,53,Male,3,"Theft,Murder,Cybercrime",1722,36,1,0,1,1
+757,19,Male,1,Vehicle Theft,986,60,1,0,0,1
+758,63,Male,2,"Vehicle Theft,Assault",1487,92,0,0,1,0
+759,35,Male,2,"Assault,Fraud",722,25,0,0,1,1
+760,47,Male,3,"Vehicle Theft,Murder,Fraud",330,39,0,0,1,1
+761,61,Female,0,Fraud,0,29,1,0,0,0
+762,49,Female,1,Vehicle Theft,1066,85,0,0,1,0
+763,56,Female,1,Theft,117,109,1,0,0,0
+764,52,Male,1,Robbery,1081,101,1,1,0,0
+765,38,Female,1,Kidnapping,1449,77,0,0,0,0
+766,25,Female,1,Assault,453,76,0,0,1,0
+767,31,Male,4,"Theft,Kidnapping,Assault,Vehicle Theft",138,58,0,0,1,0
+768,21,Male,2,"Kidnapping,Fraud",1339,43,1,0,0,0
+769,54,Female,2,"Assault,Murder",1073,42,0,1,1,0
+770,47,Male,1,Murder,557,58,0,1,1,1
+771,28,Male,1,Murder,1686,13,0,1,1,1
+772,38,Male,2,"Kidnapping,Assault",1515,25,0,0,1,0
+773,39,Male,1,Cybercrime,1511,111,0,0,0,0
+774,50,Female,2,"Theft,Vehicle Theft",835,107,0,1,1,0
+775,44,Male,4,"Vehicle Theft,Robbery,Theft,Fraud",1021,28,0,0,0,0
+776,48,Male,3,"Robbery,Murder,Vehicle Theft",1371,100,0,0,1,0
+777,30,Female,2,"Kidnapping,Robbery",1462,59,1,0,0,0
+778,30,Male,2,"Vehicle Theft,Kidnapping",841,56,0,1,0,0
+779,27,Female,1,Assault,294,14,0,0,1,0
+780,26,Male,1,Kidnapping,1613,34,0,0,1,0
+781,30,Male,0,Theft,0,58,0,1,0,0
+782,30,Female,3,"Fraud,Murder,Assault",372,43,1,0,1,0
+783,58,Male,2,"Robbery,Fraud",1551,96,0,1,0,0
+784,34,Female,2,"Fraud,Robbery",231,79,0,0,0,0
+785,38,Male,2,"Theft,Kidnapping",407,35,0,0,0,0
+786,38,Male,2,"Robbery,Fraud",1269,44,0,0,0,0
+787,61,Male,1,Assault,1014,8,1,1,1,0
+788,65,Male,3,"Robbery,Assault,Vehicle Theft",119,78,1,1,1,1
+789,28,Male,3,"Cybercrime,Assault,Robbery",1366,49,0,0,1,1
+790,23,Male,2,"Kidnapping,Theft",1755,24,1,0,0,1
+791,53,Male,0,Vehicle Theft,0,14,0,1,0,0
+792,39,Female,0,Assault,0,0,0,0,1,0
+793,59,Male,4,"Robbery,Assault,Vehicle Theft,Cybercrime",899,6,0,0,1,1
+794,62,Male,2,"Kidnapping,Cybercrime",1304,28,0,1,0,0
+795,31,Male,1,Fraud,651,27,0,0,0,0
+796,58,Male,1,Assault,407,38,0,1,1,1
+797,62,Female,1,Assault,69,6,0,0,1,0
+798,25,Male,0,Assault,0,26,0,0,1,1
+799,63,Female,3,"Theft,Robbery,Assault",1585,21,0,0,1,1
+800,58,Male,3,"Assault,Theft,Vehicle Theft",1680,82,0,1,1,1
+801,30,Female,0,Fraud,0,15,0,0,1,0
+802,62,Male,3,"Assault,Murder,Vehicle Theft",642,47,0,0,1,0
+803,20,Male,1,Murder,1609,86,0,1,1,0
+804,56,Male,5,"Robbery,Vehicle Theft,Murder,Fraud,Kidnapping",1202,46,0,0,1,0
+805,25,Male,2,"Assault,Cybercrime",935,37,0,0,1,0
+806,55,Female,3,"Theft,Vehicle Theft,Kidnapping",1558,45,1,0,1,1
+807,64,Female,0,Kidnapping,0,62,0,1,1,0
+808,41,Female,1,Cybercrime,403,44,0,0,0,0
+809,52,Male,1,Theft,1270,21,0,0,0,0
+810,23,Female,1,Cybercrime,1369,12,1,0,1,0
+811,30,Male,3,"Assault,Theft,Fraud",196,17,1,1,1,1
+812,39,Male,2,"Theft,Robbery",1378,3,0,0,0,0
+813,21,Male,3,"Assault,Vehicle Theft,Fraud",529,86,1,0,1,1
+814,32,Male,0,Robbery,0,81,1,1,0,0
+815,34,Male,3,"Theft,Cybercrime,Fraud",907,108,0,0,1,1
+816,26,Female,1,Kidnapping,298,47,0,0,1,0
+817,31,Male,2,"Murder,Cybercrime",1181,58,0,1,1,0
+818,38,Male,3,"Murder,Kidnapping,Assault",1592,77,0,0,1,0
+819,58,Male,0,Assault,0,23,0,0,1,0
+820,63,Male,2,"Cybercrime,Assault",137,120,0,0,1,0
+821,33,Female,3,"Theft,Robbery,Kidnapping",951,16,0,0,0,0
+822,30,Male,0,Cybercrime,0,28,0,0,0,0
+823,25,Female,4,"Murder,Fraud,Vehicle Theft,Robbery",1076,120,0,0,1,0
+824,36,Female,2,"Cybercrime,Robbery",560,101,0,0,0,0
+825,62,Female,1,Cybercrime,447,55,1,0,0,0
+826,25,Male,1,Assault,1241,4,0,0,1,0
+827,41,Male,2,"Cybercrime,Murder",640,10,0,0,1,1
+828,64,Male,1,Fraud,61,7,0,0,0,0
+829,42,Female,2,"Theft,Fraud",1477,30,0,0,0,0
+830,39,Male,4,"Murder,Theft,Kidnapping,Assault",561,63,0,0,1,0
+831,60,Male,1,Kidnapping,803,66,0,1,0,0
+832,48,Female,2,"Murder,Fraud",452,46,1,0,1,0
+833,22,Male,3,"Robbery,Assault,Vehicle Theft",118,18,0,0,1,1
+834,39,Female,2,"Assault,Theft",1688,69,1,1,1,0
+835,31,Male,1,Kidnapping,1694,76,0,0,0,0
+836,23,Male,1,Murder,641,105,1,0,1,1
+837,47,Female,1,Assault,754,104,0,0,1,0
+838,52,Female,1,Cybercrime,64,113,0,0,1,0
+839,23,Male,0,Robbery,0,86,0,0,0,0
+840,55,Male,3,"Theft,Kidnapping,Fraud",180,115,0,0,0,0
+841,36,Male,3,"Theft,Robbery,Fraud",401,66,0,0,0,0
+842,37,Male,0,Kidnapping,0,86,0,0,0,0
+843,48,Male,3,"Robbery,Murder,Kidnapping",842,107,0,0,1,1
+844,47,Male,3,"Fraud,Robbery,Kidnapping",1720,102,0,0,0,0
+845,21,Male,1,Murder,1308,13,0,0,1,0
+846,42,Female,6,"Murder,Kidnapping,Fraud,Cybercrime,Theft,Vehicle Theft",1185,115,0,1,1,1
+847,18,Male,7,"Vehicle Theft,Theft,Robbery,Fraud,Kidnapping,Assault,Murder",1651,76,0,1,1,1
+848,37,Male,3,"Murder,Theft,Kidnapping",259,72,0,1,1,1
+849,43,Male,1,Robbery,846,56,0,1,0,0
+850,45,Male,2,"Vehicle Theft,Robbery",1566,45,0,1,0,0
+851,45,Male,0,Cybercrime,0,87,1,0,0,0
+852,26,Male,0,Fraud,0,99,0,1,0,0
+853,20,Male,6,"Robbery,Assault,Vehicle Theft,Fraud,Cybercrime,Kidnapping",1250,4,1,0,1,1
+854,30,Male,2,"Murder,Fraud",1036,34,1,0,1,0
+855,41,Male,1,Cybercrime,865,28,0,0,0,0
+856,25,Male,0,Kidnapping,0,28,0,1,1,0
+857,22,Male,2,"Fraud,Kidnapping",417,101,0,0,0,0
+858,19,Male,0,Robbery,0,45,0,1,0,0
+859,39,Male,2,"Cybercrime,Kidnapping",430,92,0,0,0,0
+860,28,Male,0,Cybercrime,0,29,1,1,0,0
+861,63,Female,1,Murder,982,14,0,1,1,0
+862,32,Male,5,"Vehicle Theft,Assault,Kidnapping,Cybercrime,Fraud",1746,90,0,1,1,1
+863,52,Male,1,Vehicle Theft,708,71,0,0,0,0
+864,18,Female,2,"Vehicle Theft,Theft",1303,59,0,0,1,0
+865,64,Male,5,"Robbery,Theft,Cybercrime,Kidnapping,Assault",1165,43,0,0,1,0
+866,36,Female,2,"Theft,Kidnapping",148,36,0,1,0,0
+867,57,Male,2,"Theft,Cybercrime",1020,113,0,0,1,0
+868,43,Male,2,"Murder,Theft",1171,24,0,0,1,0
+869,30,Male,3,"Murder,Assault,Theft",447,61,0,1,1,1
+870,39,Female,2,"Theft,Kidnapping",1366,117,1,0,1,0
+871,24,Female,3,"Murder,Assault,Cybercrime",950,116,0,0,1,1
+872,23,Male,4,"Robbery,Assault,Kidnapping,Cybercrime",1334,86,0,0,1,0
+873,42,Male,0,Assault,0,60,0,1,1,0
+874,30,Male,2,"Murder,Robbery",700,112,0,1,1,1
+875,20,Male,1,Theft,1784,43,0,0,0,0
+876,45,Female,0,Murder,0,53,1,0,1,0
+877,55,Male,3,"Robbery,Assault,Kidnapping",1423,76,0,0,1,0
+878,26,Female,3,"Assault,Fraud,Murder",300,54,0,0,1,0
+879,24,Female,0,Vehicle Theft,0,29,0,0,0,0
+880,20,Male,2,"Vehicle Theft,Murder",1181,99,0,1,1,1
+881,30,Male,0,Vehicle Theft,0,33,1,1,1,1
+882,42,Male,1,Robbery,386,93,0,0,0,0
+883,23,Male,2,"Theft,Murder",84,118,0,0,1,0
+884,32,Male,2,"Cybercrime,Theft",61,92,0,0,0,0
+885,60,Female,1,Robbery,1453,66,0,1,0,0
+886,46,Male,4,"Vehicle Theft,Theft,Robbery,Cybercrime",1770,68,0,0,0,0
+887,19,Male,1,Fraud,518,26,1,0,0,0
+888,22,Female,6,"Kidnapping,Murder,Vehicle Theft,Cybercrime,Robbery,Theft",1248,10,1,0,1,1
+889,50,Female,0,Robbery,0,76,1,0,1,0
+890,45,Male,0,Kidnapping,0,103,0,1,0,0
+891,52,Male,5,"Murder,Kidnapping,Assault,Cybercrime,Robbery",740,93,0,0,1,0
+892,34,Male,2,"Robbery,Assault",864,29,0,1,1,0
+893,56,Male,0,Fraud,0,46,0,0,1,0
+894,65,Male,2,"Fraud,Assault",354,78,1,0,1,0
+895,62,Male,1,Cybercrime,687,63,0,1,0,0
+896,39,Male,2,"Fraud,Robbery",1735,118,0,0,0,0
+897,37,Male,1,Theft,631,13,0,0,0,0
+898,39,Male,1,Cybercrime,1054,119,0,0,1,0
+899,41,Male,3,"Robbery,Fraud,Cybercrime",1074,60,0,0,0,0
+900,36,Male,1,Assault,453,109,1,0,1,0
+901,38,Male,2,"Fraud,Cybercrime",1366,116,1,0,0,0
+902,32,Male,1,Robbery,700,86,0,0,0,0
+903,57,Female,2,"Fraud,Murder",622,28,0,0,1,0
+904,55,Female,0,Assault,0,38,0,0,1,0
+905,55,Male,1,Robbery,1785,105,0,0,0,0
+906,54,Female,2,"Assault,Theft",145,99,0,1,1,1
+907,39,Male,0,Vehicle Theft,0,93,0,0,0,0
+908,39,Male,3,"Assault,Kidnapping,Theft",1453,27,0,0,1,1
+909,45,Male,3,"Robbery,Cybercrime,Assault",70,62,0,0,1,0
+910,63,Female,3,"Theft,Murder,Fraud",816,9,0,0,1,1
+911,27,Male,2,"Assault,Cybercrime",1279,34,0,0,1,0
+912,28,Male,2,"Robbery,Vehicle Theft",1679,41,0,1,0,0
+913,21,Male,2,"Robbery,Fraud",871,52,0,0,0,0
+914,62,Male,1,Theft,1064,33,0,0,1,0
+915,61,Male,0,Fraud,0,60,0,0,1,0
+916,33,Female,3,"Theft,Kidnapping,Murder",1076,25,0,1,1,1
+917,61,Male,1,Cybercrime,36,4,0,0,1,0
+918,26,Male,3,"Theft,Cybercrime,Robbery",758,15,0,1,0,1
+919,59,Male,1,Murder,1332,84,1,0,1,0
+920,48,Female,3,"Assault,Cybercrime,Robbery",162,71,0,0,1,0
+921,38,Male,4,"Fraud,Robbery,Vehicle Theft,Kidnapping",398,33,0,0,0,0
+922,59,Male,3,"Robbery,Fraud,Vehicle Theft",1011,86,0,1,1,1
+923,31,Female,3,"Murder,Robbery,Theft",1107,80,0,1,1,1
+924,38,Male,4,"Cybercrime,Fraud,Robbery,Murder",1691,90,0,0,1,0
+925,34,Male,4,"Cybercrime,Robbery,Assault,Fraud",1260,89,0,0,1,0
+926,47,Male,1,Kidnapping,525,68,0,1,0,0
+927,26,Male,4,"Assault,Fraud,Theft,Murder",1234,65,1,0,1,1
+928,40,Male,1,Robbery,1490,59,0,0,0,0
+929,21,Female,1,Cybercrime,860,47,0,1,0,0
+930,63,Male,3,"Cybercrime,Robbery,Fraud",878,16,1,1,0,0
+931,53,Male,1,Assault,399,55,0,0,1,0
+932,62,Male,1,Assault,754,62,0,1,1,1
+933,49,Male,4,"Vehicle Theft,Assault,Murder,Cybercrime",1770,28,0,0,1,0
+934,33,Male,2,"Vehicle Theft,Cybercrime",912,61,0,0,0,0
+935,44,Female,4,"Kidnapping,Robbery,Vehicle Theft,Theft",1054,96,0,1,0,0
+936,19,Male,2,"Cybercrime,Assault",1147,66,0,0,1,0
+937,38,Male,0,Assault,0,99,0,0,1,0
+938,57,Male,3,"Kidnapping,Cybercrime,Robbery",762,86,0,1,1,1
+939,32,Female,4,"Theft,Fraud,Murder,Robbery",1718,59,1,1,1,1
+940,20,Male,4,"Fraud,Robbery,Assault,Cybercrime",1534,76,0,0,1,1
+941,45,Female,0,Theft,0,29,0,0,1,0
+942,45,Male,0,Robbery,0,49,0,0,0,0
+943,54,Male,2,"Fraud,Assault",671,27,1,1,1,1
+944,22,Male,2,"Vehicle Theft,Theft",889,55,0,0,0,0
+945,59,Male,3,"Cybercrime,Fraud,Kidnapping",819,98,0,0,1,1
+946,19,Male,2,"Cybercrime,Fraud",730,86,1,0,0,0
+947,54,Female,0,Cybercrime,0,24,0,0,1,0
+948,49,Female,3,"Kidnapping,Assault,Cybercrime",654,0,0,0,1,0
+949,36,Female,3,"Vehicle Theft,Murder,Fraud",369,65,0,1,1,1
+950,53,Female,2,"Murder,Theft",1568,75,0,0,1,0
+951,63,Male,3,"Assault,Kidnapping,Vehicle Theft",688,74,0,1,1,0
+952,29,Male,2,"Cybercrime,Robbery",1242,69,0,0,1,0
+953,38,Female,3,"Vehicle Theft,Theft,Cybercrime",1692,25,0,1,1,1
+954,33,Male,0,Fraud,0,95,1,1,0,0
+955,63,Male,3,"Cybercrime,Robbery,Theft",841,120,0,0,1,0
+956,52,Male,1,Cybercrime,540,107,1,0,0,0
+957,65,Male,1,Murder,1488,76,0,0,1,0
+958,23,Female,4,"Murder,Robbery,Theft,Vehicle Theft",567,12,0,1,1,1
+959,65,Male,4,"Robbery,Vehicle Theft,Theft,Cybercrime",1581,89,1,0,1,1
+960,55,Male,1,Murder,53,18,0,1,1,1
+961,48,Female,4,"Vehicle Theft,Robbery,Kidnapping,Fraud",1582,98,0,1,0,0
+962,38,Male,2,"Vehicle Theft,Theft",924,23,0,0,0,0
+963,55,Male,0,Kidnapping,0,99,0,0,0,0
+964,22,Male,2,"Fraud,Assault",471,8,0,1,1,0
+965,45,Male,3,"Cybercrime,Murder,Theft",282,34,0,0,1,1
+966,47,Male,2,"Theft,Cybercrime",990,114,0,0,0,0
+967,48,Male,3,"Fraud,Theft,Cybercrime",489,33,0,0,0,0
+968,46,Female,2,"Theft,Kidnapping",1539,57,0,1,0,0
+969,44,Male,1,Assault,320,2,0,1,1,0
+970,27,Male,2,"Fraud,Robbery",321,98,0,0,1,0
+971,55,Male,2,"Fraud,Kidnapping",1511,3,0,1,0,0
+972,44,Male,3,"Vehicle Theft,Robbery,Kidnapping",1343,74,0,0,0,0
+973,43,Male,0,Assault,0,2,0,0,1,0
+974,20,Male,6,"Vehicle Theft,Robbery,Fraud,Cybercrime,Murder,Theft",1605,8,1,1,1,1
+975,51,Male,1,Fraud,1662,73,0,0,1,0
+976,59,Male,2,"Murder,Robbery",752,90,1,0,1,0
+977,41,Male,1,Cybercrime,1292,23,0,0,0,0
+978,56,Male,2,"Assault,Cybercrime",1518,69,0,0,1,0
+979,47,Male,5,"Assault,Kidnapping,Murder,Fraud,Theft",214,37,0,0,1,0
+980,62,Male,0,Vehicle Theft,0,90,0,0,1,0
+981,34,Male,0,Robbery,0,88,0,0,1,0
+982,63,Male,3,"Theft,Assault,Fraud",652,110,1,1,1,0
+983,38,Male,2,"Kidnapping,Assault",1505,47,1,0,1,0
+984,27,Male,1,Fraud,987,9,0,0,0,0
+985,36,Female,2,"Cybercrime,Fraud",1067,79,0,1,1,0
+986,33,Male,1,Robbery,1081,40,0,0,1,1
+987,48,Male,1,Theft,1659,107,0,1,0,0
+988,29,Male,1,Theft,1477,18,1,0,0,0
+989,26,Male,3,"Cybercrime,Vehicle Theft,Theft",1312,2,0,0,0,1
+990,64,Female,2,"Robbery,Assault",1723,14,1,0,1,0
+991,51,Male,2,"Fraud,Murder",60,9,0,1,1,0
+992,55,Male,0,Kidnapping,0,14,0,1,0,0
+993,49,Male,2,"Robbery,Assault",63,94,0,0,1,0
+994,20,Male,4,"Cybercrime,Robbery,Vehicle Theft,Kidnapping",1264,71,0,1,0,0
+995,31,Female,1,Cybercrime,1080,44,0,1,1,1
+996,38,Male,2,"Kidnapping,Cybercrime",384,22,0,1,1,1
+997,26,Female,1,Murder,1741,75,1,0,1,0
+998,24,Male,5,"Fraud,Assault,Robbery,Cybercrime,Theft",1447,15,0,1,1,1
+999,30,Male,3,"Kidnapping,Fraud,Murder",324,70,0,1,1,1
+1000,48,Male,3,"Assault,Vehicle Theft,Kidnapping",1667,67,1,0,1,1
+1001,59,Male,5,"Vehicle Theft,Cybercrime,Robbery,Murder,Fraud",1144,116,0,0,1,0
+1002,55,Female,1,Robbery,953,56,0,1,0,0
+1003,44,Male,3,"Robbery,Fraud,Vehicle Theft",1650,57,0,0,0,0
+1004,18,Male,1,Vehicle Theft,1156,4,0,0,0,0
+1005,46,Male,5,"Assault,Kidnapping,Theft,Fraud,Cybercrime",641,68,0,0,1,1
+1006,27,Male,4,"Robbery,Fraud,Kidnapping,Assault",257,80,0,0,1,0
+1007,62,Male,7,"Vehicle Theft,Cybercrime,Theft,Fraud,Murder,Robbery,Kidnapping",1653,26,0,0,1,1
+1008,64,Female,0,Cybercrime,0,47,0,0,1,0
+1009,25,Male,3,"Theft,Robbery,Vehicle Theft",479,55,0,0,0,0
+1010,29,Male,1,Assault,764,8,0,0,1,0
+1011,40,Male,1,Cybercrime,258,19,1,0,0,0
+1012,31,Male,1,Vehicle Theft,1128,59,0,1,0,0
+1013,60,Male,3,"Robbery,Assault,Vehicle Theft",1514,117,0,0,1,0
+1014,59,Male,3,"Kidnapping,Robbery,Fraud",1736,5,0,0,0,0
+1015,45,Female,2,"Vehicle Theft,Cybercrime",356,59,0,1,0,0
+1016,65,Female,5,"Cybercrime,Murder,Assault,Vehicle Theft,Robbery",1432,94,0,1,1,1
+1017,32,Female,1,Murder,1487,29,0,0,1,0
+1018,51,Female,1,Kidnapping,1285,64,0,1,1,0
+1019,38,Female,1,Theft,1568,31,1,0,0,0
+1020,24,Female,2,"Cybercrime,Theft",1421,112,0,1,1,0
+1021,23,Male,2,"Assault,Kidnapping",199,104,0,0,1,0
+1022,62,Male,2,"Assault,Vehicle Theft",970,115,1,0,1,0
+1023,32,Male,3,"Assault,Theft,Kidnapping",1650,55,1,0,1,0
+1024,55,Male,2,"Robbery,Vehicle Theft",1567,63,0,0,1,0
+1025,41,Male,1,Kidnapping,1677,86,0,1,0,0
+1026,64,Female,1,Murder,694,69,0,1,1,0
+1027,60,Male,5,"Assault,Theft,Murder,Kidnapping,Cybercrime",797,118,0,0,1,0
+1028,33,Female,1,Robbery,461,107,0,0,0,0
+1029,33,Female,1,Theft,116,1,0,1,0,0
+1030,63,Male,0,Theft,0,74,1,0,1,0
+1031,29,Female,2,"Kidnapping,Fraud",805,17,0,1,0,0
+1032,29,Female,2,"Vehicle Theft,Theft",706,115,1,0,0,0
+1033,31,Male,2,"Fraud,Vehicle Theft",714,77,1,0,0,0
+1034,46,Male,2,"Fraud,Assault",1535,14,0,1,1,1
+1035,62,Male,1,Murder,1355,19,1,0,1,1
+1036,62,Female,4,"Vehicle Theft,Robbery,Cybercrime,Fraud",123,1,0,0,1,0
+1037,46,Male,2,"Assault,Vehicle Theft",1713,20,1,0,1,0
+1038,27,Male,0,Kidnapping,0,87,0,1,0,0
+1039,33,Male,4,"Murder,Assault,Vehicle Theft,Cybercrime",537,50,0,1,1,1
+1040,33,Male,1,Vehicle Theft,1107,88,0,1,1,0
+1041,56,Male,3,"Assault,Vehicle Theft,Kidnapping",1407,61,0,1,1,1
+1042,59,Male,4,"Cybercrime,Robbery,Fraud,Murder",1710,48,0,0,1,1
+1043,23,Male,1,Theft,1713,58,0,0,0,0
+1044,49,Female,4,"Robbery,Cybercrime,Assault,Vehicle Theft",1307,15,0,1,1,1
+1045,39,Male,2,"Murder,Kidnapping",1219,69,1,0,1,0
+1046,31,Male,0,Fraud,0,53,0,0,0,0
+1047,43,Male,3,"Fraud,Robbery,Murder",559,41,0,0,1,1
+1048,43,Male,0,Kidnapping,0,11,1,1,1,1
+1049,22,Male,0,Kidnapping,0,84,0,0,1,0
+1050,58,Male,1,Murder,178,77,1,0,1,0
+1051,40,Male,1,Murder,86,59,0,0,1,0
+1052,48,Male,3,"Cybercrime,Kidnapping,Murder",769,51,0,1,1,1
+1053,33,Male,2,"Kidnapping,Vehicle Theft",1483,21,0,1,0,1
+1054,53,Male,3,"Robbery,Cybercrime,Theft",282,37,0,0,1,0
+1055,20,Male,4,"Fraud,Robbery,Theft,Cybercrime",1670,37,0,0,1,0
+1056,32,Male,2,"Kidnapping,Assault",1668,79,0,0,1,0
+1057,54,Male,1,Fraud,1524,2,0,0,0,0
+1058,42,Female,0,Fraud,0,23,0,0,0,0
+1059,19,Male,3,"Assault,Kidnapping,Fraud",1006,14,1,0,1,1
+1060,37,Female,1,Assault,90,46,0,1,1,1
+1061,34,Female,8,"Vehicle Theft,Theft,Assault,Fraud,Murder,Kidnapping,Cybercrime,Robbery",280,97,0,1,1,1
+1062,42,Male,5,"Theft,Fraud,Murder,Cybercrime,Kidnapping",1455,99,1,0,1,0
+1063,50,Female,3,"Assault,Cybercrime,Fraud",32,58,0,0,1,0
+1064,18,Male,1,Assault,877,55,0,1,1,1
+1065,20,Male,2,"Robbery,Fraud",883,0,0,0,0,0
+1066,56,Male,1,Vehicle Theft,252,36,0,1,0,0
+1067,48,Female,2,"Kidnapping,Theft",1505,110,0,0,0,0
+1068,38,Male,4,"Fraud,Assault,Kidnapping,Murder",1048,53,0,0,1,1
+1069,61,Male,1,Fraud,1322,78,0,1,0,0
+1070,58,Male,3,"Theft,Kidnapping,Murder",52,36,1,0,1,1
+1071,24,Male,3,"Robbery,Murder,Assault",558,110,0,0,1,1
+1072,45,Female,1,Assault,1063,56,1,0,1,0
+1073,37,Male,4,"Theft,Robbery,Kidnapping,Murder",973,28,0,0,1,0
+1074,22,Male,1,Robbery,836,98,1,1,1,1
+1075,55,Male,1,Assault,868,26,1,0,1,0
+1076,47,Male,1,Murder,398,64,1,0,1,0
+1077,30,Male,1,Cybercrime,520,37,0,0,0,0
+1078,38,Male,2,"Kidnapping,Assault",1258,116,0,0,1,0
+1079,29,Male,2,"Vehicle Theft,Assault",424,81,0,0,1,0
+1080,59,Male,4,"Theft,Cybercrime,Assault,Kidnapping",869,112,1,0,1,0
+1081,54,Male,1,Assault,1127,115,0,0,1,0
+1082,30,Male,1,Assault,226,22,1,0,1,0
+1083,43,Male,3,"Fraud,Robbery,Cybercrime",1419,94,0,0,0,0
+1084,53,Male,1,Cybercrime,851,8,1,1,1,1
+1085,31,Male,5,"Assault,Cybercrime,Theft,Fraud,Kidnapping",50,77,0,0,1,0
+1086,28,Female,1,Cybercrime,538,9,0,1,0,0
+1087,47,Female,2,"Vehicle Theft,Kidnapping",885,110,1,1,0,0
+1088,26,Male,4,"Assault,Cybercrime,Robbery,Vehicle Theft",613,115,0,0,1,0
+1089,20,Male,3,"Cybercrime,Robbery,Vehicle Theft",540,14,0,1,0,1
+1090,51,Male,2,"Robbery,Fraud",983,22,0,0,0,0
+1091,20,Male,5,"Robbery,Fraud,Cybercrime,Theft,Assault",626,2,0,0,1,0
+1092,65,Male,2,"Murder,Theft",1053,49,0,0,1,0
+1093,58,Male,1,Assault,685,6,0,0,1,0
+1094,18,Female,3,"Theft,Vehicle Theft,Kidnapping",129,39,0,1,0,0
+1095,34,Male,2,"Theft,Fraud",752,67,1,0,0,0
+1096,34,Male,2,"Murder,Assault",659,89,1,0,1,0
+1097,37,Female,0,Fraud,0,59,0,0,1,0
+1098,19,Male,3,"Vehicle Theft,Fraud,Assault",1181,28,0,0,1,0
+1099,45,Male,2,"Robbery,Fraud",1030,61,0,0,1,0
+1100,28,Male,5,"Fraud,Assault,Murder,Theft,Cybercrime",158,72,0,1,1,1
+1101,64,Male,4,"Cybercrime,Kidnapping,Murder,Robbery",936,39,0,1,1,1
+1102,46,Female,1,Robbery,1349,26,1,0,0,0
+1103,54,Male,2,"Kidnapping,Fraud",381,120,0,0,1,0
+1104,43,Male,2,"Fraud,Kidnapping",962,96,1,0,0,0
+1105,32,Male,0,Murder,0,85,0,1,1,0
+1106,64,Male,5,"Kidnapping,Robbery,Theft,Vehicle Theft,Cybercrime",845,10,1,0,0,0
+1107,46,Male,1,Murder,450,95,0,0,1,0
+1108,53,Female,2,"Robbery,Kidnapping",1175,68,0,0,0,0
+1109,61,Male,2,"Fraud,Kidnapping",490,96,0,0,1,0
+1110,27,Female,1,Cybercrime,742,68,0,1,0,0
+1111,57,Male,5,"Assault,Theft,Robbery,Fraud,Kidnapping",1794,26,0,1,1,1
+1112,61,Male,3,"Murder,Robbery,Kidnapping",817,119,0,0,1,0
+1113,63,Male,2,"Fraud,Vehicle Theft",1297,41,0,0,0,0
+1114,52,Male,2,"Robbery,Theft",995,105,0,0,1,0
+1115,61,Male,2,"Vehicle Theft,Kidnapping",125,118,1,0,0,0
+1116,26,Female,0,Vehicle Theft,0,58,0,0,0,0
+1117,29,Male,1,Vehicle Theft,1391,110,0,1,0,0
+1118,26,Male,4,"Murder,Kidnapping,Assault,Robbery",324,3,0,1,1,1
+1119,37,Male,1,Assault,581,38,1,0,1,0
+1120,60,Male,1,Vehicle Theft,408,62,1,0,1,0
+1121,58,Male,0,Assault,0,89,0,0,1,0
+1122,47,Male,2,"Fraud,Cybercrime",559,8,0,0,0,0
+1123,18,Male,1,Cybercrime,1374,60,0,0,0,0
+1124,35,Male,0,Robbery,0,71,0,1,0,0
+1125,38,Male,1,Cybercrime,809,13,0,0,0,0
+1126,63,Female,0,Cybercrime,0,11,0,0,0,0
+1127,29,Male,3,"Vehicle Theft,Cybercrime,Assault",815,89,0,1,1,1
+1128,57,Male,4,"Murder,Kidnapping,Vehicle Theft,Fraud",453,92,0,1,1,1
+1129,58,Male,4,"Assault,Vehicle Theft,Theft,Fraud",1363,64,0,1,1,1
+1130,59,Male,2,"Murder,Assault",1085,95,0,0,1,0
+1131,25,Male,5,"Kidnapping,Murder,Fraud,Robbery,Cybercrime",1693,105,1,0,1,1
+1132,35,Male,5,"Robbery,Theft,Vehicle Theft,Kidnapping,Fraud",618,88,1,1,0,0
+1133,51,Male,2,"Fraud,Theft",30,56,0,0,0,0
+1134,54,Male,0,Robbery,0,29,0,0,0,0
+1135,43,Male,3,"Kidnapping,Vehicle Theft,Theft",1112,85,0,0,0,0
+1136,28,Male,2,"Murder,Theft",156,60,0,1,1,1
+1137,54,Female,3,"Kidnapping,Cybercrime,Vehicle Theft",1797,20,0,0,1,1
+1138,38,Male,3,"Vehicle Theft,Cybercrime,Murder",1699,8,1,0,1,0
+1139,62,Male,6,"Fraud,Kidnapping,Vehicle Theft,Theft,Assault,Robbery",586,107,0,1,1,1
+1140,19,Male,2,"Theft,Robbery",872,65,0,1,0,1
+1141,35,Male,2,"Vehicle Theft,Kidnapping",1616,39,0,0,0,0
+1142,46,Female,3,"Assault,Cybercrime,Fraud",634,101,1,1,1,1
+1143,58,Male,5,"Cybercrime,Assault,Kidnapping,Theft,Fraud",938,11,0,0,1,1
+1144,44,Male,2,"Assault,Theft",1283,47,0,0,1,0
+1145,43,Male,0,Vehicle Theft,0,9,0,0,0,0
+1146,43,Male,3,"Assault,Fraud,Theft",1006,54,1,0,1,0
+1147,61,Male,1,Vehicle Theft,569,55,0,0,0,0
+1148,43,Male,0,Cybercrime,0,95,1,0,1,0
+1149,37,Male,3,"Vehicle Theft,Fraud,Murder",550,36,0,0,1,1
+1150,57,Male,1,Fraud,1336,99,0,0,1,0
+1151,42,Male,0,Robbery,0,105,0,0,1,0
+1152,30,Male,0,Murder,0,100,0,0,1,0
+1153,65,Male,1,Fraud,771,56,0,1,0,0
+1154,58,Male,1,Theft,1268,63,0,1,0,0
+1155,64,Male,4,"Robbery,Murder,Kidnapping,Assault",1319,60,0,1,1,1
+1156,35,Male,3,"Vehicle Theft,Theft,Assault",1583,4,1,0,1,1
+1157,41,Male,2,"Murder,Cybercrime",873,103,0,0,1,0
+1158,58,Female,5,"Theft,Kidnapping,Robbery,Vehicle Theft,Cybercrime",299,88,0,0,0,0
+1159,39,Male,0,Assault,0,101,0,1,1,1
+1160,51,Male,5,"Murder,Kidnapping,Assault,Vehicle Theft,Fraud",1305,118,0,1,1,1
+1161,30,Male,1,Cybercrime,192,50,1,0,0,0
+1162,20,Female,0,Robbery,0,67,0,0,0,0
+1163,45,Male,2,"Robbery,Vehicle Theft",170,51,0,1,0,0
+1164,64,Male,1,Cybercrime,1134,76,0,0,0,0
+1165,23,Male,1,Robbery,917,106,0,1,0,0
+1166,39,Male,2,"Robbery,Vehicle Theft",1173,47,1,1,0,0
+1167,35,Male,4,"Vehicle Theft,Fraud,Assault,Murder",1711,97,0,0,1,1
+1168,41,Male,0,Fraud,0,27,0,0,0,0
+1169,65,Male,2,"Assault,Kidnapping",243,30,1,0,1,0
+1170,59,Male,0,Kidnapping,0,23,0,1,0,0
+1171,30,Male,3,"Kidnapping,Murder,Robbery",1608,81,1,1,1,0
+1172,37,Male,0,Theft,0,14,1,1,0,0
+1173,18,Male,4,"Vehicle Theft,Theft,Fraud,Cybercrime",735,41,0,1,0,1
+1174,64,Female,1,Murder,908,65,0,0,1,0
+1175,28,Female,3,"Assault,Cybercrime,Robbery",173,110,1,0,1,1
+1176,22,Female,2,"Fraud,Vehicle Theft",1748,57,0,0,1,0
+1177,49,Male,3,"Murder,Vehicle Theft,Assault",1201,82,0,1,1,1
+1178,41,Male,2,"Cybercrime,Fraud",284,94,0,0,0,0
+1179,54,Female,2,"Vehicle Theft,Fraud",666,100,0,0,1,0
+1180,46,Female,3,"Vehicle Theft,Murder,Robbery",1041,61,0,0,1,0
+1181,52,Male,2,"Vehicle Theft,Fraud",1025,56,0,0,0,0
+1182,21,Male,3,"Murder,Cybercrime,Assault",295,94,0,0,1,1
+1183,44,Male,3,"Robbery,Fraud,Kidnapping",76,19,1,0,0,0
+1184,28,Male,3,"Fraud,Theft,Robbery",354,50,0,0,0,0
+1185,60,Male,0,Murder,0,119,0,0,1,0
+1186,27,Male,3,"Theft,Vehicle Theft,Fraud",1158,10,0,0,0,0
+1187,41,Male,2,"Robbery,Assault",1120,41,0,1,1,1
+1188,56,Male,1,Murder,171,49,0,1,1,1
+1189,55,Male,2,"Murder,Robbery",195,103,1,0,1,0
+1190,28,Female,0,Cybercrime,0,78,0,0,1,0
+1191,47,Female,2,"Fraud,Cybercrime",833,72,0,0,1,0
+1192,56,Male,0,Kidnapping,0,23,0,0,1,0
+1193,65,Male,3,"Theft,Fraud,Robbery",94,16,1,0,0,0
+1194,29,Female,2,"Kidnapping,Assault",1095,59,0,1,1,0
+1195,27,Male,6,"Vehicle Theft,Fraud,Robbery,Assault,Murder,Cybercrime",256,116,0,1,1,1
+1196,47,Male,4,"Vehicle Theft,Robbery,Assault,Murder",1330,45,0,0,1,0
+1197,56,Male,6,"Kidnapping,Cybercrime,Murder,Vehicle Theft,Assault,Robbery",1750,105,0,0,1,1
+1198,32,Male,0,Fraud,0,31,0,0,1,0
+1199,39,Male,3,"Cybercrime,Murder,Kidnapping",1191,94,0,0,1,1
+1200,18,Male,3,"Cybercrime,Assault,Robbery",119,96,0,0,1,0
+1201,29,Male,1,Assault,48,100,1,1,1,0
+1202,44,Male,1,Robbery,505,70,1,0,0,0
+1203,44,Male,5,"Cybercrime,Robbery,Assault,Murder,Fraud",1224,119,0,1,1,0
+1204,34,Female,0,Robbery,0,20,0,0,0,0
+1205,53,Male,3,"Theft,Vehicle Theft,Murder",1513,65,0,0,1,0
+1206,50,Female,2,"Assault,Murder",992,110,1,0,1,0
+1207,37,Female,1,Fraud,916,16,0,0,0,0
+1208,61,Male,1,Cybercrime,1325,52,0,0,0,0
+1209,38,Male,4,"Kidnapping,Murder,Cybercrime,Assault",475,46,0,1,1,1
+1210,65,Male,3,"Fraud,Cybercrime,Assault",1085,89,1,1,1,1
+1211,39,Female,2,"Cybercrime,Fraud",695,101,1,0,0,0
+1212,40,Male,2,"Murder,Assault",1265,52,0,0,1,0
+1213,54,Male,1,Robbery,518,61,0,0,1,0
+1214,26,Male,0,Vehicle Theft,0,3,1,1,0,0
+1215,31,Male,3,"Fraud,Murder,Assault",678,86,0,0,1,0
+1216,35,Male,1,Kidnapping,1442,114,0,0,0,0
+1217,29,Female,0,Fraud,0,22,0,1,0,0
+1218,43,Male,2,"Vehicle Theft,Robbery",989,92,0,0,0,0
+1219,63,Male,3,"Cybercrime,Murder,Kidnapping",390,40,0,0,1,0
+1220,23,Male,4,"Cybercrime,Kidnapping,Assault,Theft",1545,50,0,1,1,1
+1221,64,Male,2,"Theft,Robbery",440,53,0,0,1,0
+1222,39,Male,2,"Fraud,Theft",1168,47,1,0,0,0
+1223,41,Male,2,"Robbery,Fraud",1392,96,0,1,0,0
+1224,36,Female,2,"Assault,Kidnapping",419,59,0,0,1,0
+1225,44,Male,1,Fraud,178,3,1,1,0,0
+1226,51,Female,3,"Vehicle Theft,Cybercrime,Assault",1552,50,0,0,1,1
+1227,32,Male,1,Cybercrime,629,25,0,0,1,0
+1228,18,Male,1,Vehicle Theft,663,102,0,0,0,0
+1229,52,Male,1,Murder,559,90,0,1,1,0
+1230,58,Female,2,"Fraud,Theft",1195,21,0,0,0,0
+1231,32,Female,0,Murder,0,102,0,0,1,0
+1232,41,Male,3,"Theft,Robbery,Vehicle Theft",1016,40,0,0,0,0
+1233,38,Male,1,Assault,491,16,1,0,1,0
+1234,65,Male,1,Vehicle Theft,90,115,0,0,0,0
+1235,54,Female,3,"Cybercrime,Kidnapping,Assault",800,107,0,1,1,1
+1236,20,Male,2,"Cybercrime,Robbery",1171,3,1,0,0,0
+1237,60,Male,2,"Assault,Vehicle Theft",1414,4,0,1,1,1
+1238,42,Male,3,"Cybercrime,Kidnapping,Theft",591,68,0,0,0,0
+1239,30,Male,4,"Assault,Theft,Cybercrime,Kidnapping",750,57,0,1,1,0
+1240,50,Female,1,Theft,941,7,0,0,0,0
+1241,22,Male,5,"Murder,Cybercrime,Vehicle Theft,Assault,Theft",698,106,0,1,1,1
+1242,53,Male,1,Murder,285,72,0,1,1,0
+1243,18,Male,4,"Cybercrime,Fraud,Theft,Robbery",984,90,1,1,1,1
+1244,61,Male,1,Cybercrime,722,105,0,1,0,0
+1245,45,Male,1,Fraud,965,22,0,0,1,0
+1246,25,Male,2,"Murder,Robbery",878,5,1,1,1,0
+1247,53,Female,2,"Kidnapping,Cybercrime",1428,87,0,0,0,0
+1248,64,Male,2,"Theft,Robbery",728,88,0,0,0,0
+1249,60,Male,1,Assault,176,114,0,0,1,0
+1250,47,Female,3,"Murder,Vehicle Theft,Theft",1694,82,0,0,1,0
+1251,35,Female,5,"Kidnapping,Vehicle Theft,Robbery,Theft,Assault",497,94,0,1,1,1
+1252,24,Male,1,Cybercrime,1038,2,1,1,0,1
+1253,39,Female,3,"Vehicle Theft,Robbery,Murder",1130,68,0,0,1,0
+1254,61,Male,1,Kidnapping,909,66,0,1,0,0
+1255,21,Male,3,"Robbery,Assault,Kidnapping",1716,60,0,0,1,0
+1256,39,Male,4,"Murder,Assault,Kidnapping,Robbery",846,55,1,0,1,0
+1257,36,Female,2,"Assault,Theft",486,3,0,1,1,0
+1258,29,Female,0,Kidnapping,0,102,0,1,0,0
+1259,29,Male,1,Robbery,865,63,1,0,0,0
+1260,51,Male,2,"Assault,Vehicle Theft",1764,15,0,0,1,0
+1261,57,Male,0,Robbery,0,45,0,0,0,0
+1262,61,Male,2,"Kidnapping,Robbery",480,80,0,1,0,0
+1263,45,Male,2,"Kidnapping,Fraud",771,62,1,0,0,0
+1264,42,Male,2,"Robbery,Kidnapping",463,1,1,0,0,0
+1265,22,Male,4,"Theft,Vehicle Theft,Murder,Cybercrime",612,85,0,0,1,1
+1266,30,Male,3,"Robbery,Assault,Theft",1030,93,0,1,1,0
+1267,48,Female,0,Fraud,0,103,1,0,1,0
+1268,50,Male,1,Robbery,147,106,0,0,0,0
+1269,31,Female,1,Kidnapping,800,45,0,0,0,0
+1270,50,Female,2,"Robbery,Kidnapping",1203,23,0,0,0,0
+1271,34,Male,1,Assault,400,107,1,1,1,0
+1272,22,Male,1,Robbery,512,47,0,0,0,0
+1273,19,Female,2,"Robbery,Kidnapping",936,42,1,0,0,0
+1274,57,Male,0,Cybercrime,0,37,1,0,0,0
+1275,32,Male,1,Cybercrime,1303,119,0,0,0,0
+1276,62,Male,2,"Assault,Murder",1297,65,0,0,1,0
+1277,53,Male,1,Kidnapping,1519,0,0,0,0,0
+1278,29,Female,3,"Kidnapping,Fraud,Robbery",267,42,0,0,0,0
+1279,41,Male,0,Kidnapping,0,98,0,0,1,0
+1280,31,Male,1,Cybercrime,856,73,1,1,0,0
+1281,21,Male,2,"Cybercrime,Kidnapping",1111,83,0,0,0,0
+1282,47,Male,0,Fraud,0,107,0,1,1,0
+1283,25,Male,1,Kidnapping,51,117,1,0,0,0
+1284,37,Male,2,"Cybercrime,Murder",1093,112,0,1,1,0
+1285,32,Male,4,"Robbery,Murder,Vehicle Theft,Theft",777,78,0,0,1,0
+1286,52,Male,3,"Fraud,Assault,Kidnapping",46,54,0,1,1,1
+1287,21,Male,1,Robbery,1757,110,0,1,1,0
+1288,34,Female,1,Assault,632,51,0,1,1,0
+1289,37,Male,2,"Cybercrime,Murder",440,119,1,0,1,0
+1290,49,Female,1,Theft,83,3,0,0,0,0
+1291,34,Female,1,Robbery,427,76,0,0,0,0
+1292,43,Male,2,"Assault,Murder",1192,2,0,1,1,0
+1293,52,Female,3,"Robbery,Vehicle Theft,Cybercrime",961,97,0,0,0,0
+1294,53,Female,3,"Kidnapping,Fraud,Vehicle Theft",987,15,0,0,0,1
+1295,52,Female,0,Cybercrime,0,66,0,0,1,0
+1296,30,Male,4,"Robbery,Cybercrime,Fraud,Murder",1575,27,0,1,1,1
+1297,47,Male,5,"Robbery,Assault,Vehicle Theft,Kidnapping,Theft",973,36,0,0,1,0
+1298,38,Male,2,"Murder,Assault",772,60,0,0,1,0
+1299,37,Male,3,"Robbery,Theft,Fraud",1130,113,0,1,0,0
+1300,62,Female,0,Vehicle Theft,0,61,1,1,0,0
+1301,26,Male,3,"Robbery,Vehicle Theft,Murder",1209,5,1,0,1,0
+1302,34,Male,4,"Cybercrime,Vehicle Theft,Assault,Robbery",1119,105,1,0,1,0
+1303,33,Female,1,Fraud,393,98,0,0,0,0
+1304,64,Female,6,"Fraud,Murder,Cybercrime,Assault,Kidnapping,Theft",213,60,0,1,1,1
+1305,23,Male,1,Murder,1307,60,0,0,1,0
+1306,19,Female,3,"Fraud,Cybercrime,Murder",43,110,0,0,1,1
+1307,38,Female,2,"Theft,Vehicle Theft",521,20,0,0,0,0
+1308,35,Male,4,"Cybercrime,Robbery,Murder,Theft",512,51,0,0,1,1
+1309,25,Male,4,"Theft,Assault,Fraud,Vehicle Theft",1255,84,0,0,1,0
+1310,28,Male,5,"Kidnapping,Murder,Robbery,Vehicle Theft,Cybercrime",1790,62,1,1,1,1
+1311,26,Female,1,Cybercrime,1548,56,0,1,0,0
+1312,27,Female,1,Theft,809,110,0,0,1,0
+1313,59,Male,2,"Assault,Cybercrime",1265,108,0,0,1,1
+1314,41,Male,4,"Cybercrime,Fraud,Vehicle Theft,Robbery",1773,107,0,0,1,0
+1315,36,Male,1,Robbery,593,39,1,1,0,0
+1316,37,Male,1,Kidnapping,66,43,1,0,1,0
+1317,18,Female,3,"Robbery,Murder,Theft",1746,76,1,0,1,1
+1318,40,Male,5,"Assault,Robbery,Vehicle Theft,Murder,Cybercrime",1577,90,0,1,1,0
+1319,56,Male,2,"Robbery,Vehicle Theft",996,64,0,0,0,0
+1320,26,Female,0,Cybercrime,0,43,1,1,0,0
+1321,47,Female,1,Murder,760,89,0,1,1,1
+1322,22,Male,0,Assault,0,83,0,0,1,0
+1323,31,Female,1,Assault,1714,46,1,0,1,0
+1324,46,Male,4,"Kidnapping,Robbery,Murder,Vehicle Theft",1280,105,0,0,1,0
+1325,55,Male,6,"Robbery,Murder,Vehicle Theft,Theft,Fraud,Assault",1603,45,0,1,1,1
+1326,24,Male,2,"Theft,Cybercrime",1405,48,0,1,0,0
+1327,64,Male,3,"Vehicle Theft,Kidnapping,Murder",894,114,0,1,1,1
+1328,45,Male,0,Theft,0,54,1,1,0,0
+1329,55,Male,5,"Fraud,Murder,Cybercrime,Assault,Vehicle Theft",672,60,0,0,1,1
+1330,42,Male,2,"Cybercrime,Robbery",1026,63,0,1,0,0
+1331,21,Female,3,"Theft,Assault,Fraud",566,18,0,1,1,1
+1332,24,Male,1,Assault,426,50,0,0,1,0
+1333,48,Male,1,Kidnapping,1086,27,0,0,0,0
+1334,47,Male,1,Assault,1467,120,0,0,1,0
+1335,58,Female,1,Vehicle Theft,840,118,0,1,1,1
+1336,58,Male,2,"Robbery,Fraud",1576,80,0,0,0,0
+1337,36,Male,1,Cybercrime,784,92,1,0,0,0
+1338,62,Male,1,Robbery,1724,57,0,0,0,0
+1339,60,Male,3,"Cybercrime,Theft,Fraud",99,48,1,0,0,0
+1340,40,Female,3,"Vehicle Theft,Robbery,Assault",465,79,0,0,1,0
+1341,60,Female,2,"Robbery,Kidnapping",1439,76,0,0,0,0
+1342,50,Female,1,Vehicle Theft,598,20,0,1,0,0
+1343,45,Male,2,"Vehicle Theft,Kidnapping",1149,14,0,0,1,0
+1344,45,Female,1,Vehicle Theft,93,87,0,0,0,0
+1345,48,Male,2,"Kidnapping,Robbery",1357,79,0,1,0,0
+1346,24,Male,1,Assault,289,108,0,1,1,1
+1347,53,Male,4,"Assault,Fraud,Kidnapping,Robbery",1758,34,0,0,1,1
+1348,52,Male,0,Theft,0,1,0,0,1,0
+1349,57,Male,2,"Assault,Cybercrime",879,49,1,0,1,0
+1350,65,Male,2,"Kidnapping,Robbery",593,57,1,0,0,0
+1351,30,Male,2,"Assault,Robbery",1550,47,1,0,1,0
+1352,38,Female,2,"Robbery,Assault",343,75,1,0,1,0
+1353,32,Male,2,"Cybercrime,Vehicle Theft",451,87,0,1,1,1
+1354,19,Male,2,"Assault,Cybercrime",1137,5,0,0,1,0
+1355,32,Male,1,Vehicle Theft,189,7,0,1,1,0
+1356,30,Male,1,Cybercrime,1144,20,0,0,0,0
+1357,65,Male,1,Theft,1574,73,0,0,0,0
+1358,32,Female,2,"Theft,Fraud",341,23,0,0,1,1
+1359,55,Male,2,"Robbery,Murder",36,43,0,1,1,0
+1360,58,Female,3,"Cybercrime,Vehicle Theft,Robbery",1456,33,0,0,1,1
+1361,54,Male,4,"Fraud,Vehicle Theft,Kidnapping,Assault",446,79,1,0,1,0
+1362,65,Male,4,"Vehicle Theft,Assault,Kidnapping,Fraud",1419,72,0,0,1,0
+1363,48,Male,2,"Robbery,Vehicle Theft",1350,65,0,0,0,0
+1364,33,Female,2,"Assault,Theft",1484,15,1,0,1,0
+1365,41,Male,1,Murder,1145,104,1,0,1,0
+1366,18,Female,3,"Theft,Cybercrime,Fraud",563,110,0,0,1,1
+1367,38,Female,2,"Kidnapping,Fraud",340,114,0,1,0,0
+1368,20,Male,0,Assault,0,59,0,0,1,0
+1369,26,Male,3,"Vehicle Theft,Theft,Cybercrime",636,22,0,1,0,0
+1370,38,Male,2,"Murder,Assault",211,104,0,0,1,0
+1371,20,Female,1,Kidnapping,479,94,1,0,0,0
+1372,65,Male,4,"Vehicle Theft,Kidnapping,Murder,Theft",436,25,0,0,1,0
+1373,52,Male,1,Murder,1267,109,0,1,1,0
+1374,39,Female,1,Vehicle Theft,858,44,0,1,0,0
+1375,27,Male,1,Robbery,1032,41,0,0,1,0
+1376,56,Male,2,"Assault,Murder",469,78,0,0,1,0
+1377,18,Male,2,"Robbery,Fraud",680,46,0,0,1,0
+1378,37,Male,2,"Theft,Assault",690,46,0,1,1,0
+1379,63,Male,2,"Assault,Fraud",1492,55,0,1,1,0
+1380,38,Male,2,"Cybercrime,Vehicle Theft",546,39,0,0,1,0
+1381,46,Male,1,Vehicle Theft,770,83,0,1,0,0
+1382,62,Male,3,"Murder,Robbery,Cybercrime",760,31,0,0,1,0
+1383,20,Male,3,"Robbery,Theft,Kidnapping",424,12,1,1,1,1
+1384,45,Male,0,Murder,0,12,1,0,1,0
+1385,37,Male,2,"Vehicle Theft,Assault",1187,56,0,0,1,0
+1386,64,Male,2,"Robbery,Murder",69,62,0,1,1,0
+1387,53,Male,1,Robbery,91,13,1,0,0,0
+1388,63,Male,3,"Kidnapping,Cybercrime,Robbery",1687,21,0,0,1,0
+1389,57,Male,0,Robbery,0,46,0,0,1,1
+1390,41,Male,2,"Assault,Murder",1345,63,0,1,1,0
+1391,52,Male,5,"Vehicle Theft,Kidnapping,Theft,Murder,Fraud",1098,17,0,1,1,1
+1392,36,Male,6,"Assault,Murder,Vehicle Theft,Fraud,Kidnapping,Robbery",53,112,0,0,1,1
+1393,43,Male,1,Assault,605,59,0,0,1,1
+1394,40,Male,3,"Theft,Assault,Robbery",818,103,0,0,1,0
+1395,38,Male,2,"Murder,Fraud",732,62,0,0,1,0
+1396,42,Male,4,"Vehicle Theft,Theft,Murder,Kidnapping",1476,51,0,0,1,1
+1397,60,Male,0,Theft,0,10,0,0,1,0
+1398,22,Male,4,"Cybercrime,Fraud,Theft,Kidnapping",1440,64,0,1,0,0
+1399,50,Female,1,Kidnapping,1049,16,0,0,0,0
+1400,24,Male,2,"Robbery,Theft",1052,64,0,1,0,0
+1401,26,Male,2,"Murder,Cybercrime",1257,30,0,0,1,1
+1402,52,Male,4,"Fraud,Kidnapping,Assault,Murder",917,59,0,0,1,0
+1403,46,Female,6,"Kidnapping,Robbery,Fraud,Assault,Vehicle Theft,Theft",661,40,0,0,1,0
+1404,24,Male,1,Theft,457,3,0,0,0,0
+1405,59,Male,1,Kidnapping,1531,28,0,0,0,0
+1406,36,Female,1,Vehicle Theft,437,87,1,1,0,0
+1407,56,Male,2,"Kidnapping,Vehicle Theft",90,65,0,1,0,0
+1408,41,Female,1,Murder,1109,8,0,0,1,0
+1409,64,Female,2,"Kidnapping,Murder",1351,108,1,1,1,1
+1410,20,Male,2,"Robbery,Murder",1513,95,0,0,1,0
+1411,33,Male,2,"Fraud,Murder",102,66,0,0,1,0
+1412,26,Male,3,"Murder,Assault,Cybercrime",1783,28,0,1,1,1
+1413,54,Male,1,Robbery,942,16,0,0,0,0
+1414,48,Male,3,"Fraud,Vehicle Theft,Theft",1162,84,0,1,1,1
+1415,65,Male,2,"Kidnapping,Theft",617,41,1,1,0,0
+1416,36,Female,2,"Robbery,Theft",479,2,0,0,1,0
+1417,32,Male,0,Kidnapping,0,16,0,0,0,0
+1418,47,Female,3,"Kidnapping,Fraud,Cybercrime",63,49,1,1,0,0
+1419,41,Female,2,"Kidnapping,Murder",837,35,1,1,1,0
+1420,47,Male,0,Murder,0,32,0,0,1,0
+1421,33,Male,0,Theft,0,112,1,0,0,0
+1422,26,Male,3,"Theft,Assault,Cybercrime",1689,116,0,0,1,0
+1423,57,Male,3,"Cybercrime,Fraud,Assault",489,56,0,1,1,1
+1424,55,Male,2,"Cybercrime,Theft",205,24,0,0,0,0
+1425,57,Male,1,Fraud,1504,6,0,0,1,0
+1426,18,Male,1,Fraud,144,21,0,0,0,0
+1427,19,Female,2,"Assault,Murder",1077,20,0,0,1,0
+1428,41,Male,0,Robbery,0,12,0,0,0,0
+1429,29,Female,3,"Assault,Vehicle Theft,Murder",775,10,1,1,1,1
+1430,30,Male,4,"Fraud,Murder,Kidnapping,Robbery",1444,69,0,1,1,0
+1431,43,Male,1,Theft,391,91,0,0,0,0
+1432,34,Female,2,"Robbery,Assault",1308,16,1,0,1,1
+1433,42,Male,0,Robbery,0,20,0,1,1,1
+1434,28,Male,0,Fraud,0,40,0,0,0,0
+1435,18,Male,2,"Kidnapping,Vehicle Theft",409,39,0,0,0,0
+1436,40,Female,2,"Theft,Fraud",1203,74,1,0,0,0
+1437,43,Male,0,Cybercrime,0,70,1,0,0,0
+1438,60,Male,2,"Murder,Theft",1393,4,0,0,1,0
+1439,64,Male,3,"Assault,Robbery,Fraud",1788,89,0,1,1,1
+1440,53,Male,4,"Robbery,Cybercrime,Fraud,Theft",834,28,0,0,0,0
+1441,30,Male,2,"Assault,Robbery",771,115,1,0,1,0
+1442,19,Female,1,Murder,150,58,0,0,1,0
+1443,60,Male,2,"Cybercrime,Assault",1039,47,0,0,1,0
+1444,52,Male,0,Murder,0,98,0,1,1,1
+1445,64,Male,3,"Cybercrime,Kidnapping,Theft",1300,86,0,0,0,0
+1446,51,Male,2,"Theft,Fraud",764,7,0,1,0,0
+1447,23,Male,2,"Theft,Assault",1155,89,0,0,1,0
+1448,55,Male,2,"Assault,Robbery",973,61,0,0,1,0
+1449,58,Female,0,Murder,0,78,0,1,1,1
+1450,36,Male,0,Theft,0,9,0,0,0,0
+1451,19,Female,0,Fraud,0,113,1,0,1,0
+1452,59,Female,0,Kidnapping,0,119,0,0,0,0
+1453,43,Male,2,"Cybercrime,Murder",1787,4,0,1,1,0
+1454,43,Male,0,Theft,0,52,0,0,0,0
+1455,41,Female,3,"Kidnapping,Theft,Fraud",350,90,0,1,0,0
+1456,29,Male,2,"Assault,Theft",36,62,0,1,1,0
+1457,21,Male,0,Theft,0,94,1,0,0,0
+1458,35,Female,1,Assault,1601,117,0,0,1,0
+1459,41,Female,1,Assault,637,22,1,0,1,1
+1460,49,Male,2,"Assault,Cybercrime",1467,46,1,0,1,0
+1461,51,Male,3,"Theft,Murder,Kidnapping",248,0,0,0,1,1
+1462,61,Female,0,Murder,0,83,0,0,1,0
+1463,30,Male,1,Fraud,1176,88,0,0,0,0
+1464,47,Male,1,Cybercrime,747,70,0,0,0,0
+1465,33,Male,0,Robbery,0,45,0,0,0,0
+1466,42,Male,3,"Robbery,Cybercrime,Fraud",98,1,0,0,0,0
+1467,27,Male,3,"Robbery,Kidnapping,Fraud",663,45,0,1,1,1
+1468,46,Female,3,"Murder,Robbery,Theft",1669,6,0,0,1,0
+1469,56,Male,2,"Robbery,Theft",453,58,1,0,1,0
+1470,22,Male,1,Murder,1523,2,0,0,1,0
+1471,44,Male,2,"Robbery,Fraud",498,37,1,0,1,0
+1472,37,Male,1,Assault,898,103,0,0,1,0
+1473,32,Male,3,"Fraud,Kidnapping,Cybercrime",472,111,1,0,1,1
+1474,46,Female,0,Murder,0,115,0,0,1,0
+1475,30,Male,1,Assault,112,78,1,0,1,0
+1476,29,Male,2,"Cybercrime,Kidnapping",279,89,0,0,0,0
+1477,58,Male,3,"Robbery,Murder,Vehicle Theft",989,35,0,1,1,1
+1478,25,Male,2,"Vehicle Theft,Cybercrime",1660,87,0,1,1,1
+1479,53,Male,3,"Murder,Vehicle Theft,Kidnapping",1330,82,1,1,1,1
+1480,56,Female,1,Murder,273,113,0,0,1,0
+1481,34,Male,4,"Assault,Robbery,Cybercrime,Murder",396,58,0,0,1,0
+1482,40,Male,1,Cybercrime,473,66,0,1,0,1
+1483,47,Female,1,Cybercrime,1797,85,0,0,0,0
+1484,55,Male,2,"Cybercrime,Theft",404,51,0,0,0,0
+1485,62,Male,0,Assault,0,37,0,0,1,0
+1486,31,Male,3,"Theft,Murder,Vehicle Theft",953,28,0,0,1,0
+1487,58,Male,3,"Murder,Kidnapping,Assault",801,63,0,0,1,0
+1488,21,Male,3,"Fraud,Kidnapping,Robbery",1645,53,0,0,0,0
+1489,40,Male,5,"Theft,Kidnapping,Cybercrime,Fraud,Vehicle Theft",298,105,0,0,1,0
+1490,57,Male,4,"Assault,Fraud,Cybercrime,Kidnapping",923,41,1,1,1,0
+1491,35,Female,1,Theft,125,119,1,0,0,0
+1492,63,Male,4,"Assault,Kidnapping,Fraud,Vehicle Theft",1455,76,0,0,1,0
+1493,21,Male,3,"Theft,Robbery,Vehicle Theft",1419,28,0,0,0,0
+1494,54,Female,3,"Murder,Theft,Fraud",1420,29,0,0,1,0
+1495,62,Male,0,Theft,0,102,0,0,0,0
+1496,38,Male,0,Robbery,0,59,0,0,1,0
+1497,28,Male,3,"Fraud,Robbery,Murder",305,94,0,0,1,0
+1498,46,Female,3,"Cybercrime,Murder,Robbery",1725,117,0,0,1,1
+1499,60,Male,1,Cybercrime,1422,110,0,1,0,0
+1500,60,Male,1,Theft,1546,114,0,0,0,0

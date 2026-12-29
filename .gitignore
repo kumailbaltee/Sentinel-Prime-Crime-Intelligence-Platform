@@ -1,0 +1,76 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Sentinel Prime — Crime Intelligence Platform
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Dependencies
+node_modules/
+**/node_modules/
+.pnp
+.pnp.js
+
+# Build output
+apps/client/build/
+legacy/**/build/
+*.tsbuildinfo
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+**/.env
+!**/.env.example
+
+# Runtime data
+apps/server/storage/
+apps/server/uploads/
+legacy/**/uploads/
+logs/
+*.log
+*.rdb
+dump.rdb
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database backups / dumps (may contain real records)
+database/backup/
+*.dump
+*.sql.gz
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Trained model artefacts (large binaries — restore with the training scripts)
+apps/ml-service/models/**/*.pkl
+apps/ml-service/models/**/saved_model/
+apps/ml-service/models/**/logs/
+microservices/**/models_saved/*.pkl
+
+# Caches
+.cache/
+.vite/
+.eslintcache
+coverage/
+
+# Editors / OS
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives
+tools/archive/
+*.zip
+*.tar.gz

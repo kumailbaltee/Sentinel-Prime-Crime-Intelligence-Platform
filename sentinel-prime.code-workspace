@@ -1,0 +1,43 @@
+{
+    "folders": [
+        {
+            "name": "Sentinel Prime",
+            "path": "."
+        }
+    ],
+    "settings": {
+        "files.eol": "\r\n",
+        "editor.tabSize": 4,
+        "editor.wordWrap": "on",
+        "search.exclude": {
+            "**/node_modules": true,
+            "**/build": true,
+            "**/tools": true,
+            "**/legacy": true
+        }
+    },
+    "tasks": {
+        "version": "2.0.0",
+        "tasks": [
+            {
+                "label": "Start the platform (all services)",
+                "detail": "Redis + ML service + API + client, each in its own terminal",
+                "type": "shell",
+                "command": "npm",
+                "args": ["run", "dev:all"],
+                "options": { "cwd": "${workspaceFolder}" },
+                "isBackground": true,
+                "problemMatcher": {
+                    "pattern": [],
+                    "background": {
+                        "activeOnStart": true,
+                        "beginsPattern": ".*",
+                        "endsPattern": ".*"
+                    }
+                },
+                "group": { "kind": "build", "isDefault": true },
+                "presentation": { "reveal": "always", "panel": "dedicated" }
+            }
+        ]
+    }
+}

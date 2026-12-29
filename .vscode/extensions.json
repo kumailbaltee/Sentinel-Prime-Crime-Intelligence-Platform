@@ -1,0 +1,13 @@
+{
+    "// Sentinel Prime": "Extensions the project is developed with.",
+    "recommendations": [
+        "ms-vscode.vscode-node-debug",
+        "ms-python.python",
+        "ms-python.debugpy",
+        "dbaeumer.vscode-eslint",
+        "bradlc.vscode-tailwindcss",
+        "dsznajder.es7-react-js-snippets",
+        "eamodio.gitlens",
+        "ms-azuretools.vscode-postgresql"
+    ]
+}

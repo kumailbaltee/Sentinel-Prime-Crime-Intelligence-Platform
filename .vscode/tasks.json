@@ -1,0 +1,150 @@
+{
+    "// Sentinel Prime": "Each service runs in its own terminal. Ctrl+Shift+B starts the whole platform; Ctrl+Shift+P -> 'Run Task' starts an individual one.",
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "1. Redis",
+            "detail": "Redis on port 6379 (session tokens, one-time codes, activity)",
+            "type": "shell",
+            "command": "${workspaceFolder}\\tools\\redis\\redis-server.exe",
+            "args": ["--port", "6379"],
+            "options": { "cwd": "${workspaceFolder}\\tools\\redis" },
+            "isBackground": true,
+            "problemMatcher": {
+                "pattern": [],
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": ".*Ready to accept connections.*",
+                    "endsPattern": ".*"
+                }
+            },
+            "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+        },
+        {
+            "label": "2. ML service",
+            "detail": "Flask prediction service on port 8000",
+            "type": "shell",
+            "command": "python",
+            "args": ["app.py"],
+            "options": { "cwd": "${workspaceFolder}\\apps\\ml-service" },
+            "isBackground": true,
+            "problemMatcher": {
+                "pattern": [],
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": ".*Running on.*",
+                    "endsPattern": ".*"
+                }
+            },
+            "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+        },
+        {
+            "label": "3. API server",
+            "detail": "Express API on port 5000",
+            "type": "shell",
+            "command": "node",
+            "args": ["index.js"],
+            "options": { "cwd": "${workspaceFolder}\\apps\\server" },
+            "isBackground": true,
+            "problemMatcher": {
+                "pattern": [],
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": ".*listening on port.*",
+                    "endsPattern": ".*"
+                }
+            },
+            "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+        },
+        {
+            "label": "4. React client",
+            "detail": "Create React App on port 3000",
+            "type": "shell",
+            "command": "npm",
+            "args": ["start"],
+            "options": { "cwd": "${workspaceFolder}\\apps\\client" },
+            "isBackground": true,
+            "problemMatcher": {
+                "pattern": [],
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": ".*Compiled successfully.*|.*Starting the development server.*",
+                    "endsPattern": ".*"
+                }
+            },
+            "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+        },
+        {
+            "label": "Start the platform (all services)",
+            "detail": "Redis + ML service + API + client, each in its own terminal",
+            "dependsOrder": "parallel",
+            "dependsOn": [
+                "1. Redis",
+                "2. ML service",
+                "3. API server",
+                "4. React client"
+            ],
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": []
+        },
+        {
+            "label": "Start the platform (one terminal)",
+            "detail": "The same four services, interleaved and prefixed in a single panel",
+            "type": "shell",
+            "command": "npm",
+            "args": ["run", "dev:all"],
+            "options": { "cwd": "${workspaceFolder}" },
+            "isBackground": true,
+            "problemMatcher": {
+                "pattern": [],
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": ".*",
+                    "endsPattern": ".*"
+                }
+            },
+            "presentation": { "reveal": "always", "panel": "dedicated" }
+        },
+        {
+            "label": "Open the platform in the browser",
+            "detail": "http://localhost:3000",
+            "type": "shell",
+            "command": "start",
+            "args": ["http://localhost:3000"],
+            "problemMatcher": []
+        },
+        {
+            "label": "Run the end-to-end test suite",
+            "detail": "Every feature suite against the running API",
+            "type": "shell",
+            "command": "npm",
+            "args": ["test"],
+            "options": { "cwd": "${workspaceFolder}" },
+            "group": { "kind": "test", "isDefault": true },
+            "problemMatcher": []
+        },
+        {
+            "label": "Apply the database schema and migrations",
+            "detail": "database/schema.sql and every file in database/migrations",
+            "type": "shell",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy", "Bypass",
+                "-Command",
+                "$psql = 'C:\\Program Files\\PostgreSQL\\18\\bin\\psql.exe'; $secure = Read-Host 'PostgreSQL password for user postgres' -AsSecureString; $env:PGPASSWORD = [Runtime.InteropServices.Marshal]::PtrToStringAuto([Runtime.InteropServices.Marshal]::SecureStringToBSTR($secure)); & $psql -U postgres -h localhost -d sentinel_prime -f '${workspaceFolder}\\database\\schema.sql'; Get-ChildItem '${workspaceFolder}\\database\\migrations\\*.sql' | Sort-Object Name | ForEach-Object { & $psql -U postgres -h localhost -d sentinel_prime -f $_.FullName }"
+            ],
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": []
+        },
+        {
+            "label": "Check the permission matrix",
+            "detail": "Asserts database/seed.sql matches apps/server/config/permissions.js",
+            "type": "shell",
+            "command": "node",
+            "args": ["scripts/check-permissions.js"],
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": []
+        }
+    ]
+}
