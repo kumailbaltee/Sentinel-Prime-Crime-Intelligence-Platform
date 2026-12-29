@@ -1,453 +1,318 @@
-# Sentinel Prime - Crime Intelligence Platform
-
-**An integrated crime intelligence, investigation management and decision-support platform for academic study.**
-
-Final Year Project - Department of Computer Science
-Faculty of Computing and Engineering Sciences, SZABIST University, Islamabad
+Sentinel Prime – Crime Intelligence Platform
+An Integrated Crime Intelligence, Investigation Management and Decision-Support Platform
+Final Year Project (FYP)
+Department of Computer Science
+Faculty of Computing and Engineering Sciences
+SZABIST University, Islamabad
 Session: Spring 2026
-
----
-
-## Project Introduction
-
-Crime intelligence is often spread across disconnected registers, spreadsheets,
-case files and paper evidence logs. Sentinel Prime brings those workflows into
-one secure web platform so that investigators, analysts and command staff can
-work from the same information.
-
-The system combines identity and access management, crime forecasting, threat
-intelligence analysis, criminal behaviour profiling, a criminal registry, case
-and FIR management, a digital evidence vault with chain of custody, field
-operations, personnel and resource management, encrypted inter-agency
-communication, emergency response and a command intelligence dashboard.
-
-It is intended for academic demonstration and research. It is **not** an
-officially deployed law-enforcement system and contains no real police,
-investigation or citizen records.
-
----
-
-## Academic Project Information
-
-- This is a **university Final Year Project (FYP)**.
-- It was developed by a **team of three Computer Science students** at
-  SZABIST University, Islamabad (Faculty of Computing and Engineering Sciences,
-  Spring 2026).
-- The project is an **academic software engineering project** that demonstrates
-  crime intelligence, investigation support, secure access management and
-  integrated information systems.
-- Supervisor: **Mr. Sheikh Abdul Wahab**
-- No open-source licence has been added. The project is for academic and
-  educational use; contact the authors before reusing or redistributing it.
-
----
-
-## Team Members
-
-| # | Student | Roll No. | Modules documented in project docs |
-|---|---------|----------|--------------------------------------|
-| 1 | Hamza Ali Raza | 2212389 | Module 1 Secure Access, Module 4 Behaviour Profiler, Module 7 Digital Evidence Vault |
-| 2 | Kumail Abbas Saleem | 2212392 | Module 2 Crime Forecast, Module 5 Intelligence Registry, Module 8 Field Operations |
-| 3 | M. Hassan Khalid | 2212403 | Module 3 Threat Intelligence, Module 6 Case & Investigation Management, Module 9 Personnel & Resource Management |
-
-Modules 10-12 (Secure Inter-Agency Communication, Emergency Response and Command
-Intelligence Dashboard) were completed as final integration work on top of the
-earlier modules. Per-module notes are in [`docs/MODULE_STATUS.md`](docs/MODULE_STATUS.md).
-
----
-
-## Project Objectives
-
-- Provide a centralised, role-controlled workspace for crime intelligence data.
-- Support crime analysis and short-term crime risk forecasting with machine learning.
-- Analyse intelligence reports for threat level, entities and summaries.
-- Support criminal behaviour profiling, risk scoring, association networks and watchlists.
-- Manage FIRs, cases, investigation tasks, milestones, witnesses and accused persons.
-- Store digital evidence with integrity hashes and a chain-of-custody ledger.
-- Coordinate field missions, deployments, live officer locations and encrypted field messages.
-- Manage officer profiles, duty rosters, resources and equipment/vehicle allocations.
-- Provide encrypted secure communication channels for inter-agency coordination.
-- Support emergency SOS alerts, live location updates, notifications and response tracking.
-- Present command-level trends, hotspots, deployment and performance data on a dashboard.
-
----
-
-## Main Features and Modules
-
-| # | Module | Implemented capability |
-|---|--------|------------------------|
-| 1 | **Secure Access & Identity Management** | Registration with email OTP verification, optional Google OAuth sign-in, login/logout, JWT access + refresh tokens, token blacklist, password reset, password policy and strength checks, bcrypt password hashing with transparent upgrade of legacy hashes, role-based access control (57-permission matrix), access-request approval, account lockout/unlock, audit logs, login activity, forgot/reset password. |
-| 2 | **Crime Forecast Engine** | Crime risk predictions from the Flask ML service (scikit-learn models), heatmap/hotspot views, prediction history, risk alerts and SQL baseline fallback when the ML service is unavailable. Synthetic training dataset is included for reproducible model training. |
-| 3 | **Threat Intelligence Analyzer** | Intelligence report submission, threat-level classification (DistilBERT / Transformers), entity extraction, report summarisation, keyword analysis and report search/filtering. |
-| 4 | **Criminal Behaviour Profiler** | Offender risk scoring, behavioural profiling, association/network graph (networkx + vis-network), watchlist flags and profiler metrics. |
-| 5 | **Criminal Intelligence Registry** | Criminal and offender records, offences, associations, risk profiles, watchlist, timeline and search/filtering in the intelligence registry. |
-| 6 | **Case & Investigation Management** | Case/FIR creation and management, FIR compliance fields, case timeline, assigned officers, linked criminals, milestones, tasks, witnesses, accused persons, status tracking and printable case records. |
-| 7 | **Digital Evidence Vault** | Evidence upload and storage, evidence metadata, SHA-256 integrity hashes, case-evidence linking, chain-of-custody entries, verification and access control. Uploaded files stay on local storage and are not committed to Git. |
-| 8 | **Field Operations Command Center** | Missions, deployments, officer location tracking, operation reports, field messages and a field radio; message bodies are sealed with AES-256-CBC before storage. |
-| 9 | **Personnel & Resource Management** | Officer profiles and service records, duty roster and shift scheduling with overlap validation, equipment and vehicle inventory, allocation and return ledger, and factual personnel/resource metrics. |
-| 10 | **Secure Inter-Agency Communication** | Direct, group and inter-agency channels, AES-256-CBC encrypted message bodies, delivery/read receipts, hashed attachments, channel membership management and emergency broadcasts. |
-| 11 | **Emergency Response & Alert System** | One-click SOS alerts, status lifecycle (Active -> Acknowledged -> Responding -> Resolved), live browser geolocation updates, dashboard/email/SMS-webhook notification ledger and response-time tracking. |
-| 12 | **Command Intelligence Dashboard** | Role-aware overview of crime trends, hotspots, cases, officer deployment, operations, performance and coverage; integrates data from the other modules and produces a real PDF analytical report. |
-
-Additional cross-cutting features: role-specific workspaces (Admin, Commander,
-Analyst, Officer), real-time Socket.IO notifications, audit logging, PDF export
-and a responsive React interface.
-
----
-
-## Technologies Used
-
-Actual versions are declared in `apps/server/package.json`,
-`apps/client/package.json` and `apps/ml-service/requirements.txt`.
-
-| Layer | Technologies |
-|-------|--------------|
-| **Frontend** | React 19, React Router 7, Tailwind CSS 3, Chart.js / react-chartjs-2, Recharts, Leaflet / react-leaflet, vis-network, `@hello-pangea/dnd`, `@react-oauth/google`, Axios, Socket.IO client, Lucide icons, Create React App (`react-scripts` 5) |
-| **Backend** | Node.js, Express 4, Socket.IO, `pg` (PostgreSQL), `ioredis`, JSON Web Tokens (`jsonwebtoken`), bcrypt, Node `crypto` (AES-256-CBC, SHA-256), Multer, Nodemailer, `google-auth-library`, PDFKit, Axios, dotenv, UUID |
-| **ML service** | Python 3, Flask 3, Flask-CORS, scikit-learn (Random Forest, Logistic Regression), pandas, NumPy, joblib, NLTK, NetworkX, HuggingFace Transformers (DistilBERT), PyTorch, python-dotenv |
-| **Databases / infrastructure** | PostgreSQL (16 in Docker Compose; tested locally on PostgreSQL 18) with 49 tables, Redis (sessions, OTPs, caching/pub-sub), Docker / Docker Compose / Nginx (optional containerised deployment) |
-| **Tooling** | Git, npm, VS Code tasks/launch configs, Postman, Windows batch/PowerShell helper scripts |
-
----
-
-## System Architecture
-
-```
-+--------------------------+        HTTPS / REST + WebSocket        +---------------------------+
-|  React client (port 3000)| <------------------------------------> |  Express API (port 5000)  |
-|  pages, role workspaces  |                                        |  JWT auth, RBAC, Socket.IO|
-+--------------------------+                                        +-------------+-------------+
-                                                                                  |        |
-                                       +------------------------------------------+        |
-                                       |                                                   |
-                                       v                                                   v
-                             +-------------------+                             +-----------------------+
-                             | PostgreSQL        |                             | Redis                 |
-                             | 49 tables, schema |                             | tokens, OTP, pub/sub  |
-                             | + migrations      |                             +-----------------------+
-                             +-------------------+
-                                                                                  |
-                                                                                  v
-                                                                     +---------------------------+
-                                                                     | Flask ML service (8000)   |
-                                                                     | forecast, threat, profile |
-                                                                     +---------------------------+
-```
-
-- **Frontend (`apps/client`)**: React single-page app with public landing/auth
-  pages and protected role-based workspaces.
-- **Backend (`apps/server`)**: Express REST API under `/api` plus Socket.IO
-  real-time events. Enforces JWT authentication, the 57-permission RBAC matrix,
-  access-request approval, OTP verification and audit logging. Sensitive
-  configuration fails closed (JWT/AES/ML keys must be provided through `.env`).
-- **Database (`database/`)**: `schema.sql` defines the complete current schema
-  (49 tables); `seed.sql` contains only structural reference data (roles and
-  permissions). `database/migrations/002`-`008` upgrade older databases.
-- **ML service (`apps/ml-service`)**: Flask service protected by the
-  `x-api-key` header. Crime forecast and behaviour profiler models are trained
-  locally with scikit-learn; the threat analyzer uses a HuggingFace DistilBERT
-  base model (or an optional fine-tuned copy). Trained artefacts are ignored by
-  Git and restored with the training scripts.
-- **Storage**: Evidence files and communication attachments are kept on local
-  disk (`apps/server/storage/`), not in PostgreSQL or Git.
-- **Optional containers**: `docker-compose.yml` orchestrates client, server,
-  ML service, PostgreSQL, Redis and Nginx.
-- **Legacy folders**: `legacy/` and `microservices/` preserve the earlier
-  prototype/microservice work for reference. The running application uses
-  `apps/server`, `apps/client` and `apps/ml-service`.
-
-For component-level detail see [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
-
----
-
-## Repository Structure
-
-```
+________________________________________
+Project Introduction
+Crime intelligence is often distributed across disconnected registers, spreadsheets, case files, and paper-based evidence records. Sentinel Prime brings these workflows together in a centralized and secure web-based platform, allowing investigators, analysts, and command staff to work with organized and interconnected information.
+The system integrates identity and access management, crime forecasting, threat intelligence analysis, criminal behaviour profiling, criminal intelligence registry, case and FIR management, digital evidence management with chain of custody, field operations, personnel and resource management, encrypted inter-agency communication, emergency response, and a command intelligence dashboard.
+Sentinel Prime is developed as an academic software engineering project for research, learning, and demonstration. It is not an officially deployed law-enforcement system and does not contain real police, investigation, or citizen records.
+________________________________________
+Academic Project Information
+Field	Details
+Project Title	Sentinel Prime – Crime Intelligence Platform
+Project Type	Final Year Project (FYP)
+Degree Program	Bachelor of Science in Computer Science
+Department	Department of Computer Science
+Faculty	Faculty of Computing and Engineering Sciences
+University	SZABIST University, Islamabad
+Academic Session	Spring 2026
+Project Supervisor	Mr. Sheikh Abdul Wahab
+This project demonstrates crime intelligence management, investigation support, secure access management, analytical capabilities, and integrated information systems.
+Usage: The project is intended for academic and educational purposes. No open-source licence has been added. Contact the project authors before reusing or redistributing the code.
+________________________________________
+Project Objectives
+The main objectives of Sentinel Prime are:
+•	Provide a centralized, role-controlled workspace for crime intelligence information.
+•	Support crime analysis and short-term crime risk forecasting using machine learning.
+•	Analyse intelligence reports for threat levels, entities, and summaries.
+•	Support criminal behaviour profiling, risk scoring, association networks, and watchlists.
+•	Manage FIRs, cases, investigation tasks, milestones, witnesses, and accused persons.
+•	Store digital evidence with integrity hashes and a chain-of-custody ledger.
+•	Coordinate field missions, deployments, officer locations, and encrypted field messages.
+•	Manage officer profiles, duty rosters, resources, and equipment or vehicle allocations.
+•	Provide encrypted communication channels for inter-agency coordination.
+•	Support emergency SOS alerts, location updates, notifications, and response tracking.
+•	Present command-level trends, hotspots, deployment, and performance information through a centralized dashboard.
+________________________________________
+Main Features and System Modules
+Sentinel Prime consists of twelve integrated modules.
+#	Module	Implemented Capabilities
+1	Secure Access & Identity Management	Email OTP registration, optional Google OAuth, login/logout, JWT access and refresh tokens, token blacklist, password reset, password policies, bcrypt hashing, role-based access control, access-request approval, account lockout, audit logs, and login activity.
+2	Crime Forecast Engine	Crime risk predictions through the Flask ML service, scikit-learn models, heatmaps, hotspot views, prediction history, risk alerts, and SQL baseline fallback.
+3	Threat Intelligence Analyzer	Intelligence report submission, threat classification using DistilBERT/Transformers, entity extraction, report summarization, keyword analysis, and report searching/filtering.
+4	Criminal Behaviour Profiler	Offender risk scoring, behavioural profiling, association/network graphs using NetworkX and vis-network, watchlist flags, and profiler metrics.
+5	Criminal Intelligence Registry	Criminal and offender records, offences, associations, risk profiles, watchlists, timelines, and search/filtering.
+6	Case & Investigation Management	Case and FIR creation, FIR compliance fields, case timelines, assigned officers, linked criminals, milestones, tasks, witnesses, accused persons, status tracking, and printable case records.
+7	Digital Evidence Vault	Evidence uploads, metadata, SHA-256 integrity hashes, case-evidence linking, chain-of-custody entries, verification, and access control. Evidence files are stored locally and are not committed to Git.
+8	Field Operations Command Center	Missions, deployments, officer location tracking, operation reports, field messages, and field radio functionality. Message bodies are protected using AES-256-CBC encryption.
+9	Personnel & Resource Management	Officer profiles, service records, duty rosters, shift scheduling, overlap validation, equipment and vehicle inventory, allocation/return ledger, and personnel/resource metrics.
+10	Secure Inter-Agency Communication	Direct, group, and inter-agency channels, AES-256-CBC encrypted messages, delivery/read receipts, hashed attachments, channel membership management, and emergency broadcasts.
+11	Emergency Response & Alert System	One-click SOS alerts, alert lifecycle management, browser geolocation updates, dashboard/email/SMS-webhook notification ledger, and response-time tracking.
+12	Command Intelligence Dashboard	Role-aware crime trends, hotspots, cases, officer deployment, operations, performance, and coverage information. Integrates information from other modules and generates PDF analytical reports.
+Additional Cross-Cutting Features
+•	Role-specific workspaces for Admin, Commander, Analyst, and Officer.
+•	Real-time notifications using Socket.IO.
+•	Audit logging and activity tracking.
+•	PDF report generation and export.
+•	Responsive React-based user interface.
+•	Centralized database-backed information management.
+________________________________________
+Technologies Used
+Actual dependency versions are declared in the relevant project configuration files.
+Layer	Technologies
+Frontend	React 19, React Router 7, Tailwind CSS 3, Chart.js, Recharts, Leaflet, vis-network, Axios, Socket.IO Client, Lucide Icons, Create React App
+Backend	Node.js, Express 4, Socket.IO, PostgreSQL (pg), ioredis, JSON Web Tokens, bcrypt, Node.js Crypto, Multer, Nodemailer, google-auth-library, PDFKit, Axios, dotenv, UUID
+Machine Learning Service	Python 3, Flask 3, Flask-CORS, scikit-learn, pandas, NumPy, joblib, NLTK, NetworkX, HuggingFace Transformers, DistilBERT, PyTorch
+Database and Infrastructure	PostgreSQL, Redis, Docker, Docker Compose, Nginx
+Development Tools	Git, GitHub, npm, Visual Studio Code, Postman, Windows batch and PowerShell scripts
+Database and infrastructure notes:
+•	PostgreSQL schema contains 49 tables.
+•	PostgreSQL 16 is used in Docker Compose.
+•	The project has also been tested locally with PostgreSQL 18.
+•	Redis supports sessions, OTPs, caching, and pub/sub functionality.
+•	Docker Compose provides an optional containerized deployment workflow.
+________________________________________
+System Architecture
+Sentinel Prime follows a multi-component architecture in which the React frontend, Express backend, PostgreSQL database, Redis, and Python-based machine learning service communicate with one another.
++--------------------------+       HTTPS / REST + WebSocket       +---------------------------+
+| React Client             | <-----------------------------------> | Express API               |
+| Port 3000                |                                       | Port 5000                 |
+| Pages and Role Workspaces|                                       | JWT, RBAC, Socket.IO       |
++--------------------------+                                       +-------------+-------------+
+                                                                                 |
+                                                  +------------------------------+
+                                                  |
+                             +--------------------+-------------------+
+                             |                                        |
+                             v                                        v
+                    +-------------------+                    +-------------------+
+                    | PostgreSQL        |                    | Redis             |
+                    | 49 Tables         |                    | Tokens, OTPs,     |
+                    | Schema + Migrations|                   | Caching, Pub/Sub  |
+                    +-------------------+                    +-------------------+
+                                                                      |
+                                                                      v
+                                                         +---------------------------+
+                                                         | Flask ML Service          |
+                                                         | Port 8000                 |
+                                                         | Forecast, Threat, Profile |
+                                                         +---------------------------+
+Architecture Components
+1. Frontend – apps/client/
+A React single-page application containing public landing and authentication pages, along with protected role-based workspaces.
+2. Backend – apps/server/
+An Express REST API under /api, with Socket.IO real-time events. It handles application logic, authentication, authorization, OTP verification, access-request approval, and audit logging.
+3. Database – database/
+PostgreSQL stores application records and structured information.
+•	schema.sql defines the current 49-table database schema.
+•	seed.sql contains structural reference data, including roles and permissions.
+•	migrations/002-008 provide incremental upgrades for older database versions.
+4. Machine Learning Service – apps/ml-service/
+A Flask-based service protected through the x-api-key request header.
+•	Crime forecasting and behaviour profiler models use scikit-learn.
+•	Threat analysis uses a HuggingFace DistilBERT base model or an optional fine-tuned model.
+•	Trained model artifacts are excluded from Git and can be restored through training scripts.
+5. Digital Evidence and Attachment Storage
+Evidence files and communication attachments are stored on local disk under apps/server/storage/. They are not stored directly in PostgreSQL or committed to Git.
+6. Optional Containerized Deployment
+docker-compose.yml can orchestrate the client, server, ML service, PostgreSQL, Redis, and Nginx.
+7. Legacy and Reference Components
+The legacy/ and microservices/ directories preserve earlier prototype and microservice work for reference. The current running application uses apps/server, apps/client, and apps/ml-service.
+For additional architectural information, see docs/ARCHITECTURE.md.
+________________________________________
+Repository Structure
 sentinel-prime-crime-intelligence-platform/
-|-- apps/
-|   |-- client/            React frontend
-|   |-- server/            Express API server
-|   `-- ml-service/        Flask ML service and model training scripts
-|-- database/
-|   |-- schema.sql         Complete current schema (49 tables)
-|   |-- seed.sql           Roles + permissions reference data only
-|   `-- migrations/        002-008 incremental upgrades for older databases
-|-- docs/                  Architecture, module status, audit and recovery docs
-|-- legacy/                Earlier prototype code (reference only)
-|-- microservices/         Earlier per-module microservice prototypes (reference only)
-|-- scripts/               Setup, run, environment-init and DB migration helpers
-|-- tests/e2e/             End-to-end feature suites
-|-- tools/                 Local helper tools (Windows Redis binaries)
-|-- docker-compose.yml     Optional containerised stack
-|-- nginx.conf             Reverse proxy configuration for Compose
-`-- package.json           Convenience scripts
-```
-
----
-
-## Installation and Setup
-
-These steps assume a clean machine. Full backup/recovery procedures for moving
-the project to a new laptop are in
-[`docs/SETUP_AND_RECOVERY.md`](docs/SETUP_AND_RECOVERY.md).
-
-### Prerequisites
-
-| Software | Version / notes |
-|----------|-----------------|
-| Git | Any recent version |
-| Node.js + npm | Node.js 18+ (tested on v22.12), npm 9+ |
-| Python + pip | Python 3.10+ (tested on 3.13); create a virtual environment |
-| PostgreSQL | 14+ (tested on 18; Compose uses 16). `psql` on PATH or known install path |
-| Redis | 6+ server. On Windows either use Docker, install Redis, or use the bundled `tools/redis/redis-server.exe` (start it from `tools/redis`). Linux/macOS: install redis-server |
-| Docker Desktop | Optional, only for the Docker Compose workflow |
-| Internet access | Needed for npm/pip installs; the threat analyzer also downloads the DistilBERT base model on first use unless a fine-tuned copy exists |
-
-> Python ML packages (PyTorch/Transformers) are large. On CPU-only laptops the
-> first install and the first model download take several minutes.
-
-### 1. Clone the repository
-
-```bash
+│
+├── apps/
+│   ├── client/                 # React frontend
+│   ├── server/                 # Express API server
+│   └── ml-service/             # Flask ML service and training scripts
+│
+├── database/
+│   ├── schema.sql              # Complete current database schema
+│   ├── seed.sql                # Roles and permissions reference data
+│   └── migrations/             # Incremental migrations 002-008
+│
+├── docs/                       # Architecture, setup, audit and recovery docs
+├── legacy/                     # Earlier prototype code
+├── microservices/              # Earlier microservice prototypes
+├── scripts/                    # Setup, run and database helper scripts
+├── tests/
+│   └── e2e/                    # End-to-end feature tests
+│
+├── tools/                      # Local helper tools
+├── docker-compose.yml          # Optional container configuration
+├── nginx.conf                  # Reverse proxy configuration
+├── package.json                # Root convenience scripts
+└── README.md
+________________________________________
+Installation and Setup
+These instructions assume a clean development machine.
+For full backup, restoration, and new-laptop recovery procedures, see docs/SETUP_AND_RECOVERY.md.
+Prerequisites
+Software	Version / Notes
+Git	Any recent version
+Node.js and npm	Node.js 18+; tested with v22.12
+Python and pip	Python 3.10+; tested with Python 3.13
+PostgreSQL	14+; tested with PostgreSQL 18
+Redis	Redis 6+ server
+Docker Desktop	Optional
+Internet Access	Required for dependency installation and initial model downloads
+PyTorch and Transformers packages are relatively large. Initial installation and model downloads may take several minutes, especially on CPU-only machines.
+1. Clone the Repository
 git clone https://github.com/kumailbaltee/Sentinel-Prime-Crime-Intelligence-Platform.git
+
 cd Sentinel-Prime-Crime-Intelligence-Platform
-```
-
-### 2. Install dependencies
-
-```bash
-# API server
+2. Install Dependencies
+Install backend dependencies:
 npm --prefix apps/server install
-
-# React client
+Install frontend dependencies:
 npm --prefix apps/client install
-
-# ML service (use a virtual environment where possible)
+Create a Python virtual environment:
 python -m venv .venv
-# Windows:  .venv\Scripts\activate
-# Linux/macOS: source .venv/bin/activate
+Activate it on Windows:
+.venv\Scripts\activate
+On Linux/macOS:
+source .venv/bin/activate
+Upgrade pip and install ML service dependencies:
 python -m pip install --upgrade pip
+
 python -m pip install -r apps/ml-service/requirements.txt
-```
-
-### 3. Create the PostgreSQL database
-
-Create an empty database (for example `sentinel_prime`) using pgAdmin or `psql`,
-then load the complete schema and the reference seed:
-
-```bash
+3. Create the PostgreSQL Database
+Create an empty database named sentinel_prime.
+Using PostgreSQL command-line tools:
 createdb -U postgres -h localhost sentinel_prime
+Initialize the database schema:
 psql -U postgres -h localhost -d sentinel_prime -f database/schema.sql
+Load the reference seed data:
 psql -U postgres -h localhost -d sentinel_prime -f database/seed.sql
-```
-
-- `database/schema.sql` already creates **all 49 tables** for Modules 1-12.
-- `database/seed.sql` loads only the four roles and the permission matrix. No
-  users, cases, evidence or other operational records are shipped.
-- `database/migrations/002`-`008` are **only** needed to upgrade a database
-  created from an older revision. They are idempotent and can be applied with
-  `npm run db:migrate` (reads `apps/server/.env`). Do not run them as a
-  replacement for `schema.sql` on a fresh empty database.
-
-### 4. Configure environment files
-
-The safe templates are `apps/server/.env.example` and `apps/client/.env.example`.
-Real `.env` files are ignored by Git and must never be committed.
-
-**Recommended (generates fresh random secrets and prompts for your DB password):**
-
-```bash
+Important database notes:
+•	database/schema.sql creates the complete current database schema, including all 49 tables.
+•	database/seed.sql loads the four roles and their permission matrix.
+•	No user accounts, cases, evidence, or operational records are included in the public repository.
+•	Migrations 002-008 are intended for upgrading older databases.
+•	On a fresh database, use schema.sql and seed.sql; do not use migrations as a replacement for the initial schema.
+To upgrade an older database, configure the backend environment and run:
+npm run db:migrate
+4. Configure Environment Files
+The repository provides safe environment templates:
+•	apps/server/.env.example
+•	apps/client/.env.example
+Real .env files are excluded from Git and must never be committed.
+Recommended setup:
+Run the environment initialization script:
 node scripts/init-env.js
-```
-
-Options: `node scripts/init-env.js --demo` also sets `OTP_CONSOLE_ONLY=true` for
-local demonstrations; `--force` regenerates existing `.env` files.
-
-**Manual alternative:**
-
-```bash
+This generates local environment files with fresh random secrets and prompts for the database password.
+For a local demonstration using console OTP:
+node scripts/init-env.js --demo
+To regenerate existing environment files:
+node scripts/init-env.js --force
+Manual alternative:
+Windows:
+copy apps\server\.env.example apps\server\.env
+copy apps\client\.env.example apps\client\.env
+Linux/macOS:
 cp apps/server/.env.example apps/server/.env
 cp apps/client/.env.example apps/client/.env
-```
-
-Then edit `apps/server/.env` and set at least:
-
-| Variable | Purpose |
-|----------|---------|
-| `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME` | PostgreSQL connection |
-| `REDIS_URL` | Redis connection (default `redis://localhost:6379`) |
-| `JWT_SECRET`, `JWT_REFRESH_SECRET` | Long random strings, e.g. `node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"` |
-| `AES_SECRET_KEY` | **Exactly 32 characters**, e.g. `node -e "console.log(require('crypto').randomBytes(16).toString('hex'))"` |
-| `ML_API_KEY` | Shared secret between API and ML service (any long random string) |
-| `ML_SERVICE_URL` | Default `http://127.0.0.1:8000` |
-| `EMAIL_USER`, `EMAIL_PASS` | Optional Gmail address + Google App Password for real OTP email; leave empty to use console OTP (`OTP_CONSOLE_ONLY=true`) |
-| `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Optional Google OAuth Web client (same client ID goes in `apps/client/.env` as `REACT_APP_GOOGLE_CLIENT_ID`) |
-| `VAULT_STORAGE_PATH` | Optional evidence storage location; defaults to `apps/server/storage/vault` |
-
-`apps/ml-service/app.py` loads `ML_API_KEY` from `apps/server/.env`
-automatically (an optional `apps/ml-service/.env` can override it). Use the same
-key in both services. The server and ML service both refuse to start/operate
-with missing security keys rather than falling back to built-in secrets.
-
-### 5. Train / prepare ML model artefacts
-
-Trained model files (`*.pkl`, `saved_model/`) are deliberately ignored by Git.
-Prepare them once after cloning:
-
-```bash
-# Crime forecast model (synthetic CSV dataset is included; regenerate if desired)
+Edit the environment files and configure the required values.
+Variable	Purpose
+DB_HOST, DB_PORT, DB_USER, DB_PASSWORD, DB_NAME	PostgreSQL connection
+REDIS_URL	Redis connection
+JWT_SECRET	JWT access-token security
+JWT_REFRESH_SECRET	Refresh-token security
+AES_SECRET_KEY	Evidence and message encryption
+ML_API_KEY	Shared authentication key between API and ML service
+ML_SERVICE_URL	Machine learning service address
+EMAIL_USER, EMAIL_PASS	Optional email and OTP delivery
+GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET	Optional Google OAuth configuration
+VAULT_STORAGE_PATH	Optional evidence storage location
+Additional environment variables are documented in apps/server/.env.example.
+Important: apps/ml-service/app.py loads the ML API key from apps/server/.env automatically. An optional apps/ml-service/.env can override it. Both services must use the same key.
+The backend and ML service require valid security keys and do not rely on built-in fallback secrets.
+5. Train and Prepare Machine Learning Models
+Trained model files such as .pkl and saved_model/ are intentionally excluded from Git.
+Prepare the crime forecasting model:
 python apps/ml-service/models/crime_forecast/generate_data.py
+
 python apps/ml-service/models/crime_forecast/train.py
-
-# Behaviour profiler model
+Prepare the behaviour profiler model:
 python apps/ml-service/models/behavior_profiler/generate_data.py
+
 python apps/ml-service/models/behavior_profiler/train.py
-```
-
-The threat analyzer loads `distilbert-base-uncased` from HuggingFace on first
-use (internet required) unless you optionally fine-tune a local copy:
-
-```bash
+Prepare the threat analyzer dataset:
 python apps/ml-service/models/threat_analyzer/generate_data.py
-python apps/ml-service/models/threat_analyzer/train.py   # optional, CPU training is slow
-```
-
-Training writes ignored artefacts inside `apps/ml-service/models/`. The
-included CSV files are synthetic academic datasets and contain no real people.
-
-### 6. Start the services
-
-Start in this order (three terminals), or use the all-in-one helpers below:
-
-```bash
-# Terminal 1 - Redis (skip if Redis is already running as a service)
-# Windows bundled binary:
+Optional threat analyzer fine-tuning:
+python apps/ml-service/models/threat_analyzer/train.py
+The threat analyzer downloads distilbert-base-uncased from HuggingFace on first use unless a suitable local fine-tuned model is available.
+Training generates local model artifacts inside apps/ml-service/models/.
+The included CSV datasets are synthetic academic datasets and do not contain real individuals' records.
+6. Start the Services
+Start the services in the following order.
+Terminal 1 – Redis
+Windows bundled Redis:
 tools\redis\redis-server.exe --port 6379
-# Linux/macOS: redis-server
-
-# Terminal 2 - ML service (loads ML_API_KEY from apps/server/.env)
+Linux/macOS:
+redis-server
+Skip this step if Redis is already running as a system service.
+Terminal 2 – Machine Learning Service
 python apps/ml-service/app.py
-
-# Terminal 3 - API server
-npm --prefix apps/server start        # or: npm run dev:server (nodemon)
-
-# Terminal 4 - React client
+Terminal 3 – Backend API
+npm --prefix apps/server start
+For development mode, if configured:
+npm run dev:server
+Terminal 4 – React Frontend
 npm --prefix apps/client start
-```
+All-in-One Startup Options
+From the repository root:
+npm run dev:all
+The project also provides Windows helper scripts:
+Script	Purpose
+scripts/setup.bat	Initial setup
+scripts/run.bat	Start the application
+scripts/START.bat	Application startup helper
+scripts/DEMO.bat	Console OTP demonstration mode
+scripts/stop.bat	Stop application services
+VS Code users can also open the project folder or sentinel-prime.code-workspace and use the configured tasks in .vscode/tasks.json.
+Default Service Addresses
+Service	Address
+React Frontend	http://localhost:3000
 
-All-in-one options (from repository root):
+Backend API	http://localhost:5000
 
-- `npm run dev:all` - starts Redis (if bundled binary exists), ML, API and client in one terminal with prefixed logs.
-- Windows convenience scripts: `scripts\setup.bat` (first-time setup), `scripts\run.bat`, `scripts\START.bat`, `scripts\DEMO.bat` (console OTP demo mode), `scripts\stop.bat`.
-- VS Code: open the folder or `sentinel-prime.code-workspace` and run the tasks in `.vscode/tasks.json`.
+Backend Health	http://localhost:5000/health
 
-URLs:
+ML Service	http://127.0.0.1:8000
 
-- Client: <http://localhost:3000>
-- API health: <http://localhost:5000/health>
-- ML health: <http://localhost:8000/health> (with header `x-api-key: <ML_API_KEY>`)
-
-### 7. Create the first administrator
-
-The database ships with **no accounts**. Register through the UI at
-<http://localhost:3000/register>. When no administrator exists, the first
-registered account can bootstrap the Admin role (subject to
-`FIRST_ADMIN_REGISTRATION`, enabled by default). Other registrations create
-access requests that an administrator approves from the Access Requests screen;
-self-registered accounts cannot grant themselves privileged roles.
-
-Alternatively create an administrator directly:
-
-```bash
+PostgreSQL	localhost:5432
+Redis	localhost:6379
+The ML health endpoint requires the configured x-api-key header.
+7. Create the First Administrator
+The public database does not contain any user accounts.
+Register through:
+http://localhost:3000/register
+When no administrator exists, the first registered account can bootstrap the Admin role, subject to the FIRST_ADMIN_REGISTRATION setting, enabled by default.
+Other registrations create access requests that an administrator must approve.
+Alternatively, create an administrator through the provided script:
 node apps/server/create-admin.js --email you@example.com --name "Your Name" --password "YourStrongPassword1!"
-```
-
-Use your own real email and a strong password; never reuse credentials from
-examples or old archives.
-
-### 8. Verify the installation
-
-```bash
-# API and ML health
+Replace the example values with your own details and use a strong password.
+8. Verify the Installation
+Check backend health:
 curl http://localhost:5000/health
-curl -H "x-api-key: <your ML_API_KEY>" http://localhost:8000/health
-```
-
-Optional automated end-to-end suite (requires PostgreSQL, Redis, API and ML
-service running, and `apps/server/.env` configured):
-
-```bash
+Check ML service health:
+curl -H "x-api-key: YOUR_ML_API_KEY" http://localhost:8000/health
+Optional automated end-to-end tests:
 npm test
-```
-
-The suites create temporary accounts with `@sentinel.test` addresses and clean
-up after themselves; see [`tests/e2e/README.md`](tests/e2e/README.md). The
-default suite covers the core authentication, RBAC, cases, evidence, field
-operations, personnel/resources and access-request features. Modules 10-12
-were verified during the final integration pass; their dedicated script is not
-part of the default `npm test` chain.
-
-### 9. Optional: Docker Compose
-
-```bash
-cp .env.example .env     # then fill in JWT_SECRET, JWT_REFRESH_SECRET, AES_SECRET_KEY, ML_API_KEY
-docker compose up -d --build
-```
-
-Compose starts client (`http://localhost:3000`), API (`http://localhost:5000`),
-ML (`http://localhost:8000`), PostgreSQL (schema/seed auto-loaded on first
-initialisation), Redis and Nginx (`http://localhost`). The vault and database
-use named volumes so data survives container restarts. Secrets are required
-from the root `.env`; the Compose file has no built-in production defaults for
-JWT/AES/ML keys.
-
----
-
-## Configuration Reference (safe placeholders only)
-
-### `apps/server/.env`
-
-```ini
-PORT=5000
-FRONTEND_URL=http://localhost:3000
-DB_HOST=localhost
-DB_PORT=5432
-DB_USER=postgres
-DB_PASSWORD=your-postgres-password
-DB_NAME=sentinel_prime
-REDIS_URL=redis://localhost:6379
-JWT_SECRET=replace-with-random-hex
-JWT_REFRESH_SECRET=replace-with-random-hex
-AES_SECRET_KEY=replace-with-32-character-key
-EMAIL_USER=optional-sender@gmail.com
-EMAIL_PASS=optional-16-character-app-password
-OTP_CONSOLE_ONLY=false
-ML_SERVICE_URL=http://127.0.0.1:8000
-ML_API_KEY=replace-with-shared-ml-key
-GOOGLE_CLIENT_ID=optional-google-client-id.apps.googleusercontent.com
-GOOGLE_CLIENT_SECRET=optional-google-client-secret
-VAULT_STORAGE_PATH=
-```
-
-Optional extras documented in `apps/server/.env.example`: fallback email
-transport (`EMAIL_FALLBACK_*`), `ALLOWED_SELF_REGISTER_ROLES`,
-`FIRST_ADMIN_REGISTRATION`, and emergency notification settings
-(`EMERGENCY_CHANNELS`, `EMERGENCY_DISPATCH_ENABLED`,
-`EMERGENCY_SMS_WEBHOOK_URL`).
-
-### `apps/client/.env`
-
-```ini
-BROWSER=none
-REACT_APP_API_URL=http://localhost:5000/api
-REACT_APP_GOOGLE_CLIENT_ID=
-FAST_REFRESH=true
-GENERATE_SOURCEMAP=false
-```
-
-### Root `.env` (Docker Compose only)
-
-```ini
+The test suites require the database, Redis, backend API, and ML service to be configured and running.
+See tests/e2e/README.md for test details.
+The default test chain covers core authentication, RBAC, cases, evidence, field operations, personnel/resources, and access-request functionality. Modules 10–12 were verified during the final integration pass; their dedicated verification script is not part of the default npm test chain.
+Testing precaution: Run tests against a clean test database rather than a database containing important operational records. Back up any database before running tests.
+9. Optional Docker Compose Deployment
+Docker Compose provides an alternative containerized setup.
+Create the root .env file using the provided template, then configure the required secrets:
 DB_PASSWORD=choose-a-strong-local-password
 JWT_SECRET=replace-with-random-hex
 JWT_REFRESH_SECRET=replace-with-random-hex
@@ -455,130 +320,166 @@ AES_SECRET_KEY=replace-with-32-character-key
 ML_API_KEY=replace-with-shared-ml-key
 EMAIL_USER=
 EMAIL_PASS=
-```
+Start the containers:
+docker compose up -d --build
+The Compose configuration can start the frontend, backend, ML service, PostgreSQL, Redis, and Nginx.
+The containerized application is available through:
+•	Frontend: http://localhost:3000
+•	Backend: http://localhost:5000
+•	ML service: http://localhost:8000
+•	Nginx: http://localhost
+Database and evidence storage use configured persistent volumes so that data can survive container restarts.
+________________________________________
+Configuration Reference
+Backend – apps/server/.env
+PORT=5000
+FRONTEND_URL=http://localhost:3000
 
-Never place real values in `.env.example` files or documentation.
+DB_HOST=localhost
+DB_PORT=5432
+DB_USER=postgres
+DB_PASSWORD=your-postgres-password
+DB_NAME=sentinel_prime
 
----
+REDIS_URL=redis://localhost:6379
 
-## Recovery and Backup
+JWT_SECRET=replace-with-random-hex
+JWT_REFRESH_SECRET=replace-with-random-hex
+AES_SECRET_KEY=replace-with-32-character-key
 
-Code on GitHub is only one part of a complete backup. To recover the project on
-another laptop you need:
+EMAIL_USER=optional-sender@gmail.com
+EMAIL_PASS=optional-16-character-app-password
+OTP_CONSOLE_ONLY=false
 
-1. **Source code and docs** - cloned from this repository (includes schema,
-   seed and synthetic ML datasets).
-2. **Local `.env` files** - keep a secure backup (password manager/encrypted
-   USB) of `apps/server/.env` and `apps/client/.env`. They are intentionally
-   excluded from Git.
-3. **Database data (optional)** - for your own FYP data, take a `pg_dump`
-   backup outside the repository; restore it with `psql` if needed.
-4. **Evidence vault files (optional)** - copy `apps/server/storage/` if you
-   need previously uploaded evidence/attachments; these are not in Git.
-5. **ML models** - retrain with the commands above, or copy the ignored model
-   artefacts separately if you need the exact same trained files offline.
+ML_SERVICE_URL=http://127.0.0.1:8000
+ML_API_KEY=replace-with-shared-ml-key
 
-Step-by-step backup, restore and new-laptop recovery instructions are in
-[`docs/SETUP_AND_RECOVERY.md`](docs/SETUP_AND_RECOVERY.md).
+GOOGLE_CLIENT_ID=optional-google-client-id.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=optional-google-client-secret
 
----
+VAULT_STORAGE_PATH=
+Additional optional settings are documented in apps/server/.env.example, including fallback email transport, registration roles, first administrator registration, and emergency notification configuration.
+Frontend – apps/client/.env
+BROWSER=none
+REACT_APP_API_URL=http://localhost:5000/api
+REACT_APP_GOOGLE_CLIENT_ID=
+FAST_REFRESH=true
+GENERATE_SOURCEMAP=false
+Root .env – Docker Compose Only
+DB_PASSWORD=choose-a-strong-local-password
+JWT_SECRET=replace-with-random-hex
+JWT_REFRESH_SECRET=replace-with-random-hex
+AES_SECRET_KEY=replace-with-32-character-key
+ML_API_KEY=replace-with-shared-ml-key
+EMAIL_USER=
+EMAIL_PASS=
+Never place real passwords, keys, or credentials in .env.example files or public documentation.
+________________________________________
+Security and Privacy
+Security is a core consideration because Sentinel Prime manages sensitive law-enforcement-related information.
+Authentication and Authorization
+•	JWT access and refresh tokens with blacklist/revocation support.
+•	bcrypt password hashing and transparent upgrade of legacy SHA-256 password hashes.
+•	Email OTP verification.
+•	Password policies and strength validation.
+•	Account lockout and access-request approval.
+•	Optional Google OAuth ID-token verification.
+•	Role-Based Access Control with a 57-permission matrix.
+•	Audit logging and login activity records.
+Data Protection
+•	AES-256-CBC encryption for supported field and communication message data.
+•	SHA-256 integrity hashes for digital evidence and attachments.
+•	Chain-of-custody and audit records.
+•	Controlled access to sensitive application information.
+•	Environment-based secret configuration.
+•	No password hashes or authentication tokens returned in ordinary application responses.
+Repository Privacy
+The public repository excludes sensitive local data, including:
+•	Real .env files.
+•	Private keys and credentials.
+•	Database dumps and backups.
+•	Runtime Redis dumps.
+•	Uploaded evidence and confidential attachments.
+•	Trained model binaries and local artifacts.
+The repository contains safe configuration templates with placeholder values only.
+Credential Rotation
+If an older archive or previous remote repository history contained real credentials, treat those values as potentially exposed. This includes database passwords, JWT secrets, AES keys, ML API keys, Gmail App Passwords, and Google OAuth secrets.
+Rotate exposed credentials before using them in a production environment. When changing an AES encryption key, ensure previously encrypted evidence remains decryptable.
+Privacy of Records
+The public repository does not ship real user accounts, cases, evidence, or confidential investigation records. Uploaded evidence, database records, and runtime logs remain local and must be backed up privately when required.
+________________________________________
+Recovery and Backup
+The GitHub repository contains source code and documentation, but it is not a complete backup of the locally running application.
+To recover the project on another laptop, the following items may be required:
+1.	Source Code and Documentation: Clone the repository from GitHub. It includes the database schema, seed data, and synthetic ML datasets.
+2.	Environment Files: Keep private backups of apps/server/.env and apps/client/.env in a secure location. These files are intentionally excluded from Git.
+3.	Database Data: Create a PostgreSQL backup using pg_dump if you need to preserve your own application data.
+4.	Evidence Vault: Back up apps/server/storage/ if you need previously uploaded evidence and attachments.
+5.	Machine Learning Models: Retrain models using the provided scripts or privately transfer the trained artifacts if the same model files are needed offline.
+For detailed instructions, see:
+docs/SETUP_AND_RECOVERY.md
+________________________________________
+Academic Purpose and Limitations
+•	Sentinel Prime is an academic Final Year Project and is not an officially deployed law-enforcement system.
+•	The platform is not a certified forensic product or operational police database.
+•	Machine learning models use synthetic academic datasets. Predictions are intended for demonstration and research, not operational policing decisions.
+•	The threat analyzer downloads a public HuggingFace model on first use unless a suitable local model is available.
+•	Live Google OAuth requires a Google Cloud OAuth Web Client ID and an authorized JavaScript origin such as http://localhost:3000.
+•	Real email OTP delivery requires valid email account credentials and an application password.
+•	Console OTP mode is intended for local demonstrations.
+•	Docker Compose, SMTP/SMS providers, and external notification delivery depend on the host environment and external service configuration.
+•	The legacy/ and microservices/ directories contain historical prototypes and are not required to run the current application.
+________________________________________
+Project Documentation
+The repository contains additional technical documentation.
+Document	Description
+docs/SETUP_AND_RECOVERY.md	Complete setup, backup, restoration, and new-laptop recovery guide.
+docs/MIGRATION_GUIDE.md	Database upgrade instructions using migrations 002–008.
+docs/ARCHITECTURE.md	System architecture, modules, data model, and API overview.
+docs/MODULE_STATUS.md	Module-by-module implementation status.
+docs/IMPLEMENTATION_AUDIT_REPORT.md	Historical baseline implementation audit report.
+tests/e2e/README.md	Automated test suites and testing instructions.
+________________________________________
+Team Members
+The project was developed by a team of three Computer Science students.
+#	Student Name	Roll Number	Assigned Modules
+1	Hamza Ali Raza	2212389	Module 1 – Secure Access & Identity Management; Module 4 – Criminal Behaviour Profiler; Module 7 – Digital Evidence Vault; Module 10 – Secure Inter-Agency Communication
+2	Kumail Abbas Saleem	2212392	Module 2 – Crime Forecast Engine; Module 5 – Criminal Intelligence Registry; Module 8 – Field Operations Command Center; Module 11 – Emergency Response & Alert System
+3	M. Hassan Khalid	2212403	Module 3 – Threat Intelligence Analyzer; Module 6 – Case & Investigation Management; Module 9 – Personnel & Resource Management; Module 12 – Command Intelligence Dashboard
+Each team member is associated with four modules in the project allocation.
+________________________________________
+For Team Members and Contributors
+The repository owner is kumailbaltee.
+To work on the project on another laptop:
+1.	Obtain access to the repository or fork it to your own GitHub account.
+2.	Clone the repository:
+git clone https://github.com/kumailbaltee/Sentinel-Prime-Crime-Intelligence-Platform.git
 
-## Security and Privacy
+cd Sentinel-Prime-Crime-Intelligence-Platform
+3.	Install the dependencies and configure your own local environment.
+4.	Initialize PostgreSQL using the schema and seed files.
+5.	Prepare the machine learning artifacts.
+6.	Start Redis, the ML service, backend, and frontend.
+7.	Create a feature branch before making changes:
+git checkout -b feature/your-change
+8.	After making and testing your changes:
+git add .
 
-- **No secrets in the repository.** Real `.env` files, private keys, database
-  dumps/backups, runtime Redis dumps, uploaded evidence and trained model
-  binaries are excluded via `.gitignore`. Safe templates contain placeholders
-  only.
-- **Secrets management.** Passwords, JWT keys, AES keys, ML API key, Google
-  OAuth credentials and SMTP app passwords must be supplied through local
-  environment files. JWT, AES and ML authentication fail closed when keys are
-  missing; no built-in fallback secrets remain in the application code.
-- **Authentication and authorization.** JWT access/refresh tokens with
-  blacklist/revocation, bcrypt password hashing (with transparent upgrade of
-  legacy SHA-256 hashes), email OTP verification, password policy, account
-  lockout, optional Google OAuth ID-token verification, 57-permission RBAC and
-  administrator approval for access requests.
-- **Data protection.** Field/communication message bodies and emergency
-  details use AES-256-CBC sealing where implemented; evidence and attachments
-  use hashes and chain-of-custody/audit records; responses avoid returning
-  password hashes or tokens.
-- **Rotation advice.** If an older archive or the previous remote history of
-  this project contained real credentials (database password, JWT/AES/ML keys,
-  Gmail app password or Google OAuth secret), consider those values exposed and
-  rotate them before using this repository. Current files and the rewritten
-  history of this repository contain placeholders only.
-- **Privacy of records.** The public repository ships no real users, cases,
-  evidence or confidential investigation data. Uploaded evidence, logs and
-  database dumps are local-only and must be backed up privately.
+git commit -m "Describe your change"
 
----
+git push -u origin feature/your-change
+9.	Open a Pull Request to propose your changes.
+Contribution Guidelines:
+•	Do not commit real .env files.
+•	Do not upload database dumps, confidential evidence, or private credentials.
+•	Do not commit locally trained model binaries unless specifically required.
+•	Never share passwords or secret keys through GitHub, chat, or screenshots.
+•	Keep local configuration private.
+________________________________________
+Acknowledgement
+Sentinel Prime – Crime Intelligence Platform was developed as a university Final Year Project at SZABIST University, Islamabad, under the supervision of Ms. Sobia Raseed .
+The project represents the academic and technical contributions of all three team members.
+________________________________________
+Sentinel Prime – Crime Intelligence Platform
+Centralized Intelligence. Secure Investigations. Coordinated Operations.
 
-## Academic Purpose and Limitations
-
-- This software is developed **for academic and educational purposes** as a
-  university Final Year Project. It is not an officially deployed law
-  enforcement system, operational police database, or certified forensic
-  product.
-- ML models are trained on **synthetic academic datasets** and predictions are
-  for demonstration, not operational policing decisions. The threat analyzer
-  downloads a public HuggingFace model on first use and may be slow on CPU;
-  optional fine-tuning requires additional time/resources.
-- Live Google OAuth sign-in requires your own Google Cloud OAuth Web client ID
-  and authorised JavaScript origin (`http://localhost:3000`); without those
-  values the Google button is hidden and email/password authentication works.
-- Real email OTP delivery requires a configured mail account/app password; use
-  `OTP_CONSOLE_ONLY=true` only for local demonstrations.
-- Docker Compose, SMTP/SMS providers and email deliverability depend on the
-  host environment and external services.
-- `legacy/` and `microservices/` are retained historical prototypes; they are
-  not required to run Sentinel Prime.
-
----
-
-## Documentation
-
-| Document | Contents |
-|----------|----------|
-| [`docs/SETUP_AND_RECOVERY.md`](docs/SETUP_AND_RECOVERY.md) | Complete setup, backup, restore and new-laptop recovery guide |
-| [`docs/MIGRATION_GUIDE.md`](docs/MIGRATION_GUIDE.md) | Upgrading an older database copy with migrations 002-008 |
-| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | System architecture, modules, data model and API overview |
-| [`docs/MODULE_STATUS.md`](docs/MODULE_STATUS.md) | Module-by-module implementation status |
-| [`docs/IMPLEMENTATION_AUDIT_REPORT.md`](docs/IMPLEMENTATION_AUDIT_REPORT.md) | Historical baseline audit report (June 2026) |
-| [`tests/e2e/README.md`](tests/e2e/README.md) | Automated test suites and how to run them |
-
----
-
-## For Team Members
-
-The repository owner is `kumailbaltee`. To work on the project on your own
-laptop:
-
-1. Ask the owner for access (or fork the repository to your own account).
-2. Clone the repository:
-   ```bash
-   git clone https://github.com/kumailbaltee/Sentinel-Prime-Crime-Intelligence-Platform.git
-   cd Sentinel-Prime-Crime-Intelligence-Platform
-   ```
-3. Install dependencies and configure your local environment as described in
-   [Installation and Setup](#installation-and-setup) above (`node scripts/init-env.js`
-   creates your own local `.env` files and generates fresh secrets).
-4. Set up PostgreSQL with `database/schema.sql` and `database/seed.sql`, train
-   the ML models, start Redis, ML, API and client.
-5. To contribute, create a feature branch and open a pull request:
-   ```bash
-   git checkout -b feature/your-change
-   # make and test your changes
-   git add .
-   git commit -m "Describe your change"
-   git push -u origin feature/your-change
-   ```
-   Do not commit `.env`, database dumps, evidence uploads or trained binaries.
-6. Never share passwords or secrets in Git, chat or screenshots; share local
-   configuration privately.
-
----
-
-## Acknowledgement
-
-Sentinel Prime was developed as an academic Final Year Project at SZABIST
-University, Islamabad, under the supervision of Mr. Sheikh Abdul Wahab.
